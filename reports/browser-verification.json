@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "browser": "159.0.8154.58",
+  "checks": [
+    "initial loading",
+    "landing page",
+    "invalid upload error",
+    "analysis loading",
+    "student upload and analysis dashboard",
+    "student role persisted",
+    "freelancer upload and role",
+    "PDF browser download",
+    "JSON browser download",
+    "CSV browser download",
+    "severity filter",
+    "category filter and exact text highlight",
+    "chat loading",
+    "chat cites relevant statute",
+    "linked exception highlights its actual source",
+    "comparison",
+    "dataset dashboard",
+    "model and retrieval dashboard",
+    "annotation review save",
+    "annotation export",
+    "history lists uploads",
+    "history reopens analysis",
+    "delete disposable contract via confirmation",
+    "mobile layout and navigation"
+  ],
+  "chat_mode": "Sentence Transformers + FAISS",
+  "page_errors": [],
+  "screenshots": "outputs/contractguard/browser"
+}

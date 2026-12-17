@@ -1,0 +1,185 @@
+{
+  "model": "Contextual screening",
+  "task": "risk",
+  "train_records": 0,
+  "evaluation_contracts": 16,
+  "inference_ms_per_clause": 1.5269214614258648,
+  "results": {
+    "all": {
+      "records": 26,
+      "accuracy": 0.8461538461538461,
+      "macro_f1": 0.6466666666666667,
+      "weighted_f1": 0.8679487179487181,
+      "precision": 0.6394736842105263,
+      "recall": 0.6714285714285715,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "High": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Low": {
+          "precision": 0.9473684210526315,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9,
+          "support": 21.0
+        },
+        "Uncertain": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1-score": 0.3333333333333333,
+          "support": 2.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          18,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "critical_recall": 1.0,
+      "high_risk_false_negative_rate": 0.0
+    },
+    "synthetic": {
+      "records": 26,
+      "accuracy": 0.8461538461538461,
+      "macro_f1": 0.6466666666666667,
+      "weighted_f1": 0.8679487179487181,
+      "precision": 0.6394736842105263,
+      "recall": 0.6714285714285715,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "High": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Low": {
+          "precision": 0.9473684210526315,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9,
+          "support": 21.0
+        },
+        "Uncertain": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1-score": 0.3333333333333333,
+          "support": 2.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          18,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "critical_recall": 1.0,
+      "high_risk_false_negative_rate": 0.0
+    }
+  },
+  "evidence_character_precision": 0.82,
+  "evidence_character_recall": 0.5747663551401869,
+  "evidence_character_f1": 0.6758241758241759,
+  "annotation_limit": "Provisional held-out synthetic evidence. Rules and corpus were developed for the same domain."
+}

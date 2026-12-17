@@ -1,0 +1,62 @@
+SOFTWARE DEVELOPMENT AGREEMENT
+Fictional scenario for annotation.
+
+
+Between the fictional public library and the freelancer. The engagement covers build a catalogue integration.
+
+1. Intellectual Property
+The contributor keeps pre-existing methods. connector source and fixtures is licensed solely for internal review.
+
+2. Scope Of Work
+The organisation can ask for reasonable changes to connector source and fixtures, but the acceptance tests remain open until a later meeting.
+
+3. Non Compete
+After the project the contributor cannot work for any competitor in the organisation's market, even in a role unrelated to connector source and fixtures.
+
+4. Refund Policy
+A cancellation calls for refund of the advance for connector source and fixtures, except as described in section 20.
+
+5. Other
+Counterparts of this agreement may be signed electronically and refer to the same scope for connector source and fixtures.
+
+6. Contract Modification
+Any change to the price, timetable or acceptance of connector source and fixtures requires written agreement by both sides.
+
+7. Dispute Resolution
+Disputes about connector source and fixtures must be initiated in the named forum but no arrangement is made for remote attendance.
+
+8. Termination
+The organisation may cancel work on connector source and fixtures without notice and pay nothing for finished work, including work accepted before cancellation.
+
+9. Exclusivity
+The contributor will reserve exclusive access for the current project. The arrangement in section 25 may permit working for third parties.
+
+10. Data Privacy
+The contributor must upload identifiable records about production catalogue to any platform the organisation later selects, with no restrictions on secondary use.
+
+11. Indemnification
+Each party indemnifies the other for losses from third-party claims over production catalogue only to the extent directly caused by its own misconduct.
+
+12. Confidentiality
+The contributor may share information about production catalogue with advisers, but must ask for written approval when the deadline to respond is undefined.
+
+13. Automatic Renewal
+The work relating to connector source and fixtures renews for a year at the organisation's updated terms unless the contributor opts out during a single-day window.
+
+14. Ownership Of Deliverables
+The delivery schedule transfers connector source and fixtures immediately, while release of ownership is subject to section 30.
+
+15. Payment Terms
+The client may hold earned fees for connector source and fixtures against unrelated projects without documenting a counterclaim or setting a release date.
+
+16. Liability
+Each party bears its direct loss relating to production catalogue up to the fees actually paid. Neither party bears the other's lost profits.
+
+20. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning connector source and fixtures.
+
+25. Additional Schedule
+This section is reserved for the attachment to be agreed at signature.
+
+30. Additional Schedule
+Ownership in the identified final work passes only after the agreed price clears.

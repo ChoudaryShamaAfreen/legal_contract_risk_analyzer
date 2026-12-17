@@ -1,0 +1,41 @@
+EMPLOYMENT BOND
+
+1. Parties
+This agreement is between Fictional Organization 13 and Sample Participant 13. The Participant is the Intern or Student.
+
+2. Definitions and Term
+Project means a prototype search interface. The term is 7 months from the effective date on the signature page.
+
+3. Liability
+The Contractor bears uncapped liability, subject to Section 9.
+
+4. Payment
+The first milestone is billed after the kickoff, the second on acceptance. Client pays each invoice within 30 days.
+
+5. Intellectual Property
+The Client reserves the right to include unlisted deliverables within the assignment at its sole discretion.
+
+6. Termination
+The Client may terminate without notice and return access credentials immediately.
+
+7. Confidentiality
+All information exchanged shall remain confidential forever.
+
+8. Scope of Work
+The Organizer provides materials and workspace access before the participant starts the defined project.
+
+9. Liability Exception
+Despite any other term, project liability is capped at the fees actually paid, except for deliberate wrongdoing.
+
+10. Other Clients
+The Freelancer may work with other clients and must disclose only a specific conflict involving this project.
+
+11. Work Order Changes
+The project lead may amend any deliverable approved in a change register. The agreement does not name the person who approves register entries.
+
+12. Disputes
+Representatives will attempt to settle disputes in writing before proposing mediation. The parties will record any agreed procedure in writing.
+
+13. Signatures
+Organizer or Client: ______________  Date: __________
+Participant: ______________  Date: __________

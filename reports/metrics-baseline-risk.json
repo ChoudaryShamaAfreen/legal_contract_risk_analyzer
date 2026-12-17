@@ -1,0 +1,219 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "task": "risk",
+  "config": {
+    "task": "risk",
+    "limit": 0,
+    "benchmark_per_label": 0,
+    "seed": 27
+  },
+  "train_records": 85,
+  "validation_records": 9,
+  "train_seconds": 0.008940249972511083,
+  "inference_ms_per_clause": 0.015519230286232553,
+  "validation_selected_threshold": 0.5,
+  "results": {
+    "all": {
+      "records": 26,
+      "accuracy": 0.8076923076923077,
+      "macro_f1": 0.5756097560975609,
+      "weighted_f1": 0.824577861163227,
+      "precision": 0.58,
+      "recall": 0.5714285714285714,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "High": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 2.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Low": {
+          "precision": 0.9,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.8780487804878049,
+          "support": 21.0
+        },
+        "Uncertain": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 2.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          18,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.2,
+          "n": 5,
+          "mean_confidence": 0.2818791369476081,
+          "observed_accuracy": 0.4
+        },
+        {
+          "from": 0.3,
+          "n": 21,
+          "mean_confidence": 0.33391519159373934,
+          "observed_accuracy": 0.9047619047619048
+        }
+      ],
+      "expected_calibration_error": 0.4837840496843628,
+      "critical_recall": 1.0,
+      "high_risk_false_negative_rate": 0.3333333333333333
+    },
+    "synthetic": {
+      "records": 26,
+      "accuracy": 0.8076923076923077,
+      "macro_f1": 0.5756097560975609,
+      "weighted_f1": 0.824577861163227,
+      "precision": 0.58,
+      "recall": 0.5714285714285714,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "High": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 2.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Low": {
+          "precision": 0.9,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.8780487804878049,
+          "support": 21.0
+        },
+        "Uncertain": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 2.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          18,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.2,
+          "n": 5,
+          "mean_confidence": 0.2818791369476081,
+          "observed_accuracy": 0.4
+        },
+        {
+          "from": 0.3,
+          "n": 21,
+          "mean_confidence": 0.33391519159373934,
+          "observed_accuracy": 0.9047619047619048
+        }
+      ],
+      "expected_calibration_error": 0.4837840496843628,
+      "critical_recall": 1.0,
+      "high_risk_false_negative_rate": 0.3333333333333333
+    }
+  }
+}

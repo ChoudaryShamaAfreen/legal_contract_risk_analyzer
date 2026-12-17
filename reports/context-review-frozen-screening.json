@@ -1,0 +1,2468 @@
+{
+  "known_frozen_recheck": {
+    "reused_during_development": true,
+    "sha256": "f7aba4f919bdcc225b40ccd8ae4583aace7dc13bba6d57c78305f6f1625d5edc",
+    "records": 29,
+    "risk": {
+      "critical": {
+        "detected": 7,
+        "total": 7
+      },
+      "high": {
+        "detected": 9,
+        "total": 9
+      },
+      "serious_false_negatives": 0,
+      "serious_false_positives": 0,
+      "uncertain": 8,
+      "gold_uncertain_detected": 5,
+      "gold_uncertain": 5
+    },
+    "evidence": {
+      "exact": {
+        "gold": 29,
+        "predicted": 37,
+        "true_positive": 9,
+        "precision": 0.24324324324324326,
+        "recall": 0.3103448275862069,
+        "f1": 0.2727272727272727
+      },
+      "token": {
+        "gold": 267,
+        "predicted": 346,
+        "true_positive": 231,
+        "precision": 0.6676300578034682,
+        "recall": 0.8651685393258427,
+        "f1": 0.7536704730831973
+      },
+      "character": {
+        "gold": 1597,
+        "predicted": 2131,
+        "true_positive": 1386,
+        "precision": 0.650398873768184,
+        "recall": 0.867877269881027,
+        "f1": 0.7435622317596566
+      }
+    },
+    "multiple_spans": {
+      "cases": 5,
+      "exact_set_matches": 0,
+      "all_gold_matched_at_iou_50": 4
+    },
+    "by_category": {
+      "compensation_and_stipend": {
+        "cases": 2,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 3,
+            "true_positive": 1,
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4
+          },
+          "token": {
+            "gold": 20,
+            "predicted": 34,
+            "true_positive": 20,
+            "precision": 0.5882352941176471,
+            "recall": 1.0,
+            "f1": 0.7407407407407407
+          },
+          "character": {
+            "gold": 121,
+            "predicted": 221,
+            "true_positive": 121,
+            "precision": 0.5475113122171946,
+            "recall": 1.0,
+            "f1": 0.7076023391812866
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "confidentiality": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 10,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "character": {
+            "gold": 55,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "contract_modification": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 9,
+            "predicted": 20,
+            "true_positive": 9,
+            "precision": 0.45,
+            "recall": 1.0,
+            "f1": 0.6206896551724138
+          },
+          "character": {
+            "gold": 55,
+            "predicted": 130,
+            "true_positive": 55,
+            "precision": 0.4230769230769231,
+            "recall": 1.0,
+            "f1": 0.5945945945945946
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "employment_bond": {
+        "cases": 3,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 4,
+            "true_positive": 1,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333333333333333
+          },
+          "token": {
+            "gold": 27,
+            "predicted": 29,
+            "true_positive": 27,
+            "precision": 0.9310344827586207,
+            "recall": 1.0,
+            "f1": 0.9642857142857143
+          },
+          "character": {
+            "gold": 146,
+            "predicted": 164,
+            "true_positive": 146,
+            "precision": 0.8902439024390244,
+            "recall": 1.0,
+            "f1": 0.9419354838709677
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "exclusivity": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "token": {
+            "gold": 8,
+            "predicted": 8,
+            "true_positive": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "character": {
+            "gold": 50,
+            "predicted": 50,
+            "true_positive": 50,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "indemnification": {
+        "cases": 3,
+        "evidence": {
+          "exact": {
+            "gold": 4,
+            "predicted": 5,
+            "true_positive": 1,
+            "precision": 0.2,
+            "recall": 0.25,
+            "f1": 0.2222222222222222
+          },
+          "token": {
+            "gold": 47,
+            "predicted": 49,
+            "true_positive": 40,
+            "precision": 0.8163265306122449,
+            "recall": 0.851063829787234,
+            "f1": 0.8333333333333334
+          },
+          "character": {
+            "gold": 271,
+            "predicted": 280,
+            "true_positive": 229,
+            "precision": 0.8178571428571428,
+            "recall": 0.8450184501845018,
+            "f1": 0.8312159709618875
+          }
+        },
+        "multiple_spans": {
+          "cases": 2,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 1
+        }
+      },
+      "intellectual_property": {
+        "cases": 2,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 12,
+            "predicted": 20,
+            "true_positive": 12,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75
+          },
+          "character": {
+            "gold": 77,
+            "predicted": 140,
+            "true_positive": 77,
+            "precision": 0.55,
+            "recall": 1.0,
+            "f1": 0.7096774193548387
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "liability": {
+        "cases": 5,
+        "evidence": {
+          "exact": {
+            "gold": 5,
+            "predicted": 9,
+            "true_positive": 1,
+            "precision": 0.1111111111111111,
+            "recall": 0.2,
+            "f1": 0.14285714285714285
+          },
+          "token": {
+            "gold": 34,
+            "predicted": 64,
+            "true_positive": 32,
+            "precision": 0.5,
+            "recall": 0.9411764705882353,
+            "f1": 0.6530612244897959
+          },
+          "character": {
+            "gold": 215,
+            "predicted": 405,
+            "true_positive": 202,
+            "precision": 0.49876543209876545,
+            "recall": 0.9395348837209302,
+            "f1": 0.6516129032258065
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 1
+        }
+      },
+      "non_compete": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 3,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 10,
+            "predicted": 11,
+            "true_positive": 7,
+            "precision": 0.6363636363636364,
+            "recall": 0.7,
+            "f1": 0.6666666666666666
+          },
+          "character": {
+            "gold": 53,
+            "predicted": 63,
+            "true_positive": 37,
+            "precision": 0.5873015873015873,
+            "recall": 0.6981132075471698,
+            "f1": 0.6379310344827587
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "ownership_of_deliverables": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 2,
+            "true_positive": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "token": {
+            "gold": 11,
+            "predicted": 13,
+            "true_positive": 11,
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1": 0.9166666666666666
+          },
+          "character": {
+            "gold": 72,
+            "predicted": 88,
+            "true_positive": 72,
+            "precision": 0.8181818181818182,
+            "recall": 1.0,
+            "f1": 0.9
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 1
+        }
+      },
+      "payment_terms": {
+        "cases": 3,
+        "evidence": {
+          "exact": {
+            "gold": 3,
+            "predicted": 3,
+            "true_positive": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666
+          },
+          "token": {
+            "gold": 22,
+            "predicted": 27,
+            "true_positive": 22,
+            "precision": 0.8148148148148148,
+            "recall": 1.0,
+            "f1": 0.8979591836734694
+          },
+          "character": {
+            "gold": 136,
+            "predicted": 167,
+            "true_positive": 136,
+            "precision": 0.8143712574850299,
+            "recall": 1.0,
+            "f1": 0.8976897689768977
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 1
+        }
+      },
+      "refund_policy": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 7,
+            "predicted": 21,
+            "true_positive": 7,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "character": {
+            "gold": 37,
+            "predicted": 119,
+            "true_positive": 37,
+            "precision": 0.31092436974789917,
+            "recall": 1.0,
+            "f1": 0.47435897435897434
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "scholarship_obligations": {
+        "cases": 2,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 2,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 14,
+            "predicted": 24,
+            "true_positive": 14,
+            "precision": 0.5833333333333334,
+            "recall": 1.0,
+            "f1": 0.7368421052631579
+          },
+          "character": {
+            "gold": 84,
+            "predicted": 138,
+            "true_positive": 84,
+            "precision": 0.6086956521739131,
+            "recall": 1.0,
+            "f1": 0.7567567567567568
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "scope_of_work": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 14,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "character": {
+            "gold": 85,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "termination": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "token": {
+            "gold": 6,
+            "predicted": 6,
+            "true_positive": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "character": {
+            "gold": 32,
+            "predicted": 32,
+            "true_positive": 32,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "working_hours": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 16,
+            "predicted": 20,
+            "true_positive": 16,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          },
+          "character": {
+            "gold": 108,
+            "predicted": 134,
+            "true_positive": 108,
+            "precision": 0.8059701492537313,
+            "recall": 1.0,
+            "f1": 0.8925619834710744
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      }
+    },
+    "details": [
+      {
+        "id": "C01",
+        "category": "liability",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "uncapped_financial_exposure"
+        ],
+        "gold": [
+          {
+            "start": 134,
+            "end": 189,
+            "text": "every promoter's lost receipts, with no maximum payable"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 79,
+            "end": 189,
+            "text": "responsibility. The venue may invoice the engineer for every promoter's lost receipts, with no maximum payable"
+          },
+          {
+            "start": 171,
+            "end": 181,
+            "text": "no maximum"
+          }
+        ]
+      },
+      {
+        "id": "C02",
+        "category": "employment_bond",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "financing_on_departure"
+        ],
+        "gold": [
+          {
+            "start": 98,
+            "end": 171,
+            "text": "step into the college's place as borrower for the balance of its facility"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 44,
+            "end": 50,
+            "text": "leaves"
+          },
+          {
+            "start": 98,
+            "end": 171,
+            "text": "step into the college's place as borrower for the balance of its facility"
+          }
+        ]
+      },
+      {
+        "id": "C03",
+        "category": "indemnification",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "uncapped_financial_exposure"
+        ],
+        "gold": [
+          {
+            "start": 23,
+            "end": 124,
+            "text": "Any judgment against the gallery over the exhibition is to be satisfied from the designer's own funds"
+          },
+          {
+            "start": 189,
+            "end": 248,
+            "text": "The monetary ceiling in section 2 does not govern this duty"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 27,
+            "end": 124,
+            "text": "judgment against the gallery over the exhibition is to be satisfied from the designer's own funds"
+          },
+          {
+            "start": 202,
+            "end": 238,
+            "text": "ceiling in section 2 does not govern"
+          }
+        ]
+      },
+      {
+        "id": "C04",
+        "category": "scholarship_obligations",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "third_party_award_repayment"
+        ],
+        "gold": [
+          {
+            "start": 144,
+            "end": 205,
+            "text": "recover whatever sum the foundation owes its external funders"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 144,
+            "end": 221,
+            "text": "recover whatever sum the foundation owes its external funders on that account"
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "category": "liability",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "uncapped_financial_exposure"
+        ],
+        "gold": [
+          {
+            "start": 57,
+            "end": 123,
+            "text": "lost trading revenue and all customer payouts whatever their value"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 39,
+            "end": 178,
+            "text": "exposure includes lost trading revenue and all customer payouts whatever their value. For these payments, the developer remains responsible"
+          },
+          {
+            "start": 103,
+            "end": 123,
+            "text": "whatever their value"
+          }
+        ]
+      },
+      {
+        "id": "C06",
+        "category": "indemnification",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "uncapped_financial_exposure"
+        ],
+        "gold": [
+          {
+            "start": 102,
+            "end": 157,
+            "text": "All sums it promises are then payable by the translator"
+          },
+          {
+            "start": 159,
+            "end": 215,
+            "text": "whether or not the translator contributed to the dispute"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 51,
+            "end": 142,
+            "text": "settlement it sees fit on behalf of all claimants. All sums it promises are then payable by"
+          },
+          {
+            "start": 102,
+            "end": 122,
+            "text": "All sums it promises"
+          },
+          {
+            "start": 159,
+            "end": 215,
+            "text": "whether or not the translator contributed to the dispute"
+          }
+        ]
+      },
+      {
+        "id": "C07",
+        "category": "liability",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "uncapped_financial_exposure"
+        ],
+        "gold": [
+          {
+            "start": 120,
+            "end": 157,
+            "text": "Recovery is unrestricted as to amount"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 91,
+            "end": 157,
+            "text": "shall be met by the student. Recovery is unrestricted as to amount"
+          },
+          {
+            "start": 132,
+            "end": 157,
+            "text": "unrestricted as to amount"
+          }
+        ]
+      },
+      {
+        "id": "C08",
+        "category": "payment_terms",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "completed_work_at_risk"
+        ],
+        "gold": [
+          {
+            "start": 93,
+            "end": 151,
+            "text": "earns nothing until the buyer finishes a fundraising round"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 93,
+            "end": 151,
+            "text": "earns nothing until the buyer finishes a fundraising round"
+          }
+        ]
+      },
+      {
+        "id": "C09",
+        "category": "intellectual_property",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "unrelated_work_transfer"
+        ],
+        "gold": [
+          {
+            "start": 115,
+            "end": 192,
+            "text": "projects created away from the placement and unrelated to the host's business"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 52,
+            "end": 192,
+            "text": "obtains exclusive rights to the intern's inventions, including projects created away from the placement and unrelated to the host's business"
+          }
+        ]
+      },
+      {
+        "id": "C10",
+        "category": "exclusivity",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "outside_work_restriction"
+        ],
+        "gold": [
+          {
+            "start": 34,
+            "end": 84,
+            "text": "must decline every outside commission for the term"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 34,
+            "end": 84,
+            "text": "must decline every outside commission for the term"
+          }
+        ]
+      },
+      {
+        "id": "C11",
+        "category": "non_compete",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "broad_post_contract_restriction"
+        ],
+        "gold": [
+          {
+            "start": 91,
+            "end": 144,
+            "text": "may not accept work from any business in the industry"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 27,
+            "end": 40,
+            "text": "twelve months"
+          },
+          {
+            "start": 41,
+            "end": 54,
+            "text": "after leaving"
+          },
+          {
+            "start": 91,
+            "end": 128,
+            "text": "may not accept work from any business"
+          }
+        ]
+      },
+      {
+        "id": "C12",
+        "category": "employment_bond",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "early_exit_fixed_charge"
+        ],
+        "gold": [
+          {
+            "start": 57,
+            "end": 130,
+            "text": "must pay ₹90,000 even if the host delivered none of the promised teaching"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 33,
+            "end": 44,
+            "text": "withdrawing"
+          },
+          {
+            "start": 57,
+            "end": 131,
+            "text": "must pay ₹90,000 even if the host delivered none of the promised teaching."
+          }
+        ]
+      },
+      {
+        "id": "C13",
+        "category": "termination",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "completed_work_at_risk"
+        ],
+        "gold": [
+          {
+            "start": 50,
+            "end": 82,
+            "text": "owes no fee for delivered assets"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 50,
+            "end": 82,
+            "text": "owes no fee for delivered assets"
+          }
+        ]
+      },
+      {
+        "id": "C14",
+        "category": "contract_modification",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "retrospective_changes"
+        ],
+        "gold": [
+          {
+            "start": 113,
+            "end": 168,
+            "text": "Those rates take effect for design hours already worked"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 38,
+            "end": 168,
+            "text": "post new rates on its dashboard without obtaining the designer's approval. Those rates take effect for design hours already worked"
+          }
+        ]
+      },
+      {
+        "id": "C15",
+        "category": "working_hours",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "unfunded_callouts"
+        ],
+        "gold": [
+          {
+            "start": 61,
+            "end": 169,
+            "text": "report to the hospital whenever requested after rostered shifts, without time off or an additional allowance"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 35,
+            "end": 169,
+            "text": "must remain reachable and report to the hospital whenever requested after rostered shifts, without time off or an additional allowance"
+          }
+        ]
+      },
+      {
+        "id": "C16",
+        "category": "refund_policy",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "full_refund_after_use"
+        ],
+        "gold": [
+          {
+            "start": 83,
+            "end": 120,
+            "text": "recover the whole price for any error"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 38,
+            "end": 157,
+            "text": "keeps and uses the commissioned typeface can recover the whole price for any error, even an issue confined to one glyph"
+          }
+        ]
+      },
+      {
+        "id": "C17",
+        "category": "compensation_and_stipend",
+        "expected": "Medium",
+        "predicted": "Uncertain",
+        "rules": [
+          "stipend_review_timing"
+        ],
+        "gold": [
+          {
+            "start": 123,
+            "end": 162,
+            "text": "does not give a deadline for the review"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 23,
+            "end": 64,
+            "text": "The stipend follows attendance clearance."
+          },
+          {
+            "start": 65,
+            "end": 163,
+            "text": "The supervisor is to review attendance, but the agreement does not give a deadline for the review."
+          }
+        ]
+      },
+      {
+        "id": "C18",
+        "category": "scope_of_work",
+        "expected": "Medium",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [
+          {
+            "start": 74,
+            "end": 159,
+            "text": "The scope of those revisions and their turnaround are left for the production meeting"
+          }
+        ],
+        "predictions": []
+      },
+      {
+        "id": "C19",
+        "category": "confidentiality",
+        "expected": "Medium",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [
+          {
+            "start": 94,
+            "end": 149,
+            "text": "There is no timeframe in which the company must respond"
+          }
+        ],
+        "predictions": []
+      },
+      {
+        "id": "C20",
+        "category": "liability",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "C21",
+        "category": "indemnification",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "C22",
+        "category": "intellectual_property",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "C23",
+        "category": "employment_bond",
+        "expected": "Low",
+        "predicted": "Uncertain",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "C24",
+        "category": "payment_terms",
+        "expected": "Low",
+        "predicted": "Uncertain",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "C25",
+        "category": "liability",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "linked_exposure_review"
+        ],
+        "gold": [
+          {
+            "start": 62,
+            "end": 75,
+            "text": "without limit"
+          },
+          {
+            "start": 132,
+            "end": 176,
+            "text": "liability is limited to the fees it received"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 38,
+            "end": 97,
+            "text": "must pay for all damage without limit, subject to section 2"
+          },
+          {
+            "start": 62,
+            "end": 75,
+            "text": "without limit"
+          },
+          {
+            "start": 145,
+            "end": 176,
+            "text": "limited to the fees it received"
+          }
+        ]
+      },
+      {
+        "id": "C26",
+        "category": "scholarship_obligations",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "missing_exception_terms"
+        ],
+        "gold": [
+          {
+            "start": 92,
+            "end": 115,
+            "text": "Annex D is not included"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 54,
+            "end": 115,
+            "text": "subject to the exceptions in Annex D. Annex D is not included"
+          }
+        ]
+      },
+      {
+        "id": "C27",
+        "category": "ownership_of_deliverables",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "linked_timing_conflict"
+        ],
+        "gold": [
+          {
+            "start": 47,
+            "end": 68,
+            "text": "transfers on delivery"
+          },
+          {
+            "start": 112,
+            "end": 163,
+            "text": "No rights transfer until the buyer's payment clears"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 47,
+            "end": 68,
+            "text": "transfers on delivery"
+          },
+          {
+            "start": 96,
+            "end": 163,
+            "text": "Additional Term\nNo rights transfer until the buyer's payment clears"
+          }
+        ]
+      },
+      {
+        "id": "C28",
+        "category": "compensation_and_stipend",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "missing_exception_terms"
+        ],
+        "gold": [
+          {
+            "start": 74,
+            "end": 156,
+            "text": "except when the learner attends compulsory sessions listed in the missing schedule"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 74,
+            "end": 156,
+            "text": "except when the learner attends compulsory sessions listed in the missing schedule"
+          }
+        ]
+      },
+      {
+        "id": "C29",
+        "category": "payment_terms",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "linked_timing_conflict"
+        ],
+        "gold": [
+          {
+            "start": 40,
+            "end": 78,
+            "text": "payable after the whole programme ends"
+          },
+          {
+            "start": 137,
+            "end": 177,
+            "text": "pay each accepted release within 10 days"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 40,
+            "end": 78,
+            "text": "payable after the whole programme ends"
+          },
+          {
+            "start": 106,
+            "end": 177,
+            "text": "Additional Term\nThe buyer will pay each accepted release within 10 days"
+          }
+        ]
+      }
+    ]
+  },
+  "development_regressions": {
+    "reused_during_development": true,
+    "sha256": "9fffbadf8f4979e30ab41487cc14d143037553b46cb19e261f57943fe00307a9",
+    "records": 2,
+    "risk": {
+      "critical": {
+        "detected": 1,
+        "total": 1
+      },
+      "high": {
+        "detected": 0,
+        "total": 0
+      },
+      "serious_false_negatives": 0,
+      "serious_false_positives": 0,
+      "uncertain": 1,
+      "gold_uncertain_detected": 1,
+      "gold_uncertain": 1
+    },
+    "evidence": {
+      "exact": {
+        "gold": 3,
+        "predicted": 4,
+        "true_positive": 1,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "f1": 0.2857142857142857
+      },
+      "token": {
+        "gold": 19,
+        "predicted": 31,
+        "true_positive": 17,
+        "precision": 0.5483870967741935,
+        "recall": 0.8947368421052632,
+        "f1": 0.68
+      },
+      "character": {
+        "gold": 118,
+        "predicted": 180,
+        "true_positive": 105,
+        "precision": 0.5833333333333334,
+        "recall": 0.8898305084745762,
+        "f1": 0.7046979865771812
+      }
+    },
+    "multiple_spans": {
+      "cases": 1,
+      "exact_set_matches": 0,
+      "all_gold_matched_at_iou_50": 1
+    },
+    "by_category": {
+      "liability": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 3,
+            "true_positive": 1,
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4
+          },
+          "token": {
+            "gold": 10,
+            "predicted": 19,
+            "true_positive": 8,
+            "precision": 0.42105263157894735,
+            "recall": 0.8,
+            "f1": 0.5517241379310345
+          },
+          "character": {
+            "gold": 57,
+            "predicted": 103,
+            "true_positive": 44,
+            "precision": 0.42718446601941745,
+            "recall": 0.7719298245614035,
+            "f1": 0.55
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 1
+        }
+      },
+      "scholarship_obligations": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 9,
+            "predicted": 12,
+            "true_positive": 9,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571428571428571
+          },
+          "character": {
+            "gold": 61,
+            "predicted": 77,
+            "true_positive": 61,
+            "precision": 0.7922077922077922,
+            "recall": 1.0,
+            "f1": 0.8840579710144928
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      }
+    },
+    "details": [
+      {
+        "id": "DEV-C04",
+        "category": "scholarship_obligations",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "third_party_award_repayment"
+        ],
+        "gold": [
+          {
+            "start": 144,
+            "end": 205,
+            "text": "recover whatever sum the foundation owes its external funders"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 144,
+            "end": 221,
+            "text": "recover whatever sum the foundation owes its external funders on that account"
+          }
+        ]
+      },
+      {
+        "id": "DEV-spacing",
+        "category": "liability",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "linked_exposure_review"
+        ],
+        "gold": [
+          {
+            "start": 75,
+            "end": 93,
+            "text": "no  monetary limit"
+          },
+          {
+            "start": 154,
+            "end": 193,
+            "text": "liability is capped at the project fees"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 38,
+            "end": 115,
+            "text": "must pay all third-party losses with no  monetary limit, subject to Section 2"
+          },
+          {
+            "start": 75,
+            "end": 93,
+            "text": "no  monetary limit"
+          },
+          {
+            "start": 167,
+            "end": 193,
+            "text": "capped at the project fees"
+          }
+        ]
+      }
+    ]
+  },
+  "prior_challenge_recheck": {
+    "reused_during_development": true,
+    "sha256": "9932d053d407d0d18ec6400c3519be654017e842f9be0e6a8f77a5032a61529a",
+    "records": 16,
+    "risk": {
+      "critical": {
+        "detected": 3,
+        "total": 3
+      },
+      "high": {
+        "detected": 4,
+        "total": 4
+      },
+      "serious_false_negatives": 0,
+      "serious_false_positives": 0,
+      "uncertain": 4,
+      "gold_uncertain_detected": 4,
+      "gold_uncertain": 4
+    },
+    "evidence": {
+      "exact": {
+        "gold": 20,
+        "predicted": 20,
+        "true_positive": 5,
+        "precision": 0.25,
+        "recall": 0.25,
+        "f1": 0.25
+      },
+      "token": {
+        "gold": 166,
+        "predicted": 153,
+        "true_positive": 136,
+        "precision": 0.8888888888888888,
+        "recall": 0.8192771084337349,
+        "f1": 0.8526645768025078
+      },
+      "character": {
+        "gold": 1036,
+        "predicted": 983,
+        "true_positive": 865,
+        "precision": 0.8799593082400814,
+        "recall": 0.834942084942085,
+        "f1": 0.8568598315998018
+      }
+    },
+    "multiple_spans": {
+      "cases": 8,
+      "exact_set_matches": 0,
+      "all_gold_matched_at_iou_50": 4
+    },
+    "by_category": {
+      "dispute_resolution": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 0,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 0,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "character": {
+            "gold": 0,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "indemnification": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 2,
+            "true_positive": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "token": {
+            "gold": 12,
+            "predicted": 12,
+            "true_positive": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "character": {
+            "gold": 72,
+            "predicted": 73,
+            "true_positive": 72,
+            "precision": 0.9863013698630136,
+            "recall": 1.0,
+            "f1": 0.993103448275862
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 1
+        }
+      },
+      "intellectual_property": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 1,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 13,
+            "predicted": 14,
+            "true_positive": 13,
+            "precision": 0.9285714285714286,
+            "recall": 1.0,
+            "f1": 0.9629629629629629
+          },
+          "character": {
+            "gold": 103,
+            "predicted": 110,
+            "true_positive": 103,
+            "precision": 0.9363636363636364,
+            "recall": 1.0,
+            "f1": 0.9671361502347418
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "liability": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 3,
+            "predicted": 3,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 21,
+            "predicted": 19,
+            "true_positive": 19,
+            "precision": 1.0,
+            "recall": 0.9047619047619048,
+            "f1": 0.95
+          },
+          "character": {
+            "gold": 120,
+            "predicted": 109,
+            "true_positive": 107,
+            "precision": 0.981651376146789,
+            "recall": 0.8916666666666667,
+            "f1": 0.9344978165938864
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "ownership_of_deliverables": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 2,
+            "predicted": 2,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 11,
+            "predicted": 16,
+            "true_positive": 11,
+            "precision": 0.6875,
+            "recall": 1.0,
+            "f1": 0.8148148148148148
+          },
+          "character": {
+            "gold": 77,
+            "predicted": 120,
+            "true_positive": 77,
+            "precision": 0.6416666666666667,
+            "recall": 1.0,
+            "f1": 0.7817258883248731
+          }
+        },
+        "multiple_spans": {
+          "cases": 1,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "payment_terms": {
+        "cases": 2,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "token": {
+            "gold": 9,
+            "predicted": 9,
+            "true_positive": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "character": {
+            "gold": 56,
+            "predicted": 56,
+            "true_positive": 56,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "scholarship_obligations": {
+        "cases": 7,
+        "evidence": {
+          "exact": {
+            "gold": 9,
+            "predicted": 10,
+            "true_positive": 2,
+            "precision": 0.2,
+            "recall": 0.2222222222222222,
+            "f1": 0.21052631578947367
+          },
+          "token": {
+            "gold": 88,
+            "predicted": 71,
+            "true_positive": 60,
+            "precision": 0.8450704225352113,
+            "recall": 0.6818181818181818,
+            "f1": 0.7547169811320755
+          },
+          "character": {
+            "gold": 525,
+            "predicted": 432,
+            "true_positive": 367,
+            "precision": 0.8495370370370371,
+            "recall": 0.699047619047619,
+            "f1": 0.7669801462904912
+          }
+        },
+        "multiple_spans": {
+          "cases": 4,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 3
+        }
+      },
+      "scope_of_work": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 0,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 0,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "character": {
+            "gold": 0,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      },
+      "working_hours": {
+        "cases": 1,
+        "evidence": {
+          "exact": {
+            "gold": 1,
+            "predicted": 1,
+            "true_positive": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "token": {
+            "gold": 12,
+            "predicted": 12,
+            "true_positive": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "character": {
+            "gold": 83,
+            "predicted": 83,
+            "true_positive": 83,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "multiple_spans": {
+          "cases": 0,
+          "exact_set_matches": 0,
+          "all_gold_matched_at_iou_50": 0
+        }
+      }
+    },
+    "details": [
+      {
+        "id": "F01",
+        "category": "scholarship_obligations",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "third_party_award_repayment"
+        ],
+        "gold": [
+          {
+            "start": 23,
+            "end": 60,
+            "text": "If the municipal bursary is cancelled"
+          },
+          {
+            "start": 62,
+            "end": 153,
+            "text": "the scholar must reimburse the academy for every amount its bank demands, without a ceiling"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 23,
+            "end": 60,
+            "text": "If the municipal bursary is cancelled"
+          },
+          {
+            "start": 79,
+            "end": 153,
+            "text": "reimburse the academy for every amount its bank demands, without a ceiling"
+          }
+        ]
+      },
+      {
+        "id": "F02",
+        "category": "scholarship_obligations",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "third_party_award_repayment"
+        ],
+        "gold": [
+          {
+            "start": 23,
+            "end": 105,
+            "text": "The fellow must repay the sponsor for the funding shortfall described in Section 2"
+          },
+          {
+            "start": 162,
+            "end": 256,
+            "text": "If its facility is withdrawn, the sponsor's outstanding debt is due in full and no cap applies"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 39,
+            "end": 105,
+            "text": "repay the sponsor for the funding shortfall described in Section 2"
+          },
+          {
+            "start": 242,
+            "end": 256,
+            "text": "no cap applies"
+          }
+        ]
+      },
+      {
+        "id": "F03",
+        "category": "scholarship_obligations",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "third_party_award_repayment"
+        ],
+        "gold": [
+          {
+            "start": 23,
+            "end": 52,
+            "text": "If the donor suspends funding"
+          },
+          {
+            "start": 54,
+            "end": 142,
+            "text": "the recipient must return the entire bursary, including amounts already spent on tuition"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 23,
+            "end": 52,
+            "text": "If the donor suspends funding"
+          },
+          {
+            "start": 73,
+            "end": 142,
+            "text": "return the entire bursary, including amounts already spent on tuition"
+          }
+        ]
+      },
+      {
+        "id": "F04",
+        "category": "scholarship_obligations",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "F05",
+        "category": "scholarship_obligations",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "missing_exception_terms"
+        ],
+        "gold": [
+          {
+            "start": 117,
+            "end": 143,
+            "text": "Schedule C is not attached"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 94,
+            "end": 143,
+            "text": "subject to Schedule C. Schedule C is not attached"
+          }
+        ]
+      },
+      {
+        "id": "F06",
+        "category": "scholarship_obligations",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "F07",
+        "category": "indemnification",
+        "expected": "Critical",
+        "predicted": "Critical",
+        "rules": [
+          "uncapped_financial_exposure"
+        ],
+        "gold": [
+          {
+            "start": 43,
+            "end": 98,
+            "text": "must cover all expenses of defending third-party claims"
+          },
+          {
+            "start": 99,
+            "end": 116,
+            "text": "without a ceiling"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 43,
+            "end": 116,
+            "text": "must cover all expenses of defending third-party claims without a ceiling"
+          },
+          {
+            "start": 99,
+            "end": 116,
+            "text": "without a ceiling"
+          }
+        ]
+      },
+      {
+        "id": "F08",
+        "category": "liability",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "linked_exposure_review"
+        ],
+        "gold": [
+          {
+            "start": 39,
+            "end": 73,
+            "text": "must pay all damages without limit"
+          },
+          {
+            "start": 75,
+            "end": 95,
+            "text": "subject to Section 2"
+          },
+          {
+            "start": 135,
+            "end": 201,
+            "text": "liability is capped at the total amount paid for the illustrations"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 39,
+            "end": 95,
+            "text": "must pay all damages without limit, subject to Section 2"
+          },
+          {
+            "start": 60,
+            "end": 73,
+            "text": "without limit"
+          },
+          {
+            "start": 148,
+            "end": 201,
+            "text": "capped at the total amount paid for the illustrations"
+          }
+        ]
+      },
+      {
+        "id": "F09",
+        "category": "payment_terms",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "completed_work_at_risk"
+        ],
+        "gold": [
+          {
+            "start": 90,
+            "end": 146,
+            "text": "earns nothing until the venue secures its cultural grant"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 90,
+            "end": 146,
+            "text": "earns nothing until the venue secures its cultural grant"
+          }
+        ]
+      },
+      {
+        "id": "F10",
+        "category": "payment_terms",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "F11",
+        "category": "intellectual_property",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "unrelated_work_transfer"
+        ],
+        "gold": [
+          {
+            "start": 35,
+            "end": 86,
+            "text": "obtains exclusive rights to the intern's inventions"
+          },
+          {
+            "start": 93,
+            "end": 145,
+            "text": "unrelated projects created independently on weekends"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 35,
+            "end": 145,
+            "text": "obtains exclusive rights to the intern's inventions, even unrelated projects created independently on weekends"
+          }
+        ]
+      },
+      {
+        "id": "F12",
+        "category": "ownership_of_deliverables",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "linked_timing_conflict"
+        ],
+        "gold": [
+          {
+            "start": 53,
+            "end": 74,
+            "text": "transfers on delivery"
+          },
+          {
+            "start": 123,
+            "end": 179,
+            "text": "No ownership transfers until the client's payment clears"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 53,
+            "end": 101,
+            "text": "transfers on delivery, notwithstanding Section 2"
+          },
+          {
+            "start": 107,
+            "end": 179,
+            "text": "Additional Term\nNo ownership transfers until the client's payment clears"
+          }
+        ]
+      },
+      {
+        "id": "F13",
+        "category": "scope_of_work",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "F14",
+        "category": "dispute_resolution",
+        "expected": "Low",
+        "predicted": "Low",
+        "rules": [],
+        "gold": [],
+        "predictions": []
+      },
+      {
+        "id": "F15",
+        "category": "scholarship_obligations",
+        "expected": "Uncertain",
+        "predicted": "Uncertain",
+        "rules": [
+          "third_party_award_repayment"
+        ],
+        "gold": [
+          {
+            "start": 67,
+            "end": 101,
+            "text": "the fellow must repay the provider"
+          },
+          {
+            "start": 209,
+            "end": 253,
+            "text": "after the insurer closes the funding account"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 23,
+            "end": 65,
+            "text": "If the insurer cancels the placement grant"
+          },
+          {
+            "start": 83,
+            "end": 101,
+            "text": "repay the provider"
+          },
+          {
+            "start": 219,
+            "end": 253,
+            "text": "insurer closes the funding account"
+          }
+        ]
+      },
+      {
+        "id": "F16",
+        "category": "working_hours",
+        "expected": "High",
+        "predicted": "High",
+        "rules": [
+          "unfunded_callouts"
+        ],
+        "gold": [
+          {
+            "start": 38,
+            "end": 121,
+            "text": "must report whenever requested after normal shift hours, without any additional pay"
+          }
+        ],
+        "predictions": [
+          {
+            "start": 38,
+            "end": 121,
+            "text": "must report whenever requested after normal shift hours, without any additional pay"
+          }
+        ]
+      }
+    ]
+  },
+  "frozen_sfcrd_recheck": {
+    "records": 510,
+    "full_clause_gold": 367,
+    "previously_published": 0.013307804591382153,
+    "results": {
+      "legacy": {
+        "risk": {
+          "records": 510,
+          "accuracy": 0.29411764705882354,
+          "macro_f1": 0.25691492445440234,
+          "weighted_f1": 0.2164659227938439,
+          "precision": 0.5039697224558453,
+          "recall": 0.304622117847057,
+          "per_label": {
+            "Critical": {
+              "precision": 1.0,
+              "recall": 0.3181818181818182,
+              "f1-score": 0.4827586206896552,
+              "support": 22.0
+            },
+            "High": {
+              "precision": 1.0,
+              "recall": 0.04419889502762431,
+              "f1-score": 0.08465608465608465,
+              "support": 181.0
+            },
+            "Medium": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 86.0
+            },
+            "Low": {
+              "precision": 0.33448275862068966,
+              "recall": 0.7028985507246377,
+              "f1-score": 0.4532710280373832,
+              "support": 138.0
+            },
+            "Uncertain": {
+              "precision": 0.18536585365853658,
+              "recall": 0.4578313253012048,
+              "f1-score": 0.2638888888888889,
+              "support": 83.0
+            }
+          },
+          "labels": [
+            "Critical",
+            "High",
+            "Medium",
+            "Low",
+            "Uncertain"
+          ],
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0,
+              9,
+              6
+            ],
+            [
+              0,
+              8,
+              0,
+              90,
+              83
+            ],
+            [
+              0,
+              0,
+              0,
+              49,
+              37
+            ],
+            [
+              0,
+              0,
+              0,
+              97,
+              41
+            ],
+            [
+              0,
+              0,
+              0,
+              45,
+              38
+            ]
+          ],
+          "calibration_bins": [
+            {
+              "from": 0.9,
+              "n": 510,
+              "mean_confidence": 1.0,
+              "observed_accuracy": 0.29411764705882354
+            }
+          ],
+          "expected_calibration_error": 0.7058823529411764,
+          "critical_recall": 0.3181818181818182,
+          "high_risk_false_negative_rate": 0.9261083743842364
+        },
+        "evidence": {
+          "exact": {
+            "gold": 372,
+            "predicted": 15,
+            "true_positive": 2,
+            "precision": 0.13333333333333333,
+            "recall": 0.005376344086021506,
+            "f1": 0.0103359173126615
+          },
+          "token": {
+            "gold": 7771,
+            "predicted": 46,
+            "true_positive": 42,
+            "precision": 0.9130434782608695,
+            "recall": 0.0054047098185561705,
+            "f1": 0.010745810413201995
+          },
+          "character": {
+            "gold": 52373,
+            "predicted": 378,
+            "true_positive": 351,
+            "precision": 0.9285714285714286,
+            "recall": 0.0067019265652149005,
+            "f1": 0.013307804591382155
+          }
+        }
+      },
+      "hybrid": {
+        "risk": {
+          "records": 510,
+          "accuracy": 0.35490196078431374,
+          "macro_f1": 0.3825965353785188,
+          "weighted_f1": 0.31848395710347305,
+          "precision": 0.46271978079401366,
+          "recall": 0.41090763157449317,
+          "per_label": {
+            "Critical": {
+              "precision": 1.0,
+              "recall": 0.7727272727272727,
+              "f1-score": 0.8717948717948718,
+              "support": 22.0
+            },
+            "High": {
+              "precision": 0.7608695652173914,
+              "recall": 0.19337016574585636,
+              "f1-score": 0.30837004405286345,
+              "support": 181.0
+            },
+            "Medium": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 86.0
+            },
+            "Low": {
+              "precision": 0.3688212927756654,
+              "recall": 0.7028985507246377,
+              "f1-score": 0.4837905236907731,
+              "support": 138.0
+            },
+            "Uncertain": {
+              "precision": 0.1839080459770115,
+              "recall": 0.3855421686746988,
+              "f1-score": 0.2490272373540856,
+              "support": 83.0
+            }
+          },
+          "labels": [
+            "Critical",
+            "High",
+            "Medium",
+            "Low",
+            "Uncertain"
+          ],
+          "confusion_matrix": [
+            [
+              17,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              35,
+              5,
+              72,
+              69
+            ],
+            [
+              0,
+              0,
+              0,
+              49,
+              37
+            ],
+            [
+              0,
+              5,
+              0,
+              97,
+              36
+            ],
+            [
+              0,
+              6,
+              0,
+              45,
+              32
+            ]
+          ],
+          "calibration_bins": [
+            {
+              "from": 0.9,
+              "n": 510,
+              "mean_confidence": 1.0,
+              "observed_accuracy": 0.35490196078431374
+            }
+          ],
+          "expected_calibration_error": 0.6450980392156862,
+          "critical_recall": 0.7727272727272727,
+          "high_risk_false_negative_rate": 0.7438423645320197
+        },
+        "evidence": {
+          "exact": {
+            "gold": 372,
+            "predicted": 107,
+            "true_positive": 7,
+            "precision": 0.06542056074766354,
+            "recall": 0.01881720430107527,
+            "f1": 0.029227557411273485
+          },
+          "token": {
+            "gold": 7771,
+            "predicted": 876,
+            "true_positive": 777,
+            "precision": 0.886986301369863,
+            "recall": 0.09998713164328915,
+            "f1": 0.17971550826876373
+          },
+          "character": {
+            "gold": 52373,
+            "predicted": 6030,
+            "true_positive": 5375,
+            "precision": 0.8913764510779436,
+            "recall": 0.10262921734481507,
+            "f1": 0.18406588702635138
+          }
+        }
+      }
+    }
+  }
+}

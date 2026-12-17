@@ -1,0 +1,224 @@
+[
+  {
+    "id": "cuad",
+    "title": "cuad",
+    "organization": "The Atticus Project",
+    "source_url": "https://huggingface.co/datasets/theatticusproject/cuad",
+    "license": "CC BY 4.0",
+    "data_origin": "real_public",
+    "jurisdiction": null,
+    "files": [
+      {
+        "file": "data/public_datasets/cuad/release.json",
+        "source_url": "https://huggingface.co/datasets/theatticusproject/cuad/resolve/a3c393f5d103fd0c516374e4fdff676c8176dcb1/CUAD_v1/CUAD_v1.json",
+        "downloaded_at": "2026-12-04T11:10:46.048487+00:00",
+        "sha256": "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae",
+        "bytes": 40128638,
+        "unit": "question records",
+        "records": 20910,
+        "documents": 510,
+        "positive_spans": 13823,
+        "schema": [
+          "title",
+          "paragraphs",
+          "context",
+          "qas",
+          "answers",
+          "answer_start"
+        ],
+        "status": "inspected"
+      }
+    ],
+    "records": 20910,
+    "status": "downloaded"
+  },
+  {
+    "id": "ledgar",
+    "title": "ledgar",
+    "organization": "LexGLUE / CoastalCPH",
+    "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue",
+    "license": "CC BY 4.0 repository tag; review underlying terms before redistribution",
+    "data_origin": "real_public",
+    "jurisdiction": null,
+    "files": [
+      {
+        "file": "data/public_datasets/ledgar/train.parquet",
+        "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/ledgar/train-00000-of-00001.parquet",
+        "downloaded_at": "2026-12-04T11:10:42.202145+00:00",
+        "sha256": "e2901d9e019f5652dadda839d488155c681e50b90bd33f00574949418827867d",
+        "bytes": 20897973,
+        "unit": "provisions",
+        "records": 60000,
+        "schema": {
+          "text": "string",
+          "label": "int64"
+        },
+        "status": "inspected"
+      },
+      {
+        "file": "data/public_datasets/ledgar/validation.parquet",
+        "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/ledgar/validation-00000-of-00001.parquet",
+        "downloaded_at": "2026-12-04T11:10:47.002599+00:00",
+        "sha256": "55ef0deada1ed75bbf13c68fdd1c1a1ebfa5b09176d5e68b92499234f51d6c9f",
+        "bytes": 3439104,
+        "unit": "provisions",
+        "records": 10000,
+        "schema": {
+          "text": "string",
+          "label": "int64"
+        },
+        "status": "inspected"
+      },
+      {
+        "file": "data/public_datasets/ledgar/test.parquet",
+        "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/ledgar/test-00000-of-00001.parquet",
+        "downloaded_at": "2026-12-04T11:10:48.475584+00:00",
+        "sha256": "af9ed0ec09545d39449ffddca3996a1a7774e2bd0a9d6fc09d4e9dd067892a7a",
+        "bytes": 3313508,
+        "unit": "provisions",
+        "records": 10000,
+        "schema": {
+          "text": "string",
+          "label": "int64"
+        },
+        "status": "inspected"
+      }
+    ],
+    "records": 80000,
+    "status": "downloaded"
+  },
+  {
+    "id": "unfair_tos",
+    "title": "unfair_tos",
+    "organization": "LexGLUE / CoastalCPH",
+    "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue",
+    "license": "CC BY 4.0 repository tag; review underlying terms before redistribution",
+    "data_origin": "real_public",
+    "jurisdiction": null,
+    "files": [
+      {
+        "file": "data/public_datasets/unfair_tos/train.parquet",
+        "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/unfair_tos/train-00000-of-00001.parquet",
+        "downloaded_at": "2026-12-04T11:10:43.345822+00:00",
+        "sha256": "09d6d53aa05a1338d399da97f36cae171ca0a85990402318d134a8c668c86182",
+        "bytes": 500893,
+        "unit": "sentences",
+        "records": 5532,
+        "schema": {
+          "text": "string",
+          "labels": "list<item: int64>"
+        },
+        "status": "inspected"
+      },
+      {
+        "file": "data/public_datasets/unfair_tos/validation.parquet",
+        "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/unfair_tos/validation-00000-of-00001.parquet",
+        "downloaded_at": "2026-12-04T11:10:46.967363+00:00",
+        "sha256": "6429ccec1085241b05083880fb73548361bc8fd05a6764152f9b8e43e4c177e6",
+        "bytes": 217847,
+        "unit": "sentences",
+        "records": 2275,
+        "schema": {
+          "text": "string",
+          "labels": "list<item: int64>"
+        },
+        "status": "inspected"
+      },
+      {
+        "file": "data/public_datasets/unfair_tos/test.parquet",
+        "source_url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/unfair_tos/test-00000-of-00001.parquet",
+        "downloaded_at": "2026-12-04T11:10:48.247974+00:00",
+        "sha256": "cf3a30be32f5635bc269b12685290a27b144ad837391e776a2070ff0c3a521c4",
+        "bytes": 146864,
+        "unit": "sentences",
+        "records": 1607,
+        "schema": {
+          "text": "string",
+          "labels": "list<item: int64>"
+        },
+        "status": "inspected"
+      }
+    ],
+    "records": 9414,
+    "status": "downloaded"
+  },
+  {
+    "id": "contract_nli",
+    "title": "contract_nli",
+    "organization": "Hitachi America / Stanford NLP",
+    "source_url": "https://stanfordnlp.github.io/contract-nli/",
+    "license": "CC BY 4.0 and publisher download terms",
+    "data_origin": "real_public",
+    "jurisdiction": null,
+    "files": [
+      {
+        "file": "data/public_datasets/contract_nli/release.zip",
+        "source_url": "https://stanfordnlp.github.io/contract-nli/resources/contract-nli.zip",
+        "downloaded_at": "2026-12-04T11:10:48.096972+00:00",
+        "sha256": "e03fc77bbf8b53e2976a250e81d8a294bc3d5e5fb014521e477dee9340d6287b",
+        "bytes": 65362913,
+        "unit": "NDA documents",
+        "records": 607,
+        "splits": {
+          "test": 123,
+          "dev": 61,
+          "train": 423
+        },
+        "schema": [
+          "labels",
+          "documents",
+          "spans",
+          "annotation_sets"
+        ],
+        "status": "inspected"
+      }
+    ],
+    "records": 607,
+    "status": "downloaded"
+  },
+  {
+    "id": "legalbench_contract_qa",
+    "title": "legalbench_contract_qa",
+    "organization": "Stanford Hazy Research",
+    "source_url": "https://hazyresearch.stanford.edu/legalbench/tasks/contract_qa.html",
+    "license": "CC BY 4.0 for contract_qa task",
+    "data_origin": "real_public",
+    "jurisdiction": null,
+    "files": [
+      {
+        "file": "data/public_datasets/legalbench_contract_qa/train.tsv",
+        "source_url": "https://huggingface.co/datasets/nguha/legalbench/resolve/daec8237410aa23e3faf4bc41ad8b3a7e1696826/data/contract_qa/train.tsv",
+        "downloaded_at": "2026-12-04T11:10:46.722873+00:00",
+        "sha256": "5d6d72633c0845d09a81cc6661cac0bd07af868a92883fa9f3927c8cbde374d4",
+        "bytes": 2339,
+        "unit": "examples",
+        "records": 8,
+        "schema": [
+          "index",
+          "question",
+          "text",
+          "answer"
+        ],
+        "status": "inspected"
+      },
+      {
+        "file": "data/public_datasets/legalbench_contract_qa/test.tsv",
+        "source_url": "https://huggingface.co/datasets/nguha/legalbench/resolve/daec8237410aa23e3faf4bc41ad8b3a7e1696826/data/contract_qa/test.tsv",
+        "downloaded_at": "2026-12-04T11:10:47.580131+00:00",
+        "sha256": "455172433b20da3cf5688a7a1a05020e133c2454e9ef1261d094a411df6de279",
+        "bytes": 25437,
+        "unit": "examples",
+        "records": 80,
+        "schema": [
+          "index",
+          "question",
+          "text",
+          "answer"
+        ],
+        "status": "inspected"
+      }
+    ],
+    "records": 88,
+    "status": "downloaded"
+  }
+]

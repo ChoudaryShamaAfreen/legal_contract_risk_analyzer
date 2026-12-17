@@ -1,0 +1,1022 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "task": "clause",
+  "config": {
+    "task": "clause",
+    "limit": 0,
+    "benchmark_per_label": 32,
+    "seed": 27
+  },
+  "train_records": 356,
+  "validation_records": 265,
+  "train_seconds": 0.21911866596201435,
+  "inference_ms_per_clause": 0.07463785458904368,
+  "validation_selected_threshold": 0.45,
+  "results": {
+    "all": {
+      "records": 282,
+      "accuracy": 0.776595744680851,
+      "macro_f1": 0.39336685643365493,
+      "weighted_f1": 0.8434185212116567,
+      "precision": 0.433603400320042,
+      "recall": 0.3664522058823529,
+      "per_label": {
+        "intellectual_property": {
+          "precision": 1.0,
+          "recall": 0.9705882352941176,
+          "f1-score": 0.9850746268656716,
+          "support": 34.0
+        },
+        "confidentiality": {
+          "precision": 0.9696969696969697,
+          "recall": 0.9411764705882353,
+          "f1-score": 0.9552238805970149,
+          "support": 34.0
+        },
+        "payment_terms": {
+          "precision": 0.8518518518518519,
+          "recall": 0.6764705882352942,
+          "f1-score": 0.7540983606557377,
+          "support": 34.0
+        },
+        "liability": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "indemnification": {
+          "precision": 0.9310344827586207,
+          "recall": 0.84375,
+          "f1-score": 0.8852459016393442,
+          "support": 32.0
+        },
+        "termination": {
+          "precision": 0.9565217391304348,
+          "recall": 0.6470588235294118,
+          "f1-score": 0.7719298245614035,
+          "support": 34.0
+        },
+        "non_compete": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "exclusivity": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "employment_bond": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "dispute_resolution": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 32.0
+        },
+        "scope_of_work": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 16.0
+        },
+        "contract_modification": {
+          "precision": 0.9629629629629629,
+          "recall": 0.8125,
+          "f1-score": 0.8813559322033898,
+          "support": 32.0
+        },
+        "refund_policy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "automatic_renewal": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "data_privacy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "working_hours": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "compensation_and_stipend": {
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1-score": 0.967741935483871,
+          "support": 32.0
+        },
+        "scholarship_obligations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "ownership_of_deliverables": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        }
+      },
+      "labels": [
+        "intellectual_property",
+        "confidentiality",
+        "payment_terms",
+        "liability",
+        "indemnification",
+        "termination",
+        "non_compete",
+        "exclusivity",
+        "employment_bond",
+        "dispute_resolution",
+        "scope_of_work",
+        "contract_modification",
+        "refund_policy",
+        "automatic_renewal",
+        "data_privacy",
+        "working_hours",
+        "compensation_and_stipend",
+        "scholarship_obligations",
+        "ownership_of_deliverables",
+        "other"
+      ],
+      "confusion_matrix": [
+        [
+          [
+            248,
+            0
+          ],
+          [
+            1,
+            33
+          ]
+        ],
+        [
+          [
+            247,
+            1
+          ],
+          [
+            2,
+            32
+          ]
+        ],
+        [
+          [
+            244,
+            4
+          ],
+          [
+            11,
+            23
+          ]
+        ],
+        [
+          [
+            280,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            248,
+            2
+          ],
+          [
+            5,
+            27
+          ]
+        ],
+        [
+          [
+            247,
+            1
+          ],
+          [
+            12,
+            22
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            250,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            266,
+            0
+          ],
+          [
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            249,
+            1
+          ],
+          [
+            6,
+            26
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            250,
+            0
+          ],
+          [
+            2,
+            30
+          ]
+        ],
+        [
+          [
+            282,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            281,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            229,
+            53
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.0,
+          "n": 27,
+          "mean_confidence": 0.08195054140361699,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.1,
+          "n": 21,
+          "mean_confidence": 0.134831482809788,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.2,
+          "n": 5,
+          "mean_confidence": 0.20695755209917593,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.4,
+          "n": 21,
+          "mean_confidence": 0.47704176209391086,
+          "observed_accuracy": 0.6666666666666666
+        },
+        {
+          "from": 0.5,
+          "n": 77,
+          "mean_confidence": 0.5603263929778006,
+          "observed_accuracy": 0.7272727272727273
+        },
+        {
+          "from": 0.6,
+          "n": 277,
+          "mean_confidence": 0.6625926132581685,
+          "observed_accuracy": 0.9314079422382672
+        },
+        {
+          "from": 0.7,
+          "n": 1101,
+          "mean_confidence": 0.7560647768938067,
+          "observed_accuracy": 0.9836512261580381
+        },
+        {
+          "from": 0.8,
+          "n": 1250,
+          "mean_confidence": 0.8519226021872602,
+          "observed_accuracy": 0.9992
+        },
+        {
+          "from": 0.9,
+          "n": 2861,
+          "mean_confidence": 0.931743442888367,
+          "observed_accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.1289590759191222
+    },
+    "real_public": {
+      "records": 256,
+      "accuracy": 0.84765625,
+      "macro_f1": 0.9103443482844698,
+      "weighted_f1": 0.9103443482844698,
+      "precision": 0.9588901295879837,
+      "recall": 0.87109375,
+      "per_label": {
+        "intellectual_property": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 32.0
+        },
+        "confidentiality": {
+          "precision": 0.96875,
+          "recall": 0.96875,
+          "f1-score": 0.96875,
+          "support": 32.0
+        },
+        "payment_terms": {
+          "precision": 0.8518518518518519,
+          "recall": 0.71875,
+          "f1-score": 0.7796610169491526,
+          "support": 32.0
+        },
+        "indemnification": {
+          "precision": 0.9310344827586207,
+          "recall": 0.84375,
+          "f1-score": 0.8852459016393442,
+          "support": 32.0
+        },
+        "termination": {
+          "precision": 0.9565217391304348,
+          "recall": 0.6875,
+          "f1-score": 0.8,
+          "support": 32.0
+        },
+        "dispute_resolution": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 32.0
+        },
+        "contract_modification": {
+          "precision": 0.9629629629629629,
+          "recall": 0.8125,
+          "f1-score": 0.8813559322033898,
+          "support": 32.0
+        },
+        "compensation_and_stipend": {
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1-score": 0.967741935483871,
+          "support": 32.0
+        }
+      },
+      "labels": [
+        "intellectual_property",
+        "confidentiality",
+        "payment_terms",
+        "indemnification",
+        "termination",
+        "dispute_resolution",
+        "contract_modification",
+        "compensation_and_stipend"
+      ],
+      "confusion_matrix": [
+        [
+          [
+            224,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            223,
+            1
+          ],
+          [
+            1,
+            31
+          ]
+        ],
+        [
+          [
+            220,
+            4
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        [
+          [
+            222,
+            2
+          ],
+          [
+            5,
+            27
+          ]
+        ],
+        [
+          [
+            223,
+            1
+          ],
+          [
+            10,
+            22
+          ]
+        ],
+        [
+          [
+            224,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            223,
+            1
+          ],
+          [
+            6,
+            26
+          ]
+        ],
+        [
+          [
+            224,
+            0
+          ],
+          [
+            2,
+            30
+          ]
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.4,
+          "n": 21,
+          "mean_confidence": 0.47704176209391086,
+          "observed_accuracy": 0.6666666666666666
+        },
+        {
+          "from": 0.5,
+          "n": 72,
+          "mean_confidence": 0.5612990160342781,
+          "observed_accuracy": 0.75
+        },
+        {
+          "from": 0.6,
+          "n": 253,
+          "mean_confidence": 0.6616051534752644,
+          "observed_accuracy": 0.9407114624505929
+        },
+        {
+          "from": 0.7,
+          "n": 949,
+          "mean_confidence": 0.7577684048136065,
+          "observed_accuracy": 0.9978925184404637
+        },
+        {
+          "from": 0.8,
+          "n": 726,
+          "mean_confidence": 0.835098264479427,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.9,
+          "n": 27,
+          "mean_confidence": 0.9183436967620471,
+          "observed_accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.21385920606424125
+    },
+    "synthetic": {
+      "records": 26,
+      "accuracy": 0.07692307692307693,
+      "macro_f1": 0.1,
+      "weighted_f1": 0.14814814814814814,
+      "precision": 0.15,
+      "recall": 0.075,
+      "per_label": {
+        "intellectual_property": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "confidentiality": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "payment_terms": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "liability": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "indemnification": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "termination": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "non_compete": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "exclusivity": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "employment_bond": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "dispute_resolution": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "scope_of_work": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 16.0
+        },
+        "contract_modification": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "refund_policy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "automatic_renewal": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "data_privacy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "working_hours": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "compensation_and_stipend": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "scholarship_obligations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "ownership_of_deliverables": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        }
+      },
+      "labels": [
+        "intellectual_property",
+        "confidentiality",
+        "payment_terms",
+        "liability",
+        "indemnification",
+        "termination",
+        "non_compete",
+        "exclusivity",
+        "employment_bond",
+        "dispute_resolution",
+        "scope_of_work",
+        "contract_modification",
+        "refund_policy",
+        "automatic_renewal",
+        "data_privacy",
+        "working_hours",
+        "compensation_and_stipend",
+        "scholarship_obligations",
+        "ownership_of_deliverables",
+        "other"
+      ],
+      "confusion_matrix": [
+        [
+          [
+            24,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            24,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            24,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            24,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            24,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            10,
+            0
+          ],
+          [
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            25,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            23
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.0,
+          "n": 2,
+          "mean_confidence": 0.09382162895898694,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.1,
+          "n": 16,
+          "mean_confidence": 0.1392155554618721,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.2,
+          "n": 5,
+          "mean_confidence": 0.20695755209917593,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.5,
+          "n": 5,
+          "mean_confidence": 0.5463206209645245,
+          "observed_accuracy": 0.4
+        },
+        {
+          "from": 0.6,
+          "n": 24,
+          "mean_confidence": 0.6730020851362836,
+          "observed_accuracy": 0.8333333333333334
+        },
+        {
+          "from": 0.7,
+          "n": 152,
+          "mean_confidence": 0.7454283104734776,
+          "observed_accuracy": 0.8947368421052632
+        },
+        {
+          "from": 0.8,
+          "n": 149,
+          "mean_confidence": 0.8584721424816001,
+          "observed_accuracy": 0.9932885906040269
+        },
+        {
+          "from": 0.9,
+          "n": 167,
+          "mean_confidence": 0.9209929669252285,
+          "observed_accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.12308875974829897
+    }
+  }
+}

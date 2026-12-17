@@ -1,0 +1,326 @@
+{
+  "section": 4,
+  "seconds": 4.829,
+  "repeat_seconds": 0.003,
+  "findings": [
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "unrelated_project_ownership",
+      "evidence": {
+        "text": "unrelated personal projects",
+        "start": 1002,
+        "end": 1029,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The provider could face a claim over unrelated projects created during the engagement. The ownership claim extends to independent work outside the commissioned project.",
+      "consequence": "The provider could face a claim over unrelated projects created during the engagement.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The ownership claim extends to independent work outside the commissioned project.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership of unrelated projects",
+      "financial_exposure": [],
+      "obligations": [
+        "unrelated personal projects",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "ollama",
+      "explanation_model": "qwen2.5:1.5b",
+      "legal_sources": [
+        {
+          "annotation_status": "source_checked",
+          "id": "IN-CA17",
+          "jurisdiction": "India",
+          "section": "17",
+          "text": "Section 17 begins with first ownership by the author and sets out exceptions, including for certain commissioned works and some work made in the course of employment. Check the type of work and any agreement affecting ownership.",
+          "title": "Copyright Act, 1957",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf"
+        }
+      ]
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "background_software_ownership",
+      "evidence": {
+        "text": "pre-existing reusable software libraries",
+        "start": 1034,
+        "end": 1074,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The provider could lose the ability to license tools it brought to the project. The assignment includes software or materials developed before the engagement.",
+      "consequence": "The provider could lose the ability to license tools it brought to the project.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment includes software or materials developed before the engagement.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership of pre-existing software",
+      "financial_exposure": [],
+      "obligations": [
+        "pre-existing reusable software libraries",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "ollama",
+      "explanation_model": "qwen2.5:1.5b",
+      "legal_sources": [
+        {
+          "annotation_status": "source_checked",
+          "id": "IN-CA17",
+          "jurisdiction": "India",
+          "section": "17",
+          "text": "Section 17 begins with first ownership by the author and sets out exceptions, including for certain commissioned works and some work made in the course of employment. Check the type of work and any agreement affecting ownership.",
+          "title": "Copyright Act, 1957",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf"
+        }
+      ]
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "reusable_library_ownership",
+      "evidence": {
+        "text": "reusable software libraries",
+        "start": 1047,
+        "end": 1074,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The client could claim control over components the provider relies on for other engagements. The assignment reaches reusable components rather than only client-specific work.",
+      "consequence": "The client could claim control over components the provider relies on for other engagements.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment reaches reusable components rather than only client-specific work.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership of reusable libraries",
+      "financial_exposure": [],
+      "obligations": [
+        "reusable software libraries",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "ollama",
+      "explanation_model": "qwen2.5:1.5b",
+      "legal_sources": [
+        {
+          "annotation_status": "source_checked",
+          "id": "IN-CA17",
+          "jurisdiction": "India",
+          "section": "17",
+          "text": "Section 17 begins with first ownership by the author and sets out exceptions, including for certain commissioned works and some work made in the course of employment. Check the type of work and any agreement affecting ownership.",
+          "title": "Copyright Act, 1957",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf"
+        }
+      ]
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "excessive_ip_scope",
+      "evidence": {
+        "text": "All intellectual property created by the Freelancer during the agreement",
+        "start": 918,
+        "end": 990,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "Work produced during the engagement can become disputed even if it was outside the agreed scope. The ownership test is when the work is created, which can extend beyond the deliverables the client commissioned.",
+      "consequence": "Work produced during the engagement can become disputed even if it was outside the agreed scope.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The ownership test is when the work is created, which can extend beyond the deliverables the client commissioned.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership beyond commissioned deliverables",
+      "financial_exposure": [],
+      "obligations": [
+        "All intellectual property created by the Freelancer during the agreement",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "ollama",
+      "explanation_model": "qwen2.5:1.5b",
+      "legal_sources": [
+        {
+          "annotation_status": "source_checked",
+          "id": "IN-CA17",
+          "jurisdiction": "India",
+          "section": "17",
+          "text": "Section 17 begins with first ownership by the author and sets out exceptions, including for certain commissioned works and some work made in the course of employment. Check the type of work and any agreement affecting ownership.",
+          "title": "Copyright Act, 1957",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf"
+        }
+      ]
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "immediate_ip_transfer",
+      "evidence": {
+        "text": "immediately",
+        "start": 1115,
+        "end": 1126,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The provider gives up ownership when the trigger occurs, reducing leverage to resolve outstanding obligations. The assignment takes effect on the stated creation, signing or delivery trigger.",
+      "consequence": "The provider gives up ownership when the trigger occurs, reducing leverage to resolve outstanding obligations.",
+      "suggestion": "Make transfer take effect after full payment for the identified deliverables.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment takes effect on the stated creation, signing or delivery trigger.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership transfers immediately",
+      "financial_exposure": [],
+      "obligations": [
+        "immediately",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "ollama",
+      "explanation_model": "qwen2.5:1.5b",
+      "legal_sources": [
+        {
+          "annotation_status": "source_checked",
+          "id": "IN-CA17",
+          "jurisdiction": "India",
+          "section": "17",
+          "text": "Section 17 begins with first ownership by the author and sets out exceptions, including for certain commissioned works and some work made in the course of employment. Check the type of work and any agreement affecting ownership.",
+          "title": "Copyright Act, 1957",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf"
+        }
+      ]
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "ip_payment_disconnect",
+      "evidence": {
+        "text": "regardless of whether payment",
+        "start": 1142,
+        "end": 1171,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        },
+        {
+          "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+          "start": 541,
+          "end": 634,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        }
+      ],
+      "explanation": "The payer can obtain ownership while the provider remains unpaid. The balance of INR 30,000 may remain outstanding while financing is unresolved. The assignment can take effect before the provider collects the full fee. Clause 2 makes payment of INR 30,000 dependent on external funding.",
+      "consequence": "The payer can obtain ownership while the provider remains unpaid. The balance of INR 30,000 may remain outstanding while financing is unresolved.",
+      "suggestion": "Tie the assignment to receipt of full payment and preserve ownership until then.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment can take effect before the provider collects the full fee. Clause 2 makes payment of INR 30,000 dependent on external funding.",
+      "affected_party": "freelancer",
+      "related": [
+        "C002"
+      ],
+      "confidence": null,
+      "title": "Ownership can transfer before full payment",
+      "financial_exposure": [
+        "INR 30,000"
+      ],
+      "obligations": [
+        "regardless of whether payment",
+        "shall belong",
+        "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+      ],
+      "uncertainty": null,
+      "provenance": "ollama",
+      "explanation_model": "qwen2.5:1.5b",
+      "legal_sources": [
+        {
+          "annotation_status": "source_checked",
+          "id": "IN-CA17",
+          "jurisdiction": "India",
+          "section": "17",
+          "text": "Section 17 begins with first ownership by the author and sets out exceptions, including for certain commissioned works and some work made in the course of employment. Check the type of work and any agreement affecting ownership.",
+          "title": "Copyright Act, 1957",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf"
+        }
+      ]
+    }
+  ]
+}

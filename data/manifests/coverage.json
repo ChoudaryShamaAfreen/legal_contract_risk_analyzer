@@ -1,0 +1,117 @@
+{
+  "documents": {
+    "synthetic": 474,
+    "public_template": 8,
+    "real_public": 478
+  },
+  "contract_documents_by_type": {
+    "internship_agreement": 41,
+    "freelance_service_agreement": 51,
+    "independent_contractor_agreement": 50,
+    "nda": 522,
+    "scholarship_agreement": 41,
+    "employment_bond": 33,
+    "research_ip_agreement": 49,
+    "consulting_agreement": 33,
+    "software_agreement": 34,
+    "training_agreement": 41,
+    "internship_offer_letter": 16,
+    "placement_agreement": 16,
+    "design_agreement": 17,
+    "other": 16
+  },
+  "real_nda_test_evidence_spans": 1374,
+  "real_nda_non_test_by_split": {
+    "validation": 61,
+    "train": 417
+  },
+  "clause_records": 8794,
+  "before_deduplication": 12727,
+  "duplicate_rows_removed": 3933,
+  "origin": {
+    "synthetic": 3088,
+    "public_template": 261,
+    "real_public": 5445
+  },
+  "split": {
+    "train": 6834,
+    "test": 510,
+    "validation": 1189,
+    "unassigned": 261
+  },
+  "contract_types": {
+    "internship_agreement": 282,
+    "internship_offer_letter": 125,
+    "training_agreement": 268,
+    "employment_bond": 175,
+    "placement_agreement": 130,
+    "scholarship_agreement": 260,
+    "research_ip_agreement": 337,
+    "freelance_service_agreement": 481,
+    "independent_contractor_agreement": 327,
+    "nda": 5692,
+    "consulting_agreement": 209,
+    "software_agreement": 237,
+    "design_agreement": 148,
+    "other": 123
+  },
+  "clause_categories": {
+    "intellectual_property": 792,
+    "working_hours": 102,
+    "liability": 210,
+    "compensation_and_stipend": 99,
+    "dispute_resolution": 199,
+    "non_compete": 186,
+    "termination": 170,
+    "ownership_of_deliverables": 155,
+    "indemnification": 201,
+    "confidentiality": 5114,
+    "data_privacy": 204,
+    "contract_modification": 200,
+    "employment_bond": 98,
+    "other": 212,
+    "scope_of_work": 218,
+    "exclusivity": 148,
+    "refund_policy": 103,
+    "scholarship_obligations": 21,
+    "payment_terms": 95,
+    "automatic_renewal": 67
+  },
+  "unobserved_categories": [],
+  "risk_levels": {
+    "Medium": 523,
+    "High": 1099,
+    "Uncertain": 538,
+    "Low": 768,
+    "Critical": 145,
+    "Unlabeled": 5721
+  },
+  "review_status": {
+    "automatically_annotated": 3088,
+    "unreviewed": 5706
+  },
+  "benchmark_projections": {
+    "ledgar": {
+      "projected": 80000,
+      "mapped": 15787
+    },
+    "unfair_tos": {
+      "projected": 9414,
+      "mapped": 850
+    },
+    "cuad": {
+      "projected": 13823,
+      "mapped": 3881
+    }
+  },
+  "separate_real_nda_eval_documents": 123,
+  "limitations": [
+    "Risk labels are provisional synthetic annotations.",
+    "Template clauses have no risk or category annotation.",
+    "ContractNLI tests reasoning and evidence, with no severity labels.",
+    "Student contracts with explicit redistribution permission are scarce.",
+    "Synthetic case families are held apart by scenario, but share authored clause mechanisms.",
+    "The real target-domain cohort covers NDAs and supplies category and evidence annotations rather than severity."
+  ],
+  "held_out_sec_nda_documents": 47
+}

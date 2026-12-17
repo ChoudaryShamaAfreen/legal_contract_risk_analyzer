@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "database": "mongodb",
+  "max_upload_mb": 10,
+  "clause_runtime": {
+    "classifier": "LegalBERT · legalbert-clause-v3",
+    "version": "legalbert-clause-v3",
+    "status": "loaded"
+  },
+  "risk_engine": "Contextual screening",
+  "supervised_severity_signal": false,
+  "llm_provider": "ollama",
+  "ollama_model": "qwen2.5:1.5b"
+}

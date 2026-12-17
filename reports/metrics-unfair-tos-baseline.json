@@ -1,0 +1,310 @@
+{
+  "model": "TF-IDF + logistic regression",
+  "task": "UNFAIR-ToS detection",
+  "train_records": 5532,
+  "train_seconds": 0.4105347919976339,
+  "inference_ms_per_clause": 0.015718393891588474,
+  "results": {
+    "all": {
+      "records": 1607,
+      "accuracy": 0.925326695706285,
+      "macro_f1": 0.707507132637744,
+      "weighted_f1": 0.7004779086610207,
+      "precision": 0.6192926821363754,
+      "recall": 0.8674254092589333,
+      "labels": [
+        "Arbitration",
+        "Choice of law",
+        "Content removal",
+        "Contract by using",
+        "Jurisdiction",
+        "Limitation of liability",
+        "Unilateral change",
+        "Unilateral termination"
+      ],
+      "per_label": {
+        "Arbitration": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 7.0
+        },
+        "Choice of law": {
+          "precision": 0.8,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.8571428571428571,
+          "support": 13.0
+        },
+        "Content removal": {
+          "precision": 0.375,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.5333333333333333,
+          "support": 13.0
+        },
+        "Contract by using": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8695652173913043,
+          "f1-score": 0.7843137254901961,
+          "support": 23.0
+        },
+        "Jurisdiction": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 16.0
+        },
+        "Limitation of liability": {
+          "precision": 0.5789473684210527,
+          "recall": 0.868421052631579,
+          "f1-score": 0.6947368421052632,
+          "support": 38.0
+        },
+        "Unilateral change": {
+          "precision": 0.56,
+          "recall": 0.7368421052631579,
+          "f1-score": 0.6363636363636364,
+          "support": 38.0
+        },
+        "Unilateral termination": {
+          "precision": 0.5689655172413793,
+          "recall": 0.868421052631579,
+          "f1-score": 0.6875,
+          "support": 38.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          [
+            1593,
+            7
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        [
+          [
+            1591,
+            3
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          [
+            1574,
+            20
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          [
+            1576,
+            8
+          ],
+          [
+            3,
+            20
+          ]
+        ],
+        [
+          [
+            1589,
+            2
+          ],
+          [
+            4,
+            12
+          ]
+        ],
+        [
+          [
+            1545,
+            24
+          ],
+          [
+            5,
+            33
+          ]
+        ],
+        [
+          [
+            1547,
+            22
+          ],
+          [
+            10,
+            28
+          ]
+        ],
+        [
+          [
+            1544,
+            25
+          ],
+          [
+            5,
+            33
+          ]
+        ]
+      ]
+    },
+    "real_public": {
+      "records": 1607,
+      "accuracy": 0.925326695706285,
+      "macro_f1": 0.707507132637744,
+      "weighted_f1": 0.7004779086610207,
+      "precision": 0.6192926821363754,
+      "recall": 0.8674254092589333,
+      "labels": [
+        "Arbitration",
+        "Choice of law",
+        "Content removal",
+        "Contract by using",
+        "Jurisdiction",
+        "Limitation of liability",
+        "Unilateral change",
+        "Unilateral termination"
+      ],
+      "per_label": {
+        "Arbitration": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 7.0
+        },
+        "Choice of law": {
+          "precision": 0.8,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.8571428571428571,
+          "support": 13.0
+        },
+        "Content removal": {
+          "precision": 0.375,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.5333333333333333,
+          "support": 13.0
+        },
+        "Contract by using": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8695652173913043,
+          "f1-score": 0.7843137254901961,
+          "support": 23.0
+        },
+        "Jurisdiction": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 16.0
+        },
+        "Limitation of liability": {
+          "precision": 0.5789473684210527,
+          "recall": 0.868421052631579,
+          "f1-score": 0.6947368421052632,
+          "support": 38.0
+        },
+        "Unilateral change": {
+          "precision": 0.56,
+          "recall": 0.7368421052631579,
+          "f1-score": 0.6363636363636364,
+          "support": 38.0
+        },
+        "Unilateral termination": {
+          "precision": 0.5689655172413793,
+          "recall": 0.868421052631579,
+          "f1-score": 0.6875,
+          "support": 38.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          [
+            1593,
+            7
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        [
+          [
+            1591,
+            3
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          [
+            1574,
+            20
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          [
+            1576,
+            8
+          ],
+          [
+            3,
+            20
+          ]
+        ],
+        [
+          [
+            1589,
+            2
+          ],
+          [
+            4,
+            12
+          ]
+        ],
+        [
+          [
+            1545,
+            24
+          ],
+          [
+            5,
+            33
+          ]
+        ],
+        [
+          [
+            1547,
+            22
+          ],
+          [
+            10,
+            28
+          ]
+        ],
+        [
+          [
+            1544,
+            25
+          ],
+          [
+            5,
+            33
+          ]
+        ]
+      ]
+    }
+  },
+  "scope": "Consumer terms-of-service benchmark using original annotations. Severity labels are independent."
+}

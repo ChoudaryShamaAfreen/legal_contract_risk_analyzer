@@ -1,0 +1,29 @@
+NON-DISCLOSURE AGREEMENT
+
+1. Parties
+This agreement is between Fictional Organization 66 and Sample Participant 66. The Participant is the Contractor or Freelancer.
+
+2. Definitions and Term
+Project means a data migration. The term is 2 months from the effective date on the signature page.
+
+3. Liability
+For accidental loss, each side bears up to INR 106000. Losses outside the engagement must be borne by the party that caused them.
+
+4. Intellectual Property
+The Company shall own all projects developed by the Intern, including independent personal projects.
+
+5. Termination
+Early termination triggers a penalty of INR 106000.
+
+6. Confidentiality
+Recipients may independently build similar tools if they do not use the other side's secrets.
+
+7. Scope of Work
+The parties exchange information solely to evaluate a proposed engagement.
+
+8. Personal Data
+The Organizer may share the Student's personal data with any commercial partner for unrelated purposes.
+
+9. Signatures
+Organizer or Client: ______________  Date: __________
+Participant: ______________  Date: __________

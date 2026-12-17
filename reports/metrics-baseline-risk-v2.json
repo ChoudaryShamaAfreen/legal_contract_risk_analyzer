@@ -1,0 +1,296 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "task": "risk",
+  "config": {
+    "task": "risk",
+    "limit": 0,
+    "benchmark_per_label": 0,
+    "seed": 27,
+    "name": "baseline-risk-v2",
+    "expanded": true,
+    "train_budget": 1100,
+    "real_test_limit": 240,
+    "context": true
+  },
+  "train_records": 1100,
+  "validation_records": 498,
+  "train_seconds": 0.05759183398913592,
+  "inference_ms_per_clause": 0.015965604004176223,
+  "validation_selected_threshold": 0.5,
+  "results": {
+    "all": {
+      "records": 510,
+      "accuracy": 0.9921568627450981,
+      "macro_f1": 0.9896681612974454,
+      "weighted_f1": 0.9921446808930944,
+      "precision": 0.993607691228366,
+      "recall": 0.9859452046168646,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 0.9545454545454546,
+          "f1-score": 0.9767441860465116,
+          "support": 22.0
+        },
+        "High": {
+          "precision": 0.994475138121547,
+          "recall": 0.994475138121547,
+          "f1-score": 0.994475138121547,
+          "support": 181.0
+        },
+        "Medium": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 86.0
+        },
+        "Low": {
+          "precision": 0.9856115107913669,
+          "recall": 0.9927536231884058,
+          "f1-score": 0.9891696750902527,
+          "support": 138.0
+        },
+        "Uncertain": {
+          "precision": 0.9879518072289156,
+          "recall": 0.9879518072289156,
+          "f1-score": 0.9879518072289156,
+          "support": 83.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          21,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          180,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          86,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          137,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          82
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.2,
+          "n": 1,
+          "mean_confidence": 0.294327156426859,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.3,
+          "n": 3,
+          "mean_confidence": 0.33436531718912016,
+          "observed_accuracy": 0.3333333333333333
+        },
+        {
+          "from": 0.4,
+          "n": 16,
+          "mean_confidence": 0.45491974015828496,
+          "observed_accuracy": 0.9375
+        },
+        {
+          "from": 0.5,
+          "n": 11,
+          "mean_confidence": 0.5427510616548423,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.6,
+          "n": 22,
+          "mean_confidence": 0.6618138366726933,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.7,
+          "n": 131,
+          "mean_confidence": 0.7600857377634229,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.8,
+          "n": 236,
+          "mean_confidence": 0.8423720431585173,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.9,
+          "n": 90,
+          "mean_confidence": 0.940013771821683,
+          "observed_accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.18532601545899838,
+      "critical_recall": 0.9545454545454546,
+      "high_risk_false_negative_rate": 0.0049261083743842365
+    },
+    "synthetic": {
+      "records": 510,
+      "accuracy": 0.9921568627450981,
+      "macro_f1": 0.9896681612974454,
+      "weighted_f1": 0.9921446808930944,
+      "precision": 0.993607691228366,
+      "recall": 0.9859452046168646,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 0.9545454545454546,
+          "f1-score": 0.9767441860465116,
+          "support": 22.0
+        },
+        "High": {
+          "precision": 0.994475138121547,
+          "recall": 0.994475138121547,
+          "f1-score": 0.994475138121547,
+          "support": 181.0
+        },
+        "Medium": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 86.0
+        },
+        "Low": {
+          "precision": 0.9856115107913669,
+          "recall": 0.9927536231884058,
+          "f1-score": 0.9891696750902527,
+          "support": 138.0
+        },
+        "Uncertain": {
+          "precision": 0.9879518072289156,
+          "recall": 0.9879518072289156,
+          "f1-score": 0.9879518072289156,
+          "support": 83.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          21,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          180,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          86,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          137,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          82
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.2,
+          "n": 1,
+          "mean_confidence": 0.294327156426859,
+          "observed_accuracy": 0.0
+        },
+        {
+          "from": 0.3,
+          "n": 3,
+          "mean_confidence": 0.33436531718912016,
+          "observed_accuracy": 0.3333333333333333
+        },
+        {
+          "from": 0.4,
+          "n": 16,
+          "mean_confidence": 0.45491974015828496,
+          "observed_accuracy": 0.9375
+        },
+        {
+          "from": 0.5,
+          "n": 11,
+          "mean_confidence": 0.5427510616548423,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.6,
+          "n": 22,
+          "mean_confidence": 0.6618138366726933,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.7,
+          "n": 131,
+          "mean_confidence": 0.7600857377634229,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.8,
+          "n": 236,
+          "mean_confidence": 0.8423720431585173,
+          "observed_accuracy": 1.0
+        },
+        {
+          "from": 0.9,
+          "n": 90,
+          "mean_confidence": 0.940013771821683,
+          "observed_accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.18532601545899838,
+      "critical_recall": 0.9545454545454546,
+      "high_risk_false_negative_rate": 0.0049261083743842365
+    }
+  }
+}

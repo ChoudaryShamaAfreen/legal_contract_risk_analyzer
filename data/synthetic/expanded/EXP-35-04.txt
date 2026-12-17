@@ -1,0 +1,62 @@
+SOFTWARE DEVELOPMENT AGREEMENT
+Fictional scenario for annotation.
+
+
+Between the fictional rental service and the freelancer. The engagement covers implement billing reconciliation.
+
+1. Intellectual Property
+The contributor keeps pre-existing methods. runbook and SQL scripts is licensed solely for internal review.
+
+2. Data Privacy
+The organisation keeps personal data associated with finance system access for operational purposes, without specifying the retention period.
+
+3. Confidentiality
+The recipient must keep every fact concerning finance system access secret forever, even after genuinely public release, and has no express route to notify a regulator.
+
+4. Other
+An attachment governs emergency contact procedures for implement billing reconciliation, but its version is only identified in section 20.
+
+5. Contract Modification
+The latest version of the organisation's portal terms replaces the original bargain for runbook and SQL scripts retroactively without notice.
+
+6. Ownership Of Deliverables
+Once the final invoice clears, ownership transfers only for the listed runbook and SQL scripts. Working files and pre-existing tools are reserved.
+
+7. Payment Terms
+Payment on delivery of runbook and SQL scripts is subject to sign-off. The organisation must assess delivery but has no review deadline.
+
+8. Exclusivity
+During the engagement the contributor must refuse all other paid projects, even when the organisation has no assignments involving runbook and SQL scripts.
+
+9. Liability
+The contributor's liability for damage to finance system access is uncapped, subject to the separate liability limit in section 25.
+
+10. Non Compete
+The contributor may not participate in any activity using skills developed while producing runbook and SQL scripts after this agreement expires.
+
+11. Refund Policy
+Refunds for runbook and SQL scripts are limited to the advance for undelivered work, allowing a reasonable cure before repayment.
+
+12. Indemnification
+The contributor must defend and indemnify the organisation against all claims involving finance system access, without limit, including claims resulting from the organisation's own negligence.
+
+13. Automatic Renewal
+The work relating to runbook and SQL scripts renews for a year at the organisation's updated terms unless the contributor opts out during a single-day window.
+
+14. Dispute Resolution
+The main agreement refers disputes about runbook and SQL scripts to a local tribunal, subject to the forum selected in section 30.
+
+15. Scope Of Work
+All requests from the organisation's affiliates are included in implement billing reconciliation, even when they require unrelated outputs and an extended schedule.
+
+16. Termination
+Either party may end the work on 7 days' notice. Pay approved costs and completed milestones on handover of runbook and SQL scripts.
+
+20. Additional Schedule
+This section is reserved for the attachment to be agreed at signature.
+
+25. Additional Schedule
+Total liability is limited to direct losses and may not exceed paid project fees.
+
+30. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning runbook and SQL scripts.

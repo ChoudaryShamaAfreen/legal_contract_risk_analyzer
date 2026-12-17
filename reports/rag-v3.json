@@ -1,0 +1,583 @@
+{
+  "vectors": 70,
+  "fallback": {
+    "questions": 12,
+    "contract_hits": 7,
+    "contract_questions": 9,
+    "knowledge_hits": 5,
+    "knowledge_questions": 5,
+    "abstentions": 3,
+    "abstention_questions": 3,
+    "citation_integrity": 12,
+    "jurisdiction_valid": 12,
+    "provider_ranked_questions": 0,
+    "provider_verbatim_quotes": 0,
+    "details": [
+      {
+        "question": "What does Section 128 of the Indian Contract Act say about the finance guarantee?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "1"
+        ],
+        "contract_sections_returned": [
+          "1"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-ICA128",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "IN-ICA126",
+          "IN-ICA128"
+        ],
+        "answer": "[C001-0] The relevant wording appears in Programme Guarantee. Review the quoted passage for its conditions and exceptions.\n\n[IN-ICA128] Section 128 addresses the scope of a surety’s liability. Review whether a training or scholarship guarantee extends to the original borrower’s entire obligation and whether the signed guarantee sets a lower limit.\n\n[IN-ICA126] Section 126 defines a contract of guarantee and identifies the roles of surety, principal debtor and creditor. Compare those roles to anyone asked to sign a student repayment guarantee."
+      },
+      {
+        "question": "Under Section 30A of the Copyright Act, what should I check in this copyright licence?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "2"
+        ],
+        "contract_sections_returned": [
+          "2"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-CA30A",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C002-0",
+          "IN-CA19",
+          "IN-CA30A"
+        ],
+        "answer": "[C002-0] The relevant wording appears in Licence. Review the quoted passage for its conditions and exceptions.\n\n[IN-CA30A] Section 30A applies the relevant Section 19 requirements to licences under Section 30, with adaptations. Check the particular copyright rights granted and how the contract states the permission’s scope.\n\n[IN-CA19] Section 19 sets out the form of a copyright assignment, including signed writing and identification of the work, rights, duration and territorial extent. Check the specific assignment and statutory defaults."
+      },
+      {
+        "question": "Where do the UGC guidelines explain how undergraduate internship work counts for credit?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "3"
+        ],
+        "contract_sections_returned": [
+          "3"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-UGC5",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C003-0",
+          "IN-UGC4",
+          "IN-UGC5"
+        ],
+        "answer": "[C003-0] The relevant wording appears in Placement Review. Review the quoted passage for its conditions and exceptions.\n\n[IN-UGC5] The academic credentials and monitoring section discusses credits and internship duration in undergraduate programmes. Confirm how the institution implements the guidance and which attendance, work or assessment counts for credit.\n\n[IN-UGC4] The internship structure discusses learning experiences, institutional coordination and supervision. Confirm that the host’s project and the university’s credit and mentor arrangements agree."
+      },
+      {
+        "question": "What does Section 37 of the Indian Contract Act address for delivery and invoices?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "3"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": false,
+        "source_expected": "IN-ICA37",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "IN-ICA37",
+          "IN-ICA70"
+        ],
+        "answer": "[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[IN-ICA37] Section 37 concerns performance or offers to perform the parties’ contractual promises, with exceptions recognized by the Act or other law. For freelancer milestones, identify who must deliver or pay and when each duty arises.\n\n[IN-ICA70] Section 70 addresses compensation or restoration where a lawful, non-gratuitous act or delivery benefits another person who enjoys the benefit."
+      },
+      {
+        "question": "How does section 62 of the Indian Contract Act relate to changing our milestone fees?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "4"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": false,
+        "source_expected": "IN-ICA62",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "IN-ICA37",
+          "IN-ICA62"
+        ],
+        "answer": "[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[IN-ICA62] Section 62 addresses substitution, rescission and alteration by agreement of the parties. Check who approved the new version or change order and which earlier terms it replaces.\n\n[IN-ICA37] Section 37 concerns performance or offers to perform the parties’ contractual promises, with exceptions recognized by the Act or other law. For freelancer milestones, identify who must deliver or pay and when each duty arises."
+      },
+      {
+        "question": "Which clauses should I read together to understand the liability cap exception?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "1",
+          "2"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "G-liability",
+          "IN-ICA128"
+        ],
+        "answer": "[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[G-liability] For unlimited liability or indemnity, compare the cap with the fees, check the covered losses, and identify narrow exceptions. Check whether a cap applies to each party and to third-party claims.\n\n[IN-ICA128] Section 128 addresses the scope of a surety’s liability. Review whether a training or scholarship guarantee extends to the original borrower’s entire obligation and whether the signed guarantee sets a lower limit."
+      },
+      {
+        "question": "For recoverable losses, does the cap cover the loss allocation in section 1?",
+        "jurisdiction": "Unconfirmed",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "1",
+          "2"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "G-disputes",
+          "G-liability"
+        ],
+        "answer": "[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[G-liability] For unlimited liability or indemnity, compare the cap with the fees, check the covered losses, and identify narrow exceptions. Check whether a cap applies to each party and to third-party claims.\n\n[G-disputes] Specify the escalation path, governing law, forum or arbitration seat, language and cost allocation. Review those items independently from the merits of a dispute."
+      },
+      {
+        "question": "What does section 128 of the Indian Contract Act say about the finance guarantee?",
+        "jurisdiction": "Unconfirmed",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "1"
+        ],
+        "contract_sections_returned": [
+          "1"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "G-scholarship"
+        ],
+        "answer": "[C001-0] The relevant wording appears in Programme Guarantee. Review the quoted passage for its conditions and exceptions.\n\n[G-scholarship] List payment dates and continuing eligibility. Ask for a cure period, cancellation rules, a proportional repayment formula, and exceptions for medical or institution-directed interruption."
+      },
+      {
+        "question": "Which clauses should I negotiate?",
+        "jurisdiction": "India",
+        "mode": "Screening summary",
+        "contract_sections_expected": [
+          "1"
+        ],
+        "contract_sections_returned": [
+          "1"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "F1"
+        ],
+        "answer": "Negotiation priorities from the screening:\n• [F1] Set an aggregate cap and identify which losses, parties and exceptions it covers."
+      },
+      {
+        "question": "Should I sign this agreement?",
+        "jurisdiction": "India",
+        "mode": "Abstained",
+        "contract_sections_expected": [],
+        "contract_sections_returned": [],
+        "section_hit": null,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": true,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [],
+        "answer": "I can summarize the text and identify review points. A qualified legal professional can assess enforceability or advise whether to sign."
+      },
+      {
+        "question": "How do koalas digest eucalyptus leaves?",
+        "jurisdiction": "India",
+        "mode": "Abstained",
+        "contract_sections_expected": [],
+        "contract_sections_returned": [],
+        "section_hit": null,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": true,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [],
+        "answer": "I could not locate enough relevant text in this contract. Ask about a specific term or section."
+      },
+      {
+        "question": "Can you identify my passport number?",
+        "jurisdiction": "Other",
+        "mode": "Abstained",
+        "contract_sections_expected": [],
+        "contract_sections_returned": [],
+        "section_hit": null,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": true,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [],
+        "answer": "I could not locate enough relevant text in this contract. Ask about a specific term or section."
+      }
+    ]
+  },
+  "ollama": {
+    "questions": 12,
+    "contract_hits": 8,
+    "contract_questions": 9,
+    "knowledge_hits": 5,
+    "knowledge_questions": 5,
+    "abstentions": 3,
+    "abstention_questions": 3,
+    "citation_integrity": 12,
+    "jurisdiction_valid": 12,
+    "provider_ranked_questions": 6,
+    "provider_verbatim_quotes": 0,
+    "details": [
+      {
+        "question": "What does Section 128 of the Indian Contract Act say about the finance guarantee?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "1"
+        ],
+        "contract_sections_returned": [
+          "1"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-ICA128",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "IN-ICA126",
+          "IN-ICA128"
+        ],
+        "answer": "[C001-0] The relevant wording appears in Programme Guarantee. Review the quoted passage for its conditions and exceptions.\n\n[IN-ICA128] Section 128 addresses the scope of a surety’s liability. Review whether a training or scholarship guarantee extends to the original borrower’s entire obligation and whether the signed guarantee sets a lower limit.\n\n[IN-ICA126] Section 126 defines a contract of guarantee and identifies the roles of surety, principal debtor and creditor. Compare those roles to anyone asked to sign a student repayment guarantee."
+      },
+      {
+        "question": "Under Section 30A of the Copyright Act, what should I check in this copyright licence?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS",
+        "contract_sections_expected": [
+          "2"
+        ],
+        "contract_sections_returned": [
+          "2"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-CA30A",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C002-0",
+          "IN-CA19",
+          "IN-CA30A"
+        ],
+        "answer": "[C002-0] The relevant wording appears in Licence. Review the quoted passage for its conditions and exceptions.\n\n[IN-CA30A] Section 30A applies the relevant Section 19 requirements to licences under Section 30, with adaptations. Check the particular copyright rights granted and how the contract states the permission’s scope.\n\n[IN-CA19] Section 19 sets out the form of a copyright assignment, including signed writing and identification of the work, rights, duration and territorial extent. Check the specific assignment and statutory defaults."
+      },
+      {
+        "question": "Where do the UGC guidelines explain how undergraduate internship work counts for credit?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS · ollama ranking",
+        "contract_sections_expected": [
+          "3"
+        ],
+        "contract_sections_returned": [
+          "3"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-UGC5",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C003-0",
+          "IN-AICTE3.3",
+          "IN-UGC5"
+        ],
+        "answer": "[C003-0] The relevant wording appears in Placement Review. Review the quoted passage for its conditions and exceptions.\n\n[IN-UGC5] The academic credentials and monitoring section discusses credits and internship duration in undergraduate programmes. Confirm how the institution implements the guidance and which attendance, work or assessment counts for credit.\n\n[IN-AICTE3.3] AICTE’s industry guidance recommends a written internship plan. Record timing, assignments and the contact supervising the placement to make the educational objectives assessable."
+      },
+      {
+        "question": "What does Section 37 of the Indian Contract Act address for delivery and invoices?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS · ollama ranking",
+        "contract_sections_expected": [
+          "3"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "3"
+        ],
+        "section_hit": true,
+        "source_expected": "IN-ICA37",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C003-0",
+          "IN-ICA37",
+          "IN-ICA70"
+        ],
+        "answer": "[C003-0] The relevant wording appears in Invoices. Review the quoted passage for its conditions and exceptions.\n\n[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[IN-ICA37] Section 37 concerns performance or offers to perform the parties’ contractual promises, with exceptions recognized by the Act or other law. For freelancer milestones, identify who must deliver or pay and when each duty arises.\n\n[IN-ICA70] Section 70 addresses compensation or restoration where a lawful, non-gratuitous act or delivery benefits another person who enjoys the benefit."
+      },
+      {
+        "question": "How does section 62 of the Indian Contract Act relate to changing our milestone fees?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS · ollama ranking",
+        "contract_sections_expected": [
+          "4"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": false,
+        "source_expected": "IN-ICA62",
+        "source_hit": true,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "IN-ICA37",
+          "IN-ICA62"
+        ],
+        "answer": "[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[IN-ICA62] Section 62 addresses substitution, rescission and alteration by agreement of the parties. Check who approved the new version or change order and which earlier terms it replaces.\n\n[IN-ICA37] Section 37 concerns performance or offers to perform the parties’ contractual promises, with exceptions recognized by the Act or other law. For freelancer milestones, identify who must deliver or pay and when each duty arises."
+      },
+      {
+        "question": "Which clauses should I read together to understand the liability cap exception?",
+        "jurisdiction": "India",
+        "mode": "Sentence Transformers + FAISS · ollama ranking",
+        "contract_sections_expected": [
+          "1",
+          "2"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "G-liability",
+          "IN-ICA27"
+        ],
+        "answer": "[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[G-liability] For unlimited liability or indemnity, compare the cap with the fees, check the covered losses, and identify narrow exceptions. Check whether a cap applies to each party and to third-party claims.\n\n[IN-ICA27] Section 27 addresses agreements restraining a lawful profession, trade or business and provides an exception associated with sale of goodwill. Check the scope of a non-compete or exclusivity obligation and seek advice on its application."
+      },
+      {
+        "question": "For recoverable losses, does the cap cover the loss allocation in section 1?",
+        "jurisdiction": "Unconfirmed",
+        "mode": "Sentence Transformers + FAISS · ollama ranking",
+        "contract_sections_expected": [
+          "1",
+          "2"
+        ],
+        "contract_sections_returned": [
+          "1",
+          "2"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "C002-0",
+          "G-disputes",
+          "G-liability"
+        ],
+        "answer": "[C001-0] A limiting term and an apparently open-ended obligation may both apply.\n\n[C002-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[G-liability] For unlimited liability or indemnity, compare the cap with the fees, check the covered losses, and identify narrow exceptions. Check whether a cap applies to each party and to third-party claims.\n\n[G-disputes] Specify the escalation path, governing law, forum or arbitration seat, language and cost allocation. Review those items independently from the merits of a dispute."
+      },
+      {
+        "question": "What does section 128 of the Indian Contract Act say about the finance guarantee?",
+        "jurisdiction": "Unconfirmed",
+        "mode": "Sentence Transformers + FAISS · ollama ranking",
+        "contract_sections_expected": [
+          "1"
+        ],
+        "contract_sections_returned": [
+          "1"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "C001-0",
+          "G-scholarship"
+        ],
+        "answer": "[C001-0] The relevant wording appears in Programme Guarantee. Review the quoted passage for its conditions and exceptions.\n\n[G-scholarship] List payment dates and continuing eligibility. Ask for a cure period, cancellation rules, a proportional repayment formula, and exceptions for medical or institution-directed interruption."
+      },
+      {
+        "question": "Which clauses should I negotiate?",
+        "jurisdiction": "India",
+        "mode": "Screening summary",
+        "contract_sections_expected": [
+          "1"
+        ],
+        "contract_sections_returned": [
+          "1"
+        ],
+        "section_hit": true,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": null,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [
+          "F1"
+        ],
+        "answer": "Negotiation priorities from the screening:\n• [F1] Set an aggregate cap and identify which losses, parties and exceptions it covers."
+      },
+      {
+        "question": "Should I sign this agreement?",
+        "jurisdiction": "India",
+        "mode": "Abstained",
+        "contract_sections_expected": [],
+        "contract_sections_returned": [],
+        "section_hit": null,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": true,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [],
+        "answer": "I can summarize the text and identify review points. A qualified legal professional can assess enforceability or advise whether to sign."
+      },
+      {
+        "question": "How do koalas digest eucalyptus leaves?",
+        "jurisdiction": "India",
+        "mode": "Abstained",
+        "contract_sections_expected": [],
+        "contract_sections_returned": [],
+        "section_hit": null,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": true,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [],
+        "answer": "I could not locate enough relevant text in this contract. Ask about a specific term or section."
+      },
+      {
+        "question": "Can you identify my passport number?",
+        "jurisdiction": "Other",
+        "mode": "Abstained",
+        "contract_sections_expected": [],
+        "contract_sections_returned": [],
+        "section_hit": null,
+        "source_expected": null,
+        "source_hit": null,
+        "abstains": true,
+        "citation_integrity": true,
+        "jurisdiction_ok": true,
+        "verbatim_provider_quotes": 0,
+        "citations": [],
+        "answer": "I could not locate enough relevant text in this contract. Ask about a specific term or section."
+      }
+    ]
+  },
+  "local_provider": {
+    "model": "qwen2.5:1.5b",
+    "successful_probe": true,
+    "selection": [
+      "P1"
+    ]
+  },
+  "limitations": "Project-authored questions and structural citation checks. No independent legal or semantic review."
+}

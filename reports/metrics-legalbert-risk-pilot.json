@@ -1,0 +1,249 @@
+{
+  "model": "models/base",
+  "task": "risk",
+  "train_records": 85,
+  "validation_records": 9,
+  "config": {
+    "task": "risk",
+    "base": "models/base",
+    "name": "legalbert-risk-pilot",
+    "device": "auto",
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch_size": 8,
+    "max_length": 128,
+    "stride": 32,
+    "patience": 2,
+    "benchmark_per_label": 100,
+    "seed": 27,
+    "limit": 0,
+    "threads": 2,
+    "freeze_encoder": false,
+    "local_files_only": true
+  },
+  "device": "cpu",
+  "train_seconds": 19.112446875020396,
+  "inference_ms_per_clause": 58.83205127051602,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.5669473626396873,
+      "validation_macro_f1": 0.04
+    },
+    {
+      "epoch": 2,
+      "loss": 1.543754360892556,
+      "validation_macro_f1": 0.12307692307692308
+    },
+    {
+      "epoch": 3,
+      "loss": 1.5623441609469326,
+      "validation_macro_f1": 0.12307692307692308
+    }
+  ],
+  "validation_selected_threshold": 0.5,
+  "results": {
+    "all": {
+      "records": 26,
+      "accuracy": 0.8076923076923077,
+      "macro_f1": 0.1826086956521739,
+      "weighted_f1": 0.737458193979933,
+      "precision": 0.16799999999999998,
+      "recall": 0.2,
+      "per_label": {
+        "Critical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "High": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Low": {
+          "precision": 0.84,
+          "recall": 1.0,
+          "f1-score": 0.9130434782608695,
+          "support": 21.0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.2,
+          "n": 25,
+          "mean_confidence": 0.2724335789680481,
+          "observed_accuracy": 0.84
+        },
+        {
+          "from": 0.3,
+          "n": 1,
+          "mean_confidence": 0.32842811942100525,
+          "observed_accuracy": 0.0
+        }
+      ],
+      "expected_calibration_error": 0.5583687940469155,
+      "critical_recall": 0.0,
+      "high_risk_false_negative_rate": 1.0
+    },
+    "synthetic": {
+      "records": 26,
+      "accuracy": 0.8076923076923077,
+      "macro_f1": 0.1826086956521739,
+      "weighted_f1": 0.737458193979933,
+      "precision": 0.16799999999999998,
+      "recall": 0.2,
+      "per_label": {
+        "Critical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "High": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Low": {
+          "precision": 0.84,
+          "recall": 1.0,
+          "f1-score": 0.9130434782608695,
+          "support": 21.0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.2,
+          "n": 25,
+          "mean_confidence": 0.2724335789680481,
+          "observed_accuracy": 0.84
+        },
+        {
+          "from": 0.3,
+          "n": 1,
+          "mean_confidence": 0.32842811942100525,
+          "observed_accuracy": 0.0
+        }
+      ],
+      "expected_calibration_error": 0.5583687940469155,
+      "critical_recall": 0.0,
+      "high_risk_false_negative_rate": 1.0
+    }
+  }
+}

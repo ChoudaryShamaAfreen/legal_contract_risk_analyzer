@@ -1,0 +1,62 @@
+FREELANCE SERVICES AGREEMENT
+Fictional scenario for annotation.
+
+
+Between the fictional architecture studio and the freelancer. The engagement covers scan building interiors.
+
+1. Payment Terms
+An invoice for accepted delivery of annotated point clouds is payable within 21 calendar days. A dispute over one item does not suspend the balance.
+
+2. Other
+The contributor must replace records of annotated point clouds if a custodian changes, with the method to be decided after handover.
+
+3. Contract Modification
+The organisation may change the price and schedule for annotated point clouds at any time without consent, including after delivery.
+
+4. Confidentiality
+The obligation concerning survey instruments ends after the duration stated in section 20, except where that section prescribes a different treatment.
+
+5. Intellectual Property
+Rights in annotated point clouds transfer before cleared payment. The contributor has no express right to reuse its underlying tools.
+
+6. Non Compete
+After delivery of annotated point clouds the contributor may accept competing work, provided they refrain from sharing the organisation's confidential files.
+
+7. Refund Policy
+Approved refunds for cancellation of annotated point clouds exclude reasonable committed costs but the method of calculating them is undefined.
+
+8. Termination
+The organisation may cancel work on annotated point clouds without notice and pay nothing for finished work, including work accepted before cancellation.
+
+9. Data Privacy
+Sharing information about survey instruments depends on access rules in section 25 and the purposes listed in the main agreement.
+
+10. Dispute Resolution
+The contributor pays all forum costs for claims over annotated point clouds regardless of the outcome, including fees charged by the organisation's lawyers.
+
+11. Scope Of Work
+The project covers scan building interiors, with annotated point clouds as the listed output. New work requires a signed estimate before it begins.
+
+12. Indemnification
+The contributor must defend and indemnify the organisation against all claims involving survey instruments, without limit, including claims resulting from the organisation's own negligence.
+
+13. Ownership Of Deliverables
+The organisation takes ownership of annotated point clouds, source files and draft versions before any invoice has been paid.
+
+14. Automatic Renewal
+The arrangement renews unless notice is received according to section 30; the general term provision describes it as fixed.
+
+15. Liability
+To cover any disruption involving survey instruments, the contributor shall pay all direct and consequential losses at any amount, regardless of who caused the failure.
+
+16. Exclusivity
+Only a confirmed conflict involving the same annotated point clouds needs disclosure; the contributor can take assignments for other clients.
+
+20. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning annotated point clouds.
+
+25. Additional Schedule
+This section is reserved for the attachment to be agreed at signature.
+
+30. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning annotated point clouds.

@@ -1,0 +1,58 @@
+{
+  "answer": "[C004-0] The relevant wording appears in Invoices. Review the quoted passage for its conditions and exceptions.\n\n[C003-0] The relevant wording appears in Maximum Exposure. Review the quoted passage for its conditions and exceptions.\n\n[G-payment] Payment, invoice and approval: specify an invoice trigger, a defined review deadline, objective acceptance criteria, and separate payment of undisputed amounts. For delayed payment, ask for milestone billing.\n\n[T-CONTRACTOR] Compare the statement of work, fees and deliverables. Record any approved scope changes and identify what materials the contractor brings to the assignment.",
+  "citations": [
+    {
+      "id": "C004-0",
+      "clause_id": "C004",
+      "title": "Invoices",
+      "text": "3. Invoices\nThe client will pay invoices within 15 calendar days after accepting the delivered work.",
+      "section": "3",
+      "page": 1,
+      "start": 285,
+      "end": 385
+    },
+    {
+      "id": "C003-0",
+      "clause_id": "C003",
+      "title": "Maximum Exposure",
+      "text": "2. Maximum Exposure\nThe contractor's liability is capped at the project fees. The agreement does not define which section takes priority.",
+      "section": "2",
+      "page": 1,
+      "start": 146,
+      "end": 283
+    },
+    {
+      "id": "G-payment",
+      "title": "Invoice and acceptance checklist",
+      "jurisdiction": "General",
+      "section": "Payment",
+      "effective_date": null,
+      "retrieved_at": null,
+      "url": null,
+      "text": "Payment, invoice and approval: specify an invoice trigger, a defined review deadline, objective acceptance criteria, and separate payment of undisputed amounts. For delayed payment, ask for milestone billing.",
+      "source_kind": "project_guidance",
+      "source_date": null,
+      "annotation_status": "editorial_review"
+    },
+    {
+      "id": "T-CONTRACTOR",
+      "title": "Common Paper Independent Contractor Agreement",
+      "jurisdiction": "General",
+      "section": "Key Terms and Statements of Work",
+      "url": "https://commonpaper.com/standards/independent-contractor-agreement/",
+      "source_date": null,
+      "effective_date": null,
+      "retrieved_at": "2026-12-09",
+      "source_kind": "cc_by_template_summary",
+      "annotation_status": "source_checked",
+      "text": "Compare the statement of work, fees and deliverables. Record any approved scope changes and identify what materials the contractor brings to the assignment."
+    }
+  ],
+  "uncertain": true,
+  "mode": "Lexical retrieval · Ollama fallback",
+  "generation": {
+    "model": "qwen2.5:1.5b",
+    "attempts": 1,
+    "status": "fallback"
+  }
+}

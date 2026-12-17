@@ -1,0 +1,1215 @@
+{
+  "original_chunks": 12,
+  "expanded_chunks": 70,
+  "registered_vectors": 70,
+  "knowledge": {
+    "original_lexical": {
+      "queries": 22,
+      "source_coverage": 0.18181818181818182,
+      "hit_at_1": 0.18181818181818182,
+      "hit_at_3": 0.18181818181818182,
+      "details": [
+        {
+          "question": "What does section 74 of the Indian Contract Act say about an exit penalty?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA74",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA73",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What should a signed copyright assignment under section 19 specify?",
+          "jurisdiction": "India",
+          "expected": "IN-CA19",
+          "hits": [
+            "IN-CA19",
+            "G-payment",
+            "G-disputes"
+          ]
+        },
+        {
+          "question": "What does section 7 of the Arbitration and Conciliation Act require in writing?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA7",
+          "hits": [
+            "IN-ACA7",
+            "IN-CA19",
+            "IN-ICA74"
+          ]
+        },
+        {
+          "question": "Section 20 of the Specific Relief Act on arranging replacement performance",
+          "jurisdiction": "India",
+          "expected": "IN-SRA20",
+          "hits": [
+            "IN-SRA20",
+            "IN-CA19",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What does section 27 of the Indian Contract Act say about a restraint on my trade?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA27",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA73",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "Can one side alter a contract? How does section 62 of the Indian Contract Act address alteration?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA62",
+          "hits": [
+            "IN-ACA7",
+            "IN-ICA74",
+            "IN-ICA73"
+          ]
+        },
+        {
+          "question": "What does section 29 of the Indian Contract Act say about uncertain promises?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA29",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA73",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What does section 125 of the Indian Contract Act cover if an indemnity holder is sued?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA125",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA73",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "Who first owns the copyright under section 17 when someone commissions work?",
+          "jurisdiction": "India",
+          "expected": "IN-CA17",
+          "hits": [
+            "G-ip",
+            "IN-CA19",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "What authorship rights does section 57 of the Copyright Act cover after an assignment?",
+          "jurisdiction": "India",
+          "expected": "IN-CA57",
+          "hits": [
+            "IN-CA19",
+            "IN-ACA7",
+            "IN-ICA74"
+          ]
+        },
+        {
+          "question": "Under section 20 of the Arbitration Act, who sets the seat if the parties did not agree?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA20",
+          "hits": [
+            "IN-CA19",
+            "IN-ACA7",
+            "IN-ICA73"
+          ]
+        },
+        {
+          "question": "What does section 12 of the Arbitration Act say about impartiality and disclosure?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA12",
+          "hits": [
+            "IN-ACA7",
+            "IN-CA19",
+            "IN-ICA74"
+          ]
+        },
+        {
+          "question": "How does the Apprentices Act section 13 address a statutory apprentice's stipend?",
+          "jurisdiction": "India",
+          "expected": "IN-AA13",
+          "hits": [
+            "IN-ACA7",
+            "IN-CA19",
+            "IN-ICA74"
+          ]
+        },
+        {
+          "question": "Where does the AICTE internship policy describe a synopsis agreed with my mentor and supervisor?",
+          "jurisdiction": "India",
+          "expected": "IN-AICTE9.3",
+          "hits": [
+            "G-ip"
+          ]
+        },
+        {
+          "question": "Where do the UGC guidelines describe undergraduate internship credits and duration?",
+          "jurisdiction": "India",
+          "expected": "IN-UGC5",
+          "hits": [
+            "G-ip",
+            "IN-CA19",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "What does section 14 of the Specific Relief Act say about personal qualifications?",
+          "jurisdiction": "India",
+          "expected": "IN-SRA14",
+          "hits": [
+            "IN-SRA20",
+            "IN-CA19",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What should I check in a scholarship clawback or repayment formula?",
+          "jurisdiction": "General",
+          "expected": "G-scholarship",
+          "hits": [
+            "G-nda",
+            "G-liability",
+            "G-exit"
+          ]
+        },
+        {
+          "question": "How should I handle contradictory terms between a schedule and the contract?",
+          "jurisdiction": "General",
+          "expected": "G-conflict",
+          "hits": [
+            "G-scope"
+          ]
+        },
+        {
+          "question": "What is background IP and what can I reuse in my portfolio?",
+          "jurisdiction": "General",
+          "expected": "G-background",
+          "hits": []
+        },
+        {
+          "question": "How can I check the renewal interval and when to give notice?",
+          "jurisdiction": "General",
+          "expected": "G-renewal",
+          "hits": [
+            "G-exit",
+            "G-nda",
+            "G-liability"
+          ]
+        },
+        {
+          "question": "How do the Common Paper independent contractor terms handle a statement of work?",
+          "jurisdiction": "General",
+          "expected": "T-CONTRACTOR",
+          "hits": [
+            "G-ip",
+            "G-exit",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "How do Common Paper design partnership terms handle rights to pilot feedback?",
+          "jurisdiction": "General",
+          "expected": "T-DESIGN",
+          "hits": []
+        }
+      ]
+    },
+    "expanded_lexical": {
+      "queries": 22,
+      "source_coverage": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "details": [
+        {
+          "question": "What does section 74 of the Indian Contract Act say about an exit penalty?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA74",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA55",
+            "IN-ACA12"
+          ]
+        },
+        {
+          "question": "What should a signed copyright assignment under section 19 specify?",
+          "jurisdiction": "India",
+          "expected": "IN-CA19",
+          "hits": [
+            "IN-CA19",
+            "IN-CA57",
+            "IN-CA30A"
+          ]
+        },
+        {
+          "question": "What does section 7 of the Arbitration and Conciliation Act require in writing?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA7",
+          "hits": [
+            "IN-ACA7",
+            "IN-ACA31A",
+            "IN-ACA20"
+          ]
+        },
+        {
+          "question": "Section 20 of the Specific Relief Act on arranging replacement performance",
+          "jurisdiction": "India",
+          "expected": "IN-SRA20",
+          "hits": [
+            "IN-SRA20",
+            "IN-SRA10",
+            "IN-SRA16"
+          ]
+        },
+        {
+          "question": "What does section 27 of the Indian Contract Act say about a restraint on my trade?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA27",
+          "hits": [
+            "IN-ICA27",
+            "IN-ICA55",
+            "IN-ACA12"
+          ]
+        },
+        {
+          "question": "Can one side alter a contract? How does section 62 of the Indian Contract Act address alteration?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA62",
+          "hits": [
+            "IN-ICA62",
+            "IN-ACA7",
+            "IN-CA30A"
+          ]
+        },
+        {
+          "question": "What does section 29 of the Indian Contract Act say about uncertain promises?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA29",
+          "hits": [
+            "IN-ICA29",
+            "IN-ICA37",
+            "IN-ICA55"
+          ]
+        },
+        {
+          "question": "What does section 125 of the Indian Contract Act cover if an indemnity holder is sued?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA125",
+          "hits": [
+            "IN-ICA125",
+            "IN-ICA124",
+            "IN-ICA65"
+          ]
+        },
+        {
+          "question": "Who first owns the copyright under section 17 when someone commissions work?",
+          "jurisdiction": "India",
+          "expected": "IN-CA17",
+          "hits": [
+            "IN-CA17",
+            "G-ip",
+            "IN-SRA14"
+          ]
+        },
+        {
+          "question": "What authorship rights does section 57 of the Copyright Act cover after an assignment?",
+          "jurisdiction": "India",
+          "expected": "IN-CA57",
+          "hits": [
+            "IN-CA57",
+            "IN-CA19",
+            "IN-CA18"
+          ]
+        },
+        {
+          "question": "Under section 20 of the Arbitration Act, who sets the seat if the parties did not agree?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA20",
+          "hits": [
+            "IN-ACA20",
+            "IN-ACA31A",
+            "IN-ACA34"
+          ]
+        },
+        {
+          "question": "What does section 12 of the Arbitration Act say about impartiality and disclosure?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA12",
+          "hits": [
+            "IN-ACA12",
+            "IN-ICA55",
+            "IN-ACA31A"
+          ]
+        },
+        {
+          "question": "How does the Apprentices Act section 13 address a statutory apprentice's stipend?",
+          "jurisdiction": "India",
+          "expected": "IN-AA13",
+          "hits": [
+            "IN-AA13",
+            "IN-AA15",
+            "IN-AA4"
+          ]
+        },
+        {
+          "question": "Where does the AICTE internship policy describe a synopsis agreed with my mentor and supervisor?",
+          "jurisdiction": "India",
+          "expected": "IN-AICTE9.3",
+          "hits": [
+            "IN-AICTE9.3",
+            "IN-AICTE9.6",
+            "IN-AICTE3.3"
+          ]
+        },
+        {
+          "question": "Where do the UGC guidelines describe undergraduate internship credits and duration?",
+          "jurisdiction": "India",
+          "expected": "IN-UGC5",
+          "hits": [
+            "IN-UGC5",
+            "IN-UGC4",
+            "IN-AICTE3.3"
+          ]
+        },
+        {
+          "question": "What does section 14 of the Specific Relief Act say about personal qualifications?",
+          "jurisdiction": "India",
+          "expected": "IN-SRA14",
+          "hits": [
+            "IN-SRA14",
+            "IN-SRA16",
+            "IN-SRA39"
+          ]
+        },
+        {
+          "question": "What should I check in a scholarship clawback or repayment formula?",
+          "jurisdiction": "General",
+          "expected": "G-scholarship",
+          "hits": [
+            "G-scholarship",
+            "G-nda",
+            "T-NDA"
+          ]
+        },
+        {
+          "question": "How should I handle contradictory terms between a schedule and the contract?",
+          "jurisdiction": "General",
+          "expected": "G-conflict",
+          "hits": [
+            "G-conflict",
+            "T-DPA",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "What is background IP and what can I reuse in my portfolio?",
+          "jurisdiction": "General",
+          "expected": "G-background",
+          "hits": [
+            "G-background"
+          ]
+        },
+        {
+          "question": "How can I check the renewal interval and when to give notice?",
+          "jurisdiction": "General",
+          "expected": "G-renewal",
+          "hits": [
+            "G-renewal",
+            "G-exit",
+            "G-data"
+          ]
+        },
+        {
+          "question": "How do the Common Paper independent contractor terms handle a statement of work?",
+          "jurisdiction": "General",
+          "expected": "T-CONTRACTOR",
+          "hits": [
+            "T-CONTRACTOR",
+            "T-DPA",
+            "T-DESIGN"
+          ]
+        },
+        {
+          "question": "How do Common Paper design partnership terms handle rights to pilot feedback?",
+          "jurisdiction": "General",
+          "expected": "T-DESIGN",
+          "hits": [
+            "T-DESIGN",
+            "T-DPA",
+            "T-NDA"
+          ]
+        }
+      ]
+    },
+    "original_hybrid": {
+      "queries": 22,
+      "source_coverage": 0.18181818181818182,
+      "hit_at_1": 0.18181818181818182,
+      "hit_at_3": 0.18181818181818182,
+      "details": [
+        {
+          "question": "What does section 74 of the Indian Contract Act say about an exit penalty?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA74",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA73",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What should a signed copyright assignment under section 19 specify?",
+          "jurisdiction": "India",
+          "expected": "IN-CA19",
+          "hits": [
+            "IN-CA19",
+            "G-ip",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What does section 7 of the Arbitration and Conciliation Act require in writing?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA7",
+          "hits": [
+            "IN-ACA7",
+            "IN-CA19",
+            "G-disputes"
+          ]
+        },
+        {
+          "question": "Section 20 of the Specific Relief Act on arranging replacement performance",
+          "jurisdiction": "India",
+          "expected": "IN-SRA20",
+          "hits": [
+            "IN-SRA20",
+            "IN-ICA73",
+            "IN-ICA74"
+          ]
+        },
+        {
+          "question": "What does section 27 of the Indian Contract Act say about a restraint on my trade?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA27",
+          "hits": [
+            "IN-ICA73",
+            "IN-ICA74",
+            "IN-SRA20"
+          ]
+        },
+        {
+          "question": "Can one side alter a contract? How does section 62 of the Indian Contract Act address alteration?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA62",
+          "hits": [
+            "IN-ACA7",
+            "IN-ICA73",
+            "IN-ICA74"
+          ]
+        },
+        {
+          "question": "What does section 29 of the Indian Contract Act say about uncertain promises?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA29",
+          "hits": [
+            "IN-ICA73",
+            "IN-ICA74",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "What does section 125 of the Indian Contract Act cover if an indemnity holder is sued?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA125",
+          "hits": [
+            "IN-ICA73",
+            "IN-ICA74",
+            "IN-SRA20"
+          ]
+        },
+        {
+          "question": "Who first owns the copyright under section 17 when someone commissions work?",
+          "jurisdiction": "India",
+          "expected": "IN-CA17",
+          "hits": [
+            "IN-CA19",
+            "G-ip",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "What authorship rights does section 57 of the Copyright Act cover after an assignment?",
+          "jurisdiction": "India",
+          "expected": "IN-CA57",
+          "hits": [
+            "IN-CA19",
+            "IN-ACA7",
+            "G-ip"
+          ]
+        },
+        {
+          "question": "Under section 20 of the Arbitration Act, who sets the seat if the parties did not agree?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA20",
+          "hits": [
+            "G-disputes",
+            "IN-ACA7",
+            "IN-CA19"
+          ]
+        },
+        {
+          "question": "What does section 12 of the Arbitration Act say about impartiality and disclosure?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA12",
+          "hits": [
+            "IN-ACA7",
+            "IN-SRA20",
+            "IN-ICA73"
+          ]
+        },
+        {
+          "question": "How does the Apprentices Act section 13 address a statutory apprentice's stipend?",
+          "jurisdiction": "India",
+          "expected": "IN-AA13",
+          "hits": [
+            "IN-CA19",
+            "IN-ACA7",
+            "IN-ICA73"
+          ]
+        },
+        {
+          "question": "Where does the AICTE internship policy describe a synopsis agreed with my mentor and supervisor?",
+          "jurisdiction": "India",
+          "expected": "IN-AICTE9.3",
+          "hits": [
+            "G-ip"
+          ]
+        },
+        {
+          "question": "Where do the UGC guidelines describe undergraduate internship credits and duration?",
+          "jurisdiction": "India",
+          "expected": "IN-UGC5",
+          "hits": [
+            "IN-CA19",
+            "G-ip",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "What does section 14 of the Specific Relief Act say about personal qualifications?",
+          "jurisdiction": "India",
+          "expected": "IN-SRA14",
+          "hits": [
+            "IN-SRA20",
+            "IN-CA19",
+            "IN-ICA73"
+          ]
+        },
+        {
+          "question": "What should I check in a scholarship clawback or repayment formula?",
+          "jurisdiction": "General",
+          "expected": "G-scholarship",
+          "hits": [
+            "G-exit",
+            "G-liability"
+          ]
+        },
+        {
+          "question": "How should I handle contradictory terms between a schedule and the contract?",
+          "jurisdiction": "General",
+          "expected": "G-conflict",
+          "hits": [
+            "G-scope",
+            "G-exit"
+          ]
+        },
+        {
+          "question": "What is background IP and what can I reuse in my portfolio?",
+          "jurisdiction": "General",
+          "expected": "G-background",
+          "hits": []
+        },
+        {
+          "question": "How can I check the renewal interval and when to give notice?",
+          "jurisdiction": "General",
+          "expected": "G-renewal",
+          "hits": [
+            "G-exit",
+            "G-liability",
+            "G-scope"
+          ]
+        },
+        {
+          "question": "How do the Common Paper independent contractor terms handle a statement of work?",
+          "jurisdiction": "General",
+          "expected": "T-CONTRACTOR",
+          "hits": [
+            "G-ip",
+            "G-scope",
+            "G-nda"
+          ]
+        },
+        {
+          "question": "How do Common Paper design partnership terms handle rights to pilot feedback?",
+          "jurisdiction": "General",
+          "expected": "T-DESIGN",
+          "hits": [
+            "G-ip",
+            "G-scope",
+            "G-disputes"
+          ]
+        }
+      ]
+    },
+    "expanded_hybrid": {
+      "queries": 22,
+      "source_coverage": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "details": [
+        {
+          "question": "What does section 74 of the Indian Contract Act say about an exit penalty?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA74",
+          "hits": [
+            "IN-ICA74",
+            "IN-ICA73",
+            "IN-ICA65"
+          ]
+        },
+        {
+          "question": "What should a signed copyright assignment under section 19 specify?",
+          "jurisdiction": "India",
+          "expected": "IN-CA19",
+          "hits": [
+            "IN-CA19",
+            "IN-CA18",
+            "IN-CA57"
+          ]
+        },
+        {
+          "question": "What does section 7 of the Arbitration and Conciliation Act require in writing?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA7",
+          "hits": [
+            "IN-ACA7",
+            "IN-ICA28",
+            "IN-ACA21"
+          ]
+        },
+        {
+          "question": "Section 20 of the Specific Relief Act on arranging replacement performance",
+          "jurisdiction": "India",
+          "expected": "IN-SRA20",
+          "hits": [
+            "IN-SRA20",
+            "IN-SRA10",
+            "IN-ICA56"
+          ]
+        },
+        {
+          "question": "What does section 27 of the Indian Contract Act say about a restraint on my trade?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA27",
+          "hits": [
+            "IN-ICA27",
+            "IN-ICA28",
+            "IN-ICA23"
+          ]
+        },
+        {
+          "question": "Can one side alter a contract? How does section 62 of the Indian Contract Act address alteration?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA62",
+          "hits": [
+            "IN-ICA62",
+            "IN-ICA56",
+            "IN-ICA65"
+          ]
+        },
+        {
+          "question": "What does section 29 of the Indian Contract Act say about uncertain promises?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA29",
+          "hits": [
+            "IN-ICA29",
+            "IN-ICA39",
+            "IN-ICA37"
+          ]
+        },
+        {
+          "question": "What does section 125 of the Indian Contract Act cover if an indemnity holder is sued?",
+          "jurisdiction": "India",
+          "expected": "IN-ICA125",
+          "hits": [
+            "IN-ICA125",
+            "IN-ICA124",
+            "IN-ICA28"
+          ]
+        },
+        {
+          "question": "Who first owns the copyright under section 17 when someone commissions work?",
+          "jurisdiction": "India",
+          "expected": "IN-CA17",
+          "hits": [
+            "IN-CA17",
+            "IN-CA19",
+            "IN-CA18"
+          ]
+        },
+        {
+          "question": "What authorship rights does section 57 of the Copyright Act cover after an assignment?",
+          "jurisdiction": "India",
+          "expected": "IN-CA57",
+          "hits": [
+            "IN-CA57",
+            "IN-CA19",
+            "IN-CA18"
+          ]
+        },
+        {
+          "question": "Under section 20 of the Arbitration Act, who sets the seat if the parties did not agree?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA20",
+          "hits": [
+            "IN-ACA20",
+            "IN-ACA21",
+            "G-disputes"
+          ]
+        },
+        {
+          "question": "What does section 12 of the Arbitration Act say about impartiality and disclosure?",
+          "jurisdiction": "India",
+          "expected": "IN-ACA12",
+          "hits": [
+            "IN-ACA12",
+            "IN-ACA20",
+            "IN-ACA7"
+          ]
+        },
+        {
+          "question": "How does the Apprentices Act section 13 address a statutory apprentice's stipend?",
+          "jurisdiction": "India",
+          "expected": "IN-AA13",
+          "hits": [
+            "IN-AA13",
+            "IN-AA18",
+            "IN-AA15"
+          ]
+        },
+        {
+          "question": "Where does the AICTE internship policy describe a synopsis agreed with my mentor and supervisor?",
+          "jurisdiction": "India",
+          "expected": "IN-AICTE9.3",
+          "hits": [
+            "IN-AICTE9.3",
+            "IN-AICTE3.3",
+            "IN-UGC4"
+          ]
+        },
+        {
+          "question": "Where do the UGC guidelines describe undergraduate internship credits and duration?",
+          "jurisdiction": "India",
+          "expected": "IN-UGC5",
+          "hits": [
+            "IN-UGC5",
+            "IN-AICTE3.3",
+            "IN-UGC4"
+          ]
+        },
+        {
+          "question": "What does section 14 of the Specific Relief Act say about personal qualifications?",
+          "jurisdiction": "India",
+          "expected": "IN-SRA14",
+          "hits": [
+            "IN-SRA14",
+            "IN-SRA16",
+            "IN-ACA12"
+          ]
+        },
+        {
+          "question": "What should I check in a scholarship clawback or repayment formula?",
+          "jurisdiction": "General",
+          "expected": "G-scholarship",
+          "hits": [
+            "G-scholarship",
+            "G-exit",
+            "G-liability"
+          ]
+        },
+        {
+          "question": "How should I handle contradictory terms between a schedule and the contract?",
+          "jurisdiction": "General",
+          "expected": "G-conflict",
+          "hits": [
+            "G-conflict",
+            "G-scope",
+            "T-DPA"
+          ]
+        },
+        {
+          "question": "What is background IP and what can I reuse in my portfolio?",
+          "jurisdiction": "General",
+          "expected": "G-background",
+          "hits": [
+            "G-background"
+          ]
+        },
+        {
+          "question": "How can I check the renewal interval and when to give notice?",
+          "jurisdiction": "General",
+          "expected": "G-renewal",
+          "hits": [
+            "G-renewal",
+            "G-exit",
+            "G-liability"
+          ]
+        },
+        {
+          "question": "How do the Common Paper independent contractor terms handle a statement of work?",
+          "jurisdiction": "General",
+          "expected": "T-CONTRACTOR",
+          "hits": [
+            "T-CONTRACTOR",
+            "T-DPA",
+            "T-NDA"
+          ]
+        },
+        {
+          "question": "How do Common Paper design partnership terms handle rights to pilot feedback?",
+          "jurisdiction": "General",
+          "expected": "T-DESIGN",
+          "hits": [
+            "T-DESIGN",
+            "T-DPA",
+            "T-CONTRACTOR"
+          ]
+        }
+      ]
+    }
+  },
+  "assistant": {
+    "question_count": 10,
+    "contract_recall_at_2": 1.0,
+    "knowledge_recall_at_2": 0.9,
+    "citation_integrity": 1.0,
+    "limit": "Project-authored demo questions with exact citation checks. Legal review is pending."
+  },
+  "assistant_comparison": {
+    "original": {
+      "queries": 10,
+      "contract_hit_at_2": 1.0,
+      "knowledge_hit_at_2": 0.8,
+      "citation_integrity": 1.0,
+      "citations_checked": 35,
+      "marker_alignment": 1.0,
+      "details": [
+        {
+          "question": "Is there any unlimited liability clause?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C006-0",
+            "C008-0",
+            "G-liability"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Can the client refuse to pay me?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C004-0",
+            "C009-0",
+            "G-payment",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Can the client own my personal projects?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C005-0",
+            "C010-0",
+            "G-ip",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Can the client terminate without notice?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C009-0",
+            "C010-0",
+            "G-exit",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What are my working hours?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C005-0",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Will the company pay a stipend?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C004-0",
+            "C010-0",
+            "G-exit",
+            "G-payment"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What are my confidentiality obligations?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C009-0",
+            "G-nda",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "How do the parties resolve disputes?",
+          "sample": "freelance-balanced.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C010-0",
+            "C011-0",
+            "G-disputes"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What does section 124 of the Indian Contract Act say about indemnity?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C006-0",
+            "C008-0",
+            "IN-ICA73",
+            "IN-ICA74"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": false,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What does the Apprentices Act section 13 say about stipend?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C004-0",
+            "C008-0",
+            "IN-CA19",
+            "IN-ICA74"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": false,
+          "resolvable_markers": true
+        }
+      ]
+    },
+    "expanded": {
+      "queries": 10,
+      "contract_hit_at_2": 1.0,
+      "knowledge_hit_at_2": 0.9,
+      "citation_integrity": 1.0,
+      "citations_checked": 36,
+      "marker_alignment": 1.0,
+      "details": [
+        {
+          "question": "Is there any unlimited liability clause?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C006-0",
+            "C008-0",
+            "G-liability"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Can the client refuse to pay me?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C004-0",
+            "C009-0",
+            "G-payment",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Can the client own my personal projects?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C005-0",
+            "C010-0",
+            "G-ip",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Can the client terminate without notice?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C009-0",
+            "C010-0",
+            "G-exit",
+            "G-renewal"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What are my working hours?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C005-0",
+            "G-scope"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "Will the company pay a stipend?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C004-0",
+            "C010-0",
+            "G-payment",
+            "G-scholarship"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What are my confidentiality obligations?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C009-0",
+            "G-nda",
+            "T-NDA"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "How do the parties resolve disputes?",
+          "sample": "freelance-balanced.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C010-0",
+            "C011-0",
+            "G-conflict",
+            "G-data"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": false,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What does section 124 of the Indian Contract Act say about indemnity?",
+          "sample": "freelance-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C006-0",
+            "C008-0",
+            "IN-ICA124",
+            "IN-ICA125"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        },
+        {
+          "question": "What does the Apprentices Act section 13 say about stipend?",
+          "sample": "internship-risky.txt",
+          "mode": "Sentence Transformers + FAISS",
+          "citations": [
+            "C004-0",
+            "C008-0",
+            "IN-AA13",
+            "IN-AA18"
+          ],
+          "contract_hit": true,
+          "knowledge_hit": true,
+          "resolvable_markers": true
+        }
+      ]
+    }
+  },
+  "contract_nli": {
+    "official_split": "test",
+    "documents": 123,
+    "evidence_queries": 1188,
+    "choices": {
+      "Entailment": 968,
+      "Contradiction": 220
+    },
+    "lexical_hit_recall_at_5": 0.680976430976431
+  },
+  "legalbench_contract_qa": {
+    "task": "contract_qa",
+    "model": "TF-IDF + Logistic Regression",
+    "train_records": 8,
+    "test_records": 80,
+    "accuracy": 0.825,
+    "macro_f1": 0.8222222222222222,
+    "scope": "Official task split used as a small relevance baseline."
+  },
+  "limitations": "Small project-authored source queries, many with explicit section references. Citation checks cover offsets, metadata and resolvable citations. Independent legal accuracy and semantic faithfulness have not been assessed."
+}

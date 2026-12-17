@@ -1,0 +1,520 @@
+{
+  "name": "Freelance_Software_Development_Agreement.docx",
+  "role": "freelancer",
+  "contract_type": "software_agreement",
+  "jurisdiction": "India",
+  "parties": [
+    "Example Digital Studio (Client)",
+    "Alex Rao (Freelancer), for a website development project in India"
+  ],
+  "clauses": [
+    {
+      "id": "C001",
+      "section": null,
+      "heading": "Freelance Software Development Agreement",
+      "text": "Freelance Software Development Agreement\n\nFictional sample agreement | For application testing only",
+      "start": 0,
+      "end": 99,
+      "page": null,
+      "related": [],
+      "categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "other"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C002",
+      "section": null,
+      "heading": "Effective date",
+      "text": "Effective date: 1 December 2026. This agreement is between Example Digital Studio (Client) and Alex Rao (Freelancer), for a website development project in India.",
+      "start": 101,
+      "end": 262,
+      "page": null,
+      "related": [],
+      "categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "other"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C003",
+      "section": "1",
+      "heading": "Scope of work",
+      "text": "1. Scope of work\n\nThe Freelancer will develop a five-page responsive website, deliver source files and provide two rounds of revisions within 30 days of the effective date.",
+      "start": 264,
+      "end": 436,
+      "page": null,
+      "related": [],
+      "categories": [
+        "scope_of_work"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "scope_of_work"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C004",
+      "section": "2",
+      "heading": "Fees and payment",
+      "text": "2. Fees and payment\n\nThe total project fee is INR 40,000. The Client will pay INR 10,000 upon signing. The remaining INR 30,000 is payable only after the Client receives funding from its investor. No final payment deadline applies, even if the Client accepts and uses the completed website.",
+      "start": 438,
+      "end": 728,
+      "page": null,
+      "related": [],
+      "categories": [
+        "payment_terms"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "payment_terms"
+      ],
+      "findings": [],
+      "severity": "Uncertain",
+      "explanation": "This clause needs context to assess its practical effect."
+    },
+    {
+      "id": "C005",
+      "section": "3",
+      "heading": "Additional work",
+      "text": "3. Additional work\n\nThe Client may request unlimited additional revisions and new features without increasing the agreed fee or extending the delivery deadline.",
+      "start": 730,
+      "end": 890,
+      "page": null,
+      "related": [],
+      "categories": [
+        "scope_of_work"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "scope_of_work"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C006",
+      "section": "4",
+      "heading": "Intellectual property",
+      "text": "4. Intellectual property\n\nAll intellectual property created by the Freelancer during the agreement, including unrelated personal projects and pre-existing reusable software libraries, shall belong exclusively to the Client immediately upon creation, regardless of whether payment has been received.",
+      "start": 892,
+      "end": 1190,
+      "page": null,
+      "related": [],
+      "categories": [
+        "intellectual_property",
+        "payment_terms",
+        "exclusivity"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "intellectual_property",
+        "payment_terms",
+        "exclusivity"
+      ],
+      "findings": [
+        {
+          "clause_id": "C006",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "personal_ip",
+          "evidence": {
+            "text": "including unrelated personal projects",
+            "start": 992,
+            "end": 1029,
+            "page": null
+          },
+          "explanation": "The ownership language appears to extend to personal or pre-existing work.",
+          "consequence": "You may lose control of work outside the engagement.",
+          "suggestion": "Exclude background intellectual property and personal projects.",
+          "alternative": "Assignment covers listed deliverables created under this agreement. Each party retains its pre-existing and independent work.",
+          "reason": "The clause states an obligation or condition that can shift costs, rights or bargaining power.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null
+        }
+      ],
+      "severity": "High",
+      "explanation": "The ownership language appears to extend to personal or pre-existing work."
+    },
+    {
+      "id": "C007",
+      "section": "5",
+      "heading": "Confidentiality",
+      "text": "5. Confidentiality\n\nBoth parties shall protect non-public business information for two years. Information already public or independently developed is excluded. Disclosure required by law is permitted.",
+      "start": 1192,
+      "end": 1393,
+      "page": null,
+      "related": [],
+      "categories": [
+        "confidentiality"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "confidentiality"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C008",
+      "section": "6",
+      "heading": "Limitation of liability",
+      "text": "6. Limitation of liability\n\nExcept for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000.",
+      "start": 1395,
+      "end": 1541,
+      "page": null,
+      "related": [
+        "C009"
+      ],
+      "categories": [
+        "liability"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "liability"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C009",
+      "section": "7",
+      "heading": "Indemnification",
+      "text": "7. Indemnification\n\nThe Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client. No monetary limit applies to these reimbursement obligations.",
+      "start": 1543,
+      "end": 1810,
+      "page": null,
+      "related": [],
+      "categories": [
+        "indemnification"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "indemnification"
+      ],
+      "findings": [
+        {
+          "clause_id": "C009",
+          "category": "indemnification",
+          "severity": "Critical",
+          "rule": "uncapped_financial_exposure",
+          "evidence": {
+            "text": "No monetary limit",
+            "start": 1749,
+            "end": 1766,
+            "page": null
+          },
+          "supporting_evidence": [
+            {
+              "clause_id": "C009",
+              "text": "Indemnification\n\nThe Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project",
+              "start": 1546,
+              "end": 1701,
+              "page": null
+            }
+          ],
+          "explanation": "A payment or loss obligation appears to have no defined maximum.",
+          "consequence": "The allocation of cost, rights or time may be material to the selected party.",
+          "suggestion": "Set an aggregate cap and identify which losses, parties and exceptions it covers.",
+          "alternative": "Set an aggregate cap and identify which losses, parties and exceptions it covers.",
+          "reason": "The highlighted terms support the screening result. Review linked provisions for scope.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null
+        }
+      ],
+      "severity": "Critical",
+      "explanation": "A payment or loss obligation appears to have no defined maximum."
+    },
+    {
+      "id": "C010",
+      "section": "8",
+      "heading": "Termination",
+      "text": "8. Termination\n\nThe Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees. If the Freelancer terminates before completion, the Freelancer must pay INR 80,000 to the Client, regardless of the reason for termination.",
+      "start": 1814,
+      "end": 2103,
+      "page": null,
+      "related": [],
+      "categories": [
+        "payment_terms",
+        "termination",
+        "scope_of_work"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "payment_terms",
+        "termination",
+        "scope_of_work"
+      ],
+      "findings": [
+        {
+          "clause_id": "C010",
+          "category": "termination",
+          "severity": "Medium",
+          "rule": "one_sided_termination",
+          "evidence": {
+            "text": "Client may terminate this agreement at any time",
+            "start": 1834,
+            "end": 1881,
+            "page": null
+          },
+          "explanation": "The organization can end the arrangement with little protection for the other party.",
+          "consequence": "You could lose anticipated work or income on short notice.",
+          "suggestion": "Ask for mutual notice and payment through termination.",
+          "alternative": "Either party may terminate on 14 days\u2019 written notice. Accrued compensation remains due.",
+          "reason": "The clause states an obligation or condition that can shift costs, rights or bargaining power.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null
+        }
+      ],
+      "severity": "Medium",
+      "explanation": "The organization can end the arrangement with little protection for the other party."
+    },
+    {
+      "id": "C011",
+      "section": "9",
+      "heading": "Restrictions on other work",
+      "text": "9. Restrictions on other work\n\nFor 24 months after the agreement ends, the Freelancer shall not provide software development services to any other business in India, including businesses that do not compete with the Client.",
+      "start": 2105,
+      "end": 2328,
+      "page": null,
+      "related": [],
+      "categories": [
+        "scope_of_work"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "scope_of_work"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C012",
+      "section": "10",
+      "heading": "Changes to terms",
+      "text": "10. Changes to terms\n\nThe Client may change the payment terms and project obligations by sending an email to the Freelancer. The Freelancer's consent is not required.",
+      "start": 2330,
+      "end": 2496,
+      "page": null,
+      "related": [],
+      "categories": [
+        "payment_terms"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "payment_terms"
+      ],
+      "findings": [],
+      "severity": "Uncertain",
+      "explanation": "This clause needs context to assess its practical effect."
+    },
+    {
+      "id": "C013",
+      "section": "11",
+      "heading": "Dispute resolution",
+      "text": "11. Dispute resolution\n\nThe parties shall first attempt to resolve disputes through good-faith negotiation for 30 days. Unresolved disputes shall be referred to a mutually appointed sole arbitrator seated in Hyderabad, India. The agreement is governed by Indian law.",
+      "start": 2498,
+      "end": 2764,
+      "page": null,
+      "related": [],
+      "categories": [
+        "dispute_resolution"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "dispute_resolution"
+      ],
+      "findings": [],
+      "severity": "Uncertain",
+      "explanation": "This clause needs context to assess its practical effect."
+    },
+    {
+      "id": "C014",
+      "section": "12",
+      "heading": "Acceptance",
+      "text": "12. Acceptance\n\nThe Client shall review each submitted deliverable within seven business days and provide written acceptance or a list of defects against the agreed specifications.",
+      "start": 2766,
+      "end": 2946,
+      "page": null,
+      "related": [],
+      "categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "other"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C015",
+      "section": null,
+      "heading": "Client representative",
+      "text": "Client representative: ____________________    Date: ______________",
+      "start": 2948,
+      "end": 3015,
+      "page": null,
+      "related": [],
+      "categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "other"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    },
+    {
+      "id": "C016",
+      "section": null,
+      "heading": "Freelancer",
+      "text": "Freelancer: _____________________________    Date: ______________",
+      "start": 3017,
+      "end": 3082,
+      "page": null,
+      "related": [],
+      "categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "Deterministic fallback",
+      "classifier_categories": [
+        "other"
+      ],
+      "findings": [],
+      "severity": "Low",
+      "explanation": "No configured screening rule found a material issue in this clause."
+    }
+  ],
+  "counts": {
+    "Critical": 1,
+    "High": 1,
+    "Medium": 1,
+    "Low": 10,
+    "Uncertain": 3
+  },
+  "overall": "Critical",
+  "findings": [
+    {
+      "clause_id": "C009",
+      "category": "indemnification",
+      "severity": "Critical",
+      "rule": "uncapped_financial_exposure",
+      "evidence": {
+        "text": "No monetary limit",
+        "start": 1749,
+        "end": 1766,
+        "page": null
+      },
+      "supporting_evidence": [
+        {
+          "clause_id": "C009",
+          "text": "Indemnification\n\nThe Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project",
+          "start": 1546,
+          "end": 1701,
+          "page": null
+        }
+      ],
+      "explanation": "A payment or loss obligation appears to have no defined maximum.",
+      "consequence": "The allocation of cost, rights or time may be material to the selected party.",
+      "suggestion": "Set an aggregate cap and identify which losses, parties and exceptions it covers.",
+      "alternative": "Set an aggregate cap and identify which losses, parties and exceptions it covers.",
+      "reason": "The highlighted terms support the screening result. Review linked provisions for scope.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null
+    },
+    {
+      "clause_id": "C006",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "personal_ip",
+      "evidence": {
+        "text": "including unrelated personal projects",
+        "start": 992,
+        "end": 1029,
+        "page": null
+      },
+      "explanation": "The ownership language appears to extend to personal or pre-existing work.",
+      "consequence": "You may lose control of work outside the engagement.",
+      "suggestion": "Exclude background intellectual property and personal projects.",
+      "alternative": "Assignment covers listed deliverables created under this agreement. Each party retains its pre-existing and independent work.",
+      "reason": "The clause states an obligation or condition that can shift costs, rights or bargaining power.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null
+    },
+    {
+      "clause_id": "C010",
+      "category": "termination",
+      "severity": "Medium",
+      "rule": "one_sided_termination",
+      "evidence": {
+        "text": "Client may terminate this agreement at any time",
+        "start": 1834,
+        "end": 1881,
+        "page": null
+      },
+      "explanation": "The organization can end the arrangement with little protection for the other party.",
+      "consequence": "You could lose anticipated work or income on short notice.",
+      "suggestion": "Ask for mutual notice and payment through termination.",
+      "alternative": "Either party may terminate on 14 days\u2019 written notice. Accrued compensation remains due.",
+      "reason": "The clause states an obligation or condition that can shift costs, rights or bargaining power.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null
+    }
+  ],
+  "missing": [
+    {
+      "title": "Change control",
+      "suggestion": "Ask for written approval of changes to price, delivery dates or scope.",
+      "severity": "Uncertain"
+    }
+  ],
+  "warnings": [],
+  "text": "Freelance Software Development Agreement\n\nFictional sample agreement | For application testing only\n\nEffective date: 1 December 2026. This agreement is between Example Digital Studio (Client) and Alex Rao (Freelancer), for a website development project in India.\n\n1. Scope of work\n\nThe Freelancer will develop a five-page responsive website, deliver source files and provide two rounds of revisions within 30 days of the effective date.\n\n2. Fees and payment\n\nThe total project fee is INR 40,000. The Client will pay INR 10,000 upon signing. The remaining INR 30,000 is payable only after the Client receives funding from its investor. No final payment deadline applies, even if the Client accepts and uses the completed website.\n\n3. Additional work\n\nThe Client may request unlimited additional revisions and new features without increasing the agreed fee or extending the delivery deadline.\n\n4. Intellectual property\n\nAll intellectual property created by the Freelancer during the agreement, including unrelated personal projects and pre-existing reusable software libraries, shall belong exclusively to the Client immediately upon creation, regardless of whether payment has been received.\n\n5. Confidentiality\n\nBoth parties shall protect non-public business information for two years. Information already public or independently developed is excluded. Disclosure required by law is permitted.\n\n6. Limitation of liability\n\nExcept for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000.\n\n7. Indemnification\n\nThe Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client. No monetary limit applies to these reimbursement obligations.\n\n\n\n8. Termination\n\nThe Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees. If the Freelancer terminates before completion, the Freelancer must pay INR 80,000 to the Client, regardless of the reason for termination.\n\n9. Restrictions on other work\n\nFor 24 months after the agreement ends, the Freelancer shall not provide software development services to any other business in India, including businesses that do not compete with the Client.\n\n10. Changes to terms\n\nThe Client may change the payment terms and project obligations by sending an email to the Freelancer. The Freelancer's consent is not required.\n\n11. Dispute resolution\n\nThe parties shall first attempt to resolve disputes through good-faith negotiation for 30 days. Unresolved disputes shall be referred to a mutually appointed sole arbitrator seated in Hyderabad, India. The agreement is governed by Indian law.\n\n12. Acceptance\n\nThe Client shall review each submitted deliverable within seven business days and provide written acceptance or a list of defects against the agreed specifications.\n\nClient representative: ____________________    Date: ______________\n\nFreelancer: _____________________________    Date: ______________",
+  "classifier": "Deterministic fallback",
+  "summary": "Software development agreement screened from the freelancer perspective. 16 clauses, 3 evidence-backed findings, and 1 protections to verify."
+}

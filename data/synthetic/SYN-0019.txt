@@ -1,0 +1,35 @@
+FREELANCE SERVICES AGREEMENT
+
+1. Parties
+This agreement is between Fictional Organization 19 and Sample Participant 19. The Participant is the Contractor or Freelancer.
+
+2. Definitions and Term
+Project means an accessibility audit. The term is 2 months from the effective date on the signature page.
+
+3. Liability
+The Consultant's liability is uncapped. Any liability is subject to a cap of INR 43000.
+
+4. Payment
+Payment is conditional on the Client's sole approval and may be deferred indefinitely.
+
+5. Intellectual Property
+The Sponsor owns all research, including independent research produced before the project.
+
+6. Termination
+On ending the contract, the parties agree on access revocation and documented handover. Accrued obligations survive.
+
+7. Confidentiality
+Confidential information excludes publicly available information and disclosures required by law.
+
+8. Scope of Work
+The scope covers an accessibility audit. Completion requires a signed checklist and a final delivery meeting.
+
+9. Personal Data
+Only the programme administrator may access the Student's application data, and will delete it after processing the final assessment.
+
+10. Disputes
+Representatives will attempt to settle disputes in writing before proposing mediation. The parties will record any agreed procedure in writing.
+
+11. Signatures
+Organizer or Client: ______________  Date: __________
+Participant: ______________  Date: __________

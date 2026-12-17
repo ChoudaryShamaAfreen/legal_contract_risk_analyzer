@@ -1,0 +1,102 @@
+{
+  "verified_on": "2026-12-11",
+  "frontend_production_build": "passed",
+  "pytest": {
+    "passed": 31,
+    "warnings": 6,
+    "database": "isolated MongoDB on port 27019"
+  },
+  "browser": {
+    "status": "passed",
+    "browser_version": "159.0.8154.58",
+    "checks": 26,
+    "original_checks": 24,
+    "model_checks": 2,
+    "page_errors": 0,
+    "screenshots": 9,
+    "report": "reports/final-browser-verification.json",
+    "chat_mode": "Sentence Transformers + FAISS \u00b7 Ollama qwen2.5:1.5b"
+  },
+  "app_workflows": {
+    "contract_uploads": 9,
+    "clauses": 59,
+    "model_enabled": {
+      "status": "ok",
+      "database": "mongodb",
+      "max_upload_mb": 10,
+      "clause_runtime": {
+        "classifier": "LegalBERT \u00b7 legalbert-clause-v3",
+        "version": "legalbert-clause-v3",
+        "status": "loaded"
+      },
+      "risk_engine": "Contextual screening",
+      "supervised_severity_signal": false,
+      "llm_provider": "ollama",
+      "ollama_model": "qwen2.5:1.5b"
+    },
+    "fallback": {
+      "status": "ok",
+      "database": "mongodb",
+      "max_upload_mb": 10,
+      "clause_runtime": {
+        "classifier": "Deterministic fallback",
+        "version": null,
+        "status": "fallback"
+      },
+      "risk_engine": "Contextual screening",
+      "supervised_severity_signal": false,
+      "llm_provider": "none",
+      "ollama_model": null
+    },
+    "compare": true,
+    "deletion": true,
+    "chat_history": true,
+    "exports": [
+      "csv",
+      "json",
+      "pdf"
+    ],
+    "reports": [
+      "reports/final-application-ollama.json",
+      "reports/final-application-none.json"
+    ]
+  },
+  "mongo_collection_counts": "reports/final-mongodb-verification.json",
+  "legal_accuracy_scope": "Project-authored verification. No independent legal review completed.",
+  "previous_verification": {
+    "verified_on": "2026-12-10",
+    "frontend_build": "passed",
+    "pytest": {
+      "passed": 31,
+      "warnings": 6
+    },
+    "browser": {
+      "status": "passed",
+      "browser_version": "159.0.8154.58",
+      "checks": 24,
+      "page_errors": 0,
+      "screenshots": 8,
+      "report": "reports/browser-verification.json"
+    },
+    "browser_workflows": [
+      "landing",
+      "loading and invalid upload",
+      "student and freelancer selections",
+      "risk dashboard and filters",
+      "inline and linked evidence",
+      "cited chat",
+      "comparison",
+      "annotation review and export",
+      "contract history and deletion",
+      "PDF/JSON/CSV downloads",
+      "mobile viewport and navigation"
+    ],
+    "local_provider": {
+      "name": "ollama",
+      "model": "qwen2.5:1.5b",
+      "isolated_live_inference": "passed",
+      "browser_chat_mode": "Sentence Transformers + FAISS",
+      "report": "reports/rag-v3.json"
+    }
+  }
+}

@@ -1,0 +1,4155 @@
+{
+  "original_wording_challenge": {
+    "records": 34,
+    "sha256": "b9472c91154027187b5a5ae9d79b5f217f977662bb2d5f8a843119e96ee78798",
+    "results": {
+      "legacy": {
+        "records": 34,
+        "accuracy": 0.17647058823529413,
+        "macro_f1": 0.10434782608695652,
+        "weighted_f1": 0.09207161125319692,
+        "precision": 0.07058823529411765,
+        "recall": 0.2,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 10.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "Low": {
+            "precision": 0.11764705882352941,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.17391304347826086,
+            "support": 6.0
+          },
+          "Uncertain": {
+            "precision": 0.23529411764705882,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.34782608695652173,
+            "support": 6.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 1.0,
+        "high_recall": 0.0,
+        "uncertainty_coverage": 0.5,
+        "serious_false_negatives": 16,
+        "serious_false_positives": 0,
+        "per_category": {
+          "automatic_renewal": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "confidentiality": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "data_privacy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "dispute_resolution": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "indemnification": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "liability": {
+            "records": 4,
+            "macro_f1": 0.16666666666666666
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "other": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "ownership_of_deliverables": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.16666666666666666
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "scholarship_obligations": {
+            "records": 3,
+            "macro_f1": 0.0
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "working_hours": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          }
+        },
+        "failures": [
+          {
+            "id": "W01",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W02",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W03",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W04",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W05",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W06",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W07",
+            "expected": "High",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W08",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W09",
+            "expected": "High",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W10",
+            "expected": "High",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W11",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W12",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W13",
+            "expected": "High",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W14",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W15",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W16",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W17",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W18",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W19",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W20",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W21",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W22",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W23",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W25",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W27",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W28",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W32",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W33",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ],
+        "details": [
+          {
+            "id": "W01",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W02",
+            "category": "employment_bond",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W03",
+            "category": "scholarship_obligations",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W04",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W05",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W06",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W07",
+            "category": "payment_terms",
+            "gold": "High",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W08",
+            "category": "working_hours",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W09",
+            "category": "intellectual_property",
+            "gold": "High",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W10",
+            "category": "ownership_of_deliverables",
+            "gold": "High",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W11",
+            "category": "refund_policy",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W12",
+            "category": "non_compete",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W13",
+            "category": "exclusivity",
+            "gold": "High",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W14",
+            "category": "compensation_and_stipend",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W15",
+            "category": "contract_modification",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W16",
+            "category": "data_privacy",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W17",
+            "category": "automatic_renewal",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W18",
+            "category": "dispute_resolution",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W19",
+            "category": "scope_of_work",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W20",
+            "category": "confidentiality",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W21",
+            "category": "termination",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W22",
+            "category": "other",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W23",
+            "category": "liability",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W24",
+            "category": "working_hours",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W25",
+            "category": "intellectual_property",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W26",
+            "category": "employment_bond",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W27",
+            "category": "scholarship_obligations",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W28",
+            "category": "payment_terms",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W29",
+            "category": "payment_terms",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W30",
+            "category": "liability",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W31",
+            "category": "ownership_of_deliverables",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W32",
+            "category": "scholarship_obligations",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W33",
+            "category": "compensation_and_stipend",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W34",
+            "category": "confidentiality",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          }
+        ],
+        "evidence": {}
+      },
+      "hybrid": {
+        "records": 34,
+        "accuracy": 0.5294117647058824,
+        "macro_f1": 0.4875438596491228,
+        "weighted_f1": 0.5184210526315789,
+        "precision": 0.505982905982906,
+        "recall": 0.52,
+        "per_label": {
+          "Critical": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "High": {
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1-score": 0.75,
+            "support": 10.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "Low": {
+            "precision": 0.2222222222222222,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.26666666666666666,
+            "support": 6.0
+          },
+          "Uncertain": {
+            "precision": 0.3076923076923077,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.42105263157894735,
+            "support": 6.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4
+          ]
+        ],
+        "critical_recall": 1.0,
+        "high_risk_false_negative_rate": 0.25,
+        "high_recall": 0.6,
+        "uncertainty_coverage": 0.38235294117647056,
+        "serious_false_negatives": 4,
+        "serious_false_positives": 0,
+        "per_category": {
+          "automatic_renewal": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "confidentiality": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "data_privacy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "dispute_resolution": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "indemnification": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "liability": {
+            "records": 4,
+            "macro_f1": 0.5555555555555555
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "other": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "ownership_of_deliverables": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 3,
+            "macro_f1": 0.3333333333333333
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "working_hours": {
+            "records": 2,
+            "macro_f1": 1.0
+          }
+        },
+        "failures": [
+          {
+            "id": "W10",
+            "expected": "High",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W13",
+            "expected": "High",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W15",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W16",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W17",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W18",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W19",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W20",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W21",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W22",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W23",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W25",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W27",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W28",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W32",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W33",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ],
+        "details": [
+          {
+            "id": "W01",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "Liability\nA failure of the ticketing feed leaves the developer responsible",
+              "No ceiling"
+            ]
+          },
+          {
+            "id": "W02",
+            "category": "employment_bond",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure",
+              "financing_on_departure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "departs",
+              "can recover",
+              "outstanding facility",
+              "whatever it later spends"
+            ]
+          },
+          {
+            "id": "W03",
+            "category": "scholarship_obligations",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "entitled to call back every payment made to the student and recover",
+              "however large"
+            ]
+          },
+          {
+            "id": "W04",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "Indemnification\nIf any third party",
+              "no monetary limit"
+            ]
+          },
+          {
+            "id": "W05",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "Liability\nThe trainee is the final payer",
+              "No limit on recovery"
+            ]
+          },
+          {
+            "id": "W06",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "Indemnification\nThe agency can settle",
+              "beyond any stated fee"
+            ]
+          },
+          {
+            "id": "W07",
+            "category": "payment_terms",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "completed_work_at_risk"
+            ],
+            "explanation": "Payment for completed or accepted work may be withheld.",
+            "evidence": [
+              "publication immediately. The editor's payment will be released only if"
+            ]
+          },
+          {
+            "id": "W08",
+            "category": "working_hours",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "unfunded_callouts"
+            ],
+            "explanation": "The placement creates a material obligation outside scheduled hours.",
+            "evidence": [
+              "After the assigned shift the intern must keep their phone on and report"
+            ]
+          },
+          {
+            "id": "W09",
+            "category": "intellectual_property",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "unrelated_work_transfer"
+            ],
+            "explanation": "The assignment appears to reach work outside the agreed project.",
+            "evidence": [
+              "takes rights in any method the visiting student thinks of during the fellowship, whether devised at home"
+            ]
+          },
+          {
+            "id": "W10",
+            "category": "ownership_of_deliverables",
+            "gold": "High",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W11",
+            "category": "refund_policy",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "full_refund_after_use"
+            ],
+            "explanation": "The customer can recover the full price while retaining the work.",
+            "evidence": [
+              "claw back the full fee from this contractor and continue using"
+            ]
+          },
+          {
+            "id": "W12",
+            "category": "non_compete",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "outside_work_restriction"
+            ],
+            "explanation": "The restriction appears to cover work outside the project.",
+            "evidence": [
+              "may block any job"
+            ]
+          },
+          {
+            "id": "W13",
+            "category": "exclusivity",
+            "gold": "High",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W14",
+            "category": "compensation_and_stipend",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "completed_work_at_risk"
+            ],
+            "explanation": "Payment for completed or accepted work may be withheld.",
+            "evidence": [
+              "retain the entire term's allowance if a timesheet is rejected on the final day. This covers every shift previously approved"
+            ]
+          },
+          {
+            "id": "W15",
+            "category": "contract_modification",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W16",
+            "category": "data_privacy",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W17",
+            "category": "automatic_renewal",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W18",
+            "category": "dispute_resolution",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W19",
+            "category": "scope_of_work",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W20",
+            "category": "confidentiality",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W21",
+            "category": "termination",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W22",
+            "category": "other",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W23",
+            "category": "liability",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W24",
+            "category": "working_hours",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W25",
+            "category": "intellectual_property",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W26",
+            "category": "employment_bond",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W27",
+            "category": "scholarship_obligations",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W28",
+            "category": "payment_terms",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W29",
+            "category": "payment_terms",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W30",
+            "category": "liability",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W31",
+            "category": "ownership_of_deliverables",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "W32",
+            "category": "scholarship_obligations",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W33",
+            "category": "compensation_and_stipend",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "W34",
+            "category": "confidentiality",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          }
+        ],
+        "evidence": {}
+      },
+      "baseline-risk-v2": {
+        "records": 34,
+        "accuracy": 0.4411764705882353,
+        "macro_f1": 0.3875925925925926,
+        "weighted_f1": 0.40299564270152505,
+        "precision": 0.4256862745098039,
+        "recall": 0.4066666666666666,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "High": {
+            "precision": 0.4117647058823529,
+            "recall": 0.7,
+            "f1-score": 0.5185185185185185,
+            "support": 10.0
+          },
+          "Medium": {
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1-score": 0.6,
+            "support": 6.0
+          },
+          "Low": {
+            "precision": 0.3,
+            "recall": 0.5,
+            "f1-score": 0.375,
+            "support": 6.0
+          },
+          "Uncertain": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4444444444444444,
+            "support": 6.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            7,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            1,
+            2
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 0.3125,
+        "high_recall": 0.7,
+        "uncertainty_coverage": 0.08823529411764706,
+        "serious_false_negatives": 5,
+        "serious_false_positives": 6,
+        "per_category": {
+          "automatic_renewal": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "confidentiality": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "data_privacy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "dispute_resolution": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "indemnification": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "liability": {
+            "records": 4,
+            "macro_f1": 0.25
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "other": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "ownership_of_deliverables": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 3,
+            "macro_f1": 0.0
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "working_hours": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          }
+        },
+        "failures": [
+          {
+            "id": "W01",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W02",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W03",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W04",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W05",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W06",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W14",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W15",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W16",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W21",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W22",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W24",
+            "expected": "Low",
+            "predicted": "High"
+          },
+          {
+            "id": "W25",
+            "expected": "Low",
+            "predicted": "High"
+          },
+          {
+            "id": "W27",
+            "expected": "Low",
+            "predicted": "High"
+          },
+          {
+            "id": "W29",
+            "expected": "Uncertain",
+            "predicted": "High"
+          },
+          {
+            "id": "W30",
+            "expected": "Uncertain",
+            "predicted": "High"
+          },
+          {
+            "id": "W32",
+            "expected": "Uncertain",
+            "predicted": "High"
+          },
+          {
+            "id": "W34",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ]
+      },
+      "bert-risk-v2": {
+        "records": 34,
+        "accuracy": 0.4411764705882353,
+        "macro_f1": 0.38943928448572407,
+        "weighted_f1": 0.39315850179080913,
+        "precision": 0.444949494949495,
+        "recall": 0.44666666666666666,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "High": {
+            "precision": 0.4444444444444444,
+            "recall": 0.4,
+            "f1-score": 0.42105263157894735,
+            "support": 10.0
+          },
+          "Medium": {
+            "precision": 0.4166666666666667,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.5555555555555556,
+            "support": 6.0
+          },
+          "Low": {
+            "precision": 0.36363636363636365,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.47058823529411764,
+            "support": 6.0
+          },
+          "Uncertain": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.5,
+            "support": 6.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 0.4375,
+        "high_recall": 0.4,
+        "uncertainty_coverage": 0.058823529411764705,
+        "serious_false_negatives": 7,
+        "serious_false_positives": 0,
+        "per_category": {
+          "automatic_renewal": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "confidentiality": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "data_privacy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "dispute_resolution": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "indemnification": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "liability": {
+            "records": 4,
+            "macro_f1": 0.125
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "other": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "ownership_of_deliverables": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 3,
+            "macro_f1": 0.5
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "working_hours": {
+            "records": 2,
+            "macro_f1": 0.0
+          }
+        },
+        "failures": [
+          {
+            "id": "W01",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W02",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W03",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W04",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W05",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W06",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W08",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W12",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W13",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W14",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W15",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W16",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W24",
+            "expected": "Low",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W25",
+            "expected": "Low",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W29",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W30",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W31",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W34",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ]
+      },
+      "legalbert-risk-v2": {
+        "records": 34,
+        "accuracy": 0.29411764705882354,
+        "macro_f1": 0.28115384615384614,
+        "weighted_f1": 0.29219457013574657,
+        "precision": 0.32999999999999996,
+        "recall": 0.29333333333333333,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "High": {
+            "precision": 0.5,
+            "recall": 0.3,
+            "f1-score": 0.375,
+            "support": 10.0
+          },
+          "Medium": {
+            "precision": 0.25,
+            "recall": 0.16666666666666666,
+            "f1-score": 0.2,
+            "support": 6.0
+          },
+          "Low": {
+            "precision": 0.15,
+            "recall": 0.5,
+            "f1-score": 0.23076923076923078,
+            "support": 6.0
+          },
+          "Uncertain": {
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1-score": 0.6,
+            "support": 6.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            3
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 0.625,
+        "high_recall": 0.3,
+        "uncertainty_coverage": 0.11764705882352941,
+        "serious_false_negatives": 10,
+        "serious_false_positives": 0,
+        "per_category": {
+          "automatic_renewal": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "confidentiality": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "data_privacy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "dispute_resolution": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "indemnification": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "liability": {
+            "records": 4,
+            "macro_f1": 0.4444444444444444
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "other": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "ownership_of_deliverables": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "scholarship_obligations": {
+            "records": 3,
+            "macro_f1": 0.0
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "working_hours": {
+            "records": 2,
+            "macro_f1": 0.0
+          }
+        },
+        "failures": [
+          {
+            "id": "W01",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W02",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W03",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W04",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "W05",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "W06",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "W08",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W10",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W11",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W12",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W13",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W14",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W15",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "W17",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W19",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W20",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W22",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "W24",
+            "expected": "Low",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W26",
+            "expected": "Low",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W27",
+            "expected": "Low",
+            "predicted": "Medium"
+          },
+          {
+            "id": "W29",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W32",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "W33",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ]
+      }
+    }
+  },
+  "frozen_new_wording_challenge": {
+    "records": 29,
+    "sha256": "f7aba4f919bdcc225b40ccd8ae4583aace7dc13bba6d57c78305f6f1625d5edc",
+    "results": {
+      "legacy": {
+        "records": 29,
+        "accuracy": 0.1724137931034483,
+        "macro_f1": 0.10514285714285714,
+        "weighted_f1": 0.09064039408866993,
+        "precision": 0.07444444444444445,
+        "recall": 0.2,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 9.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 3.0
+          },
+          "Low": {
+            "precision": 0.15,
+            "recall": 0.6,
+            "f1-score": 0.24,
+            "support": 5.0
+          },
+          "Uncertain": {
+            "precision": 0.2222222222222222,
+            "recall": 0.4,
+            "f1-score": 0.2857142857142857,
+            "support": 5.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            2
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 1.0,
+        "high_recall": 0.0,
+        "uncertainty_coverage": 0.3103448275862069,
+        "serious_false_negatives": 16,
+        "serious_false_positives": 0,
+        "per_category": {
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "confidentiality": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 3,
+            "macro_f1": 0.0
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "indemnification": {
+            "records": 3,
+            "macro_f1": 0.2222222222222222
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "liability": {
+            "records": 5,
+            "macro_f1": 0.16666666666666666
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "ownership_of_deliverables": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.0
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "scholarship_obligations": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "working_hours": {
+            "records": 1,
+            "macro_f1": 0.0
+          }
+        },
+        "failures": [
+          {
+            "id": "C01",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C02",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C03",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C04",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C05",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C06",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C07",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C08",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C09",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C10",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C11",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C12",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C13",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C14",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C15",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C16",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C17",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C19",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C23",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C24",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C25",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "C28",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          },
+          {
+            "id": "C29",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ],
+        "details": [
+          {
+            "id": "C01",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C02",
+            "category": "employment_bond",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C03",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C04",
+            "category": "scholarship_obligations",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C05",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C06",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C07",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C08",
+            "category": "payment_terms",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C09",
+            "category": "intellectual_property",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C10",
+            "category": "exclusivity",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C11",
+            "category": "non_compete",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C12",
+            "category": "employment_bond",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C13",
+            "category": "termination",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C14",
+            "category": "contract_modification",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C15",
+            "category": "working_hours",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C16",
+            "category": "refund_policy",
+            "gold": "High",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C17",
+            "category": "compensation_and_stipend",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C18",
+            "category": "scope_of_work",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C19",
+            "category": "confidentiality",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C20",
+            "category": "liability",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C21",
+            "category": "indemnification",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C22",
+            "category": "intellectual_property",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C23",
+            "category": "employment_bond",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C24",
+            "category": "payment_terms",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C25",
+            "category": "liability",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C26",
+            "category": "scholarship_obligations",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C27",
+            "category": "ownership_of_deliverables",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C28",
+            "category": "compensation_and_stipend",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C29",
+            "category": "payment_terms",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          }
+        ],
+        "evidence": {
+          "exact": {
+            "gold": 29,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 267,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "character": {
+            "gold": 1597,
+            "predicted": 0,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "hybrid": {
+        "records": 29,
+        "accuracy": 0.7586206896551724,
+        "macro_f1": 0.6167832167832168,
+        "weighted_f1": 0.7333011815770437,
+        "precision": 0.6,
+        "recall": 0.6514285714285715,
+        "per_label": {
+          "Critical": {
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.9230769230769231,
+            "support": 7.0
+          },
+          "High": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 9.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 3.0
+          },
+          "Low": {
+            "precision": 0.5,
+            "recall": 0.6,
+            "f1-score": 0.5454545454545454,
+            "support": 5.0
+          },
+          "Uncertain": {
+            "precision": 0.5,
+            "recall": 0.8,
+            "f1-score": 0.6153846153846154,
+            "support": 5.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "critical_recall": 0.8571428571428571,
+        "high_risk_false_negative_rate": 0.0625,
+        "high_recall": 1.0,
+        "uncertainty_coverage": 0.27586206896551724,
+        "serious_false_negatives": 1,
+        "serious_false_positives": 0,
+        "per_category": {
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "confidentiality": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "employment_bond": {
+            "records": 3,
+            "macro_f1": 0.5
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "indemnification": {
+            "records": 3,
+            "macro_f1": 1.0
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "liability": {
+            "records": 5,
+            "macro_f1": 0.5555555555555555
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "ownership_of_deliverables": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "working_hours": {
+            "records": 1,
+            "macro_f1": 1.0
+          }
+        },
+        "failures": [
+          {
+            "id": "C04",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C17",
+            "expected": "Medium",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C19",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C23",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C24",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C25",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ],
+        "details": [
+          {
+            "id": "C01",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "responsibility. The venue may invoice the engineer for every promoter's lost receipts",
+              "no maximum"
+            ]
+          },
+          {
+            "id": "C02",
+            "category": "employment_bond",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "financing_on_departure"
+            ],
+            "explanation": "Leaving may transfer an outstanding financing obligation to the participant.",
+            "evidence": [
+              "leaves",
+              "step into the college's place as borrower"
+            ]
+          },
+          {
+            "id": "C03",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "judgment against the gallery over the exhibition is to be satisfied from",
+              "ceiling in section 2 does not govern",
+              "limited to the price paid"
+            ]
+          },
+          {
+            "id": "C04",
+            "category": "scholarship_obligations",
+            "gold": "Critical",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C05",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "exposure includes lost trading revenue and all customer payouts whatever their value. For these payments, the developer remains responsible",
+              "whatever their value"
+            ]
+          },
+          {
+            "id": "C06",
+            "category": "indemnification",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "settlement it sees fit on behalf of all claimants. All sums it promises are then payable by",
+              "All sums it promises"
+            ]
+          },
+          {
+            "id": "C07",
+            "category": "liability",
+            "gold": "Critical",
+            "predicted": "Critical",
+            "rules": [
+              "uncapped_financial_exposure"
+            ],
+            "explanation": "A payment or loss obligation appears to have no defined maximum.",
+            "evidence": [
+              "shall be met by the student. Recovery",
+              "unrestricted as to amount"
+            ]
+          },
+          {
+            "id": "C08",
+            "category": "payment_terms",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "completed_work_at_risk"
+            ],
+            "explanation": "Payment for completed or accepted work may be withheld.",
+            "evidence": [
+              "already available to the buyer's subscribers. The engineer earns nothing"
+            ]
+          },
+          {
+            "id": "C09",
+            "category": "intellectual_property",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "unrelated_work_transfer"
+            ],
+            "explanation": "The assignment appears to reach work outside the agreed project.",
+            "evidence": [
+              "obtains exclusive rights to the intern's inventions, including projects created away from the placement and unrelated"
+            ]
+          },
+          {
+            "id": "C10",
+            "category": "exclusivity",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "outside_work_restriction"
+            ],
+            "explanation": "The restriction appears to cover work outside the project.",
+            "evidence": [
+              "must decline every outside commission"
+            ]
+          },
+          {
+            "id": "C11",
+            "category": "non_compete",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "outside_work_restriction"
+            ],
+            "explanation": "The restriction appears to cover work outside the project.",
+            "evidence": [
+              "may not accept work from any business"
+            ]
+          },
+          {
+            "id": "C12",
+            "category": "employment_bond",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "exit_charge_scope"
+            ],
+            "explanation": "The charge can remain payable even when training is incomplete or the departure is outside the person's control.",
+            "evidence": [
+              "pay ₹90,000 even if"
+            ]
+          },
+          {
+            "id": "C13",
+            "category": "termination",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "completed_work_at_risk"
+            ],
+            "explanation": "Payment for completed or accepted work may be withheld.",
+            "evidence": [
+              "owes no fee for delivered"
+            ]
+          },
+          {
+            "id": "C14",
+            "category": "contract_modification",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "retrospective_changes"
+            ],
+            "explanation": "One party can change the price applied to work already performed.",
+            "evidence": [
+              "post new rates on its dashboard without obtaining the designer's approval. Those rates take effect for design hours already worked"
+            ]
+          },
+          {
+            "id": "C15",
+            "category": "working_hours",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "unfunded_callouts"
+            ],
+            "explanation": "The placement creates a material obligation outside scheduled hours.",
+            "evidence": [
+              "must remain reachable and report to the hospital whenever requested"
+            ]
+          },
+          {
+            "id": "C16",
+            "category": "refund_policy",
+            "gold": "High",
+            "predicted": "High",
+            "rules": [
+              "full_refund_after_use"
+            ],
+            "explanation": "The customer can recover the full price while retaining the work.",
+            "evidence": [
+              "keeps and uses the commissioned typeface can recover the whole"
+            ]
+          },
+          {
+            "id": "C17",
+            "category": "compensation_and_stipend",
+            "gold": "Medium",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C18",
+            "category": "scope_of_work",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C19",
+            "category": "confidentiality",
+            "gold": "Medium",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C20",
+            "category": "liability",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C21",
+            "category": "indemnification",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C22",
+            "category": "intellectual_property",
+            "gold": "Low",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C23",
+            "category": "employment_bond",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C24",
+            "category": "payment_terms",
+            "gold": "Low",
+            "predicted": "Uncertain",
+            "rules": [],
+            "explanation": "This clause needs context to assess its practical effect.",
+            "evidence": []
+          },
+          {
+            "id": "C25",
+            "category": "liability",
+            "gold": "Uncertain",
+            "predicted": "Low",
+            "rules": [],
+            "explanation": "No configured screening rule found a material issue in this clause.",
+            "evidence": []
+          },
+          {
+            "id": "C26",
+            "category": "scholarship_obligations",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [
+              "missing_exception_terms"
+            ],
+            "explanation": "The provision depends on material that is missing or unavailable.",
+            "evidence": [
+              "Annex D. Annex D is not included"
+            ]
+          },
+          {
+            "id": "C27",
+            "category": "ownership_of_deliverables",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [
+              "linked_timing_conflict"
+            ],
+            "explanation": "The linked clauses appear to use different triggers. Their order of priority needs review.",
+            "evidence": [
+              "on delivery",
+              "until the buyer's payment clears"
+            ]
+          },
+          {
+            "id": "C28",
+            "category": "compensation_and_stipend",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [
+              "missing_exception_terms"
+            ],
+            "explanation": "The provision depends on material that is missing or unavailable.",
+            "evidence": [
+              "missing schedule"
+            ]
+          },
+          {
+            "id": "C29",
+            "category": "payment_terms",
+            "gold": "Uncertain",
+            "predicted": "Uncertain",
+            "rules": [
+              "linked_timing_conflict"
+            ],
+            "explanation": "The linked clauses appear to use different triggers. Their order of priority needs review.",
+            "evidence": [
+              "after the whole",
+              "within 10 days"
+            ]
+          }
+        ],
+        "evidence": {
+          "exact": {
+            "gold": 29,
+            "predicted": 28,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "token": {
+            "gold": 267,
+            "predicted": 203,
+            "true_positive": 125,
+            "precision": 0.6157635467980296,
+            "recall": 0.4681647940074906,
+            "f1": 0.5319148936170213
+          },
+          "character": {
+            "gold": 1597,
+            "predicted": 1253,
+            "true_positive": 737,
+            "precision": 0.5881883479648843,
+            "recall": 0.46149029430181593,
+            "f1": 0.5171929824561403
+          }
+        }
+      },
+      "baseline-risk-v2": {
+        "records": 29,
+        "accuracy": 0.6206896551724138,
+        "macro_f1": 0.5311794871794872,
+        "weighted_f1": 0.5227409372236959,
+        "precision": 0.5875,
+        "recall": 0.5866666666666667,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "High": {
+            "precision": 0.5625,
+            "recall": 1.0,
+            "f1-score": 0.72,
+            "support": 9.0
+          },
+          "Medium": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.5,
+            "support": 3.0
+          },
+          "Low": {
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1-score": 0.7692307692307693,
+            "support": 5.0
+          },
+          "Uncertain": {
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1-score": 0.6666666666666666,
+            "support": 5.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            3
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 0.125,
+        "high_recall": 1.0,
+        "uncertainty_coverage": 0.13793103448275862,
+        "serious_false_negatives": 2,
+        "serious_false_positives": 2,
+        "per_category": {
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "confidentiality": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "employment_bond": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "indemnification": {
+            "records": 3,
+            "macro_f1": 0.25
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "liability": {
+            "records": 5,
+            "macro_f1": 0.5
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "ownership_of_deliverables": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "working_hours": {
+            "records": 1,
+            "macro_f1": 1.0
+          }
+        },
+        "failures": [
+          {
+            "id": "C01",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C02",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C03",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C04",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C05",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C06",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C07",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C19",
+            "expected": "Medium",
+            "predicted": "High"
+          },
+          {
+            "id": "C28",
+            "expected": "Uncertain",
+            "predicted": "High"
+          },
+          {
+            "id": "C29",
+            "expected": "Uncertain",
+            "predicted": "Low"
+          }
+        ]
+      },
+      "bert-risk-v2": {
+        "records": 29,
+        "accuracy": 0.4827586206896552,
+        "macro_f1": 0.4212121212121212,
+        "weighted_f1": 0.4153605015673981,
+        "precision": 0.378021978021978,
+        "recall": 0.4800000000000001,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "High": {
+            "precision": 0.46153846153846156,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5454545454545454,
+            "support": 9.0
+          },
+          "Medium": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 3.0
+          },
+          "Low": {
+            "precision": 0.42857142857142855,
+            "recall": 0.6,
+            "f1-score": 0.5,
+            "support": 5.0
+          },
+          "Uncertain": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1-score": 0.7272727272727273,
+            "support": 5.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            6,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            4
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 0.3125,
+        "high_recall": 0.6666666666666666,
+        "uncertainty_coverage": 0.20689655172413793,
+        "serious_false_negatives": 5,
+        "serious_false_positives": 2,
+        "per_category": {
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "confidentiality": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 3,
+            "macro_f1": 0.0
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "indemnification": {
+            "records": 3,
+            "macro_f1": 0.25
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 1.0
+          },
+          "liability": {
+            "records": 5,
+            "macro_f1": 0.16666666666666666
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "ownership_of_deliverables": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 1.0
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "working_hours": {
+            "records": 1,
+            "macro_f1": 1.0
+          }
+        },
+        "failures": [
+          {
+            "id": "C01",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C02",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C03",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C04",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C05",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C06",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C07",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C11",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C12",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "C14",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "C17",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C18",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C20",
+            "expected": "Low",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C23",
+            "expected": "Low",
+            "predicted": "High"
+          },
+          {
+            "id": "C28",
+            "expected": "Uncertain",
+            "predicted": "High"
+          }
+        ]
+      },
+      "legalbert-risk-v2": {
+        "records": 29,
+        "accuracy": 0.4827586206896552,
+        "macro_f1": 0.4393808049535604,
+        "weighted_f1": 0.41609907120743034,
+        "precision": 0.4314285714285715,
+        "recall": 0.5155555555555555,
+        "per_label": {
+          "Critical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "High": {
+            "precision": 0.5,
+            "recall": 0.4444444444444444,
+            "f1-score": 0.47058823529411764,
+            "support": 9.0
+          },
+          "Medium": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4,
+            "support": 3.0
+          },
+          "Low": {
+            "precision": 0.35714285714285715,
+            "recall": 1.0,
+            "f1-score": 0.5263157894736842,
+            "support": 5.0
+          },
+          "Uncertain": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1-score": 0.8,
+            "support": 5.0
+          }
+        },
+        "labels": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Uncertain"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            4
+          ]
+        ],
+        "critical_recall": 0.0,
+        "high_risk_false_negative_rate": 0.5625,
+        "high_recall": 0.4444444444444444,
+        "uncertainty_coverage": 0.1724137931034483,
+        "serious_false_negatives": 9,
+        "serious_false_positives": 1,
+        "per_category": {
+          "compensation_and_stipend": {
+            "records": 2,
+            "macro_f1": 0.0
+          },
+          "confidentiality": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "contract_modification": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "employment_bond": {
+            "records": 3,
+            "macro_f1": 0.2222222222222222
+          },
+          "exclusivity": {
+            "records": 1,
+            "macro_f1": 0.0
+          },
+          "indemnification": {
+            "records": 3,
+            "macro_f1": 0.2222222222222222
+          },
+          "intellectual_property": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "liability": {
+            "records": 5,
+            "macro_f1": 0.375
+          },
+          "non_compete": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "ownership_of_deliverables": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "payment_terms": {
+            "records": 3,
+            "macro_f1": 0.5555555555555555
+          },
+          "refund_policy": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "scholarship_obligations": {
+            "records": 2,
+            "macro_f1": 0.3333333333333333
+          },
+          "scope_of_work": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "termination": {
+            "records": 1,
+            "macro_f1": 1.0
+          },
+          "working_hours": {
+            "records": 1,
+            "macro_f1": 1.0
+          }
+        },
+        "failures": [
+          {
+            "id": "C01",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C02",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C03",
+            "expected": "Critical",
+            "predicted": "Uncertain"
+          },
+          {
+            "id": "C04",
+            "expected": "Critical",
+            "predicted": "High"
+          },
+          {
+            "id": "C05",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C06",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C07",
+            "expected": "Critical",
+            "predicted": "Low"
+          },
+          {
+            "id": "C08",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C09",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C10",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C12",
+            "expected": "High",
+            "predicted": "Low"
+          },
+          {
+            "id": "C14",
+            "expected": "High",
+            "predicted": "Medium"
+          },
+          {
+            "id": "C17",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C19",
+            "expected": "Medium",
+            "predicted": "Low"
+          },
+          {
+            "id": "C28",
+            "expected": "Uncertain",
+            "predicted": "High"
+          }
+        ]
+      }
+    }
+  },
+  "frozen_sfcrd": {
+    "records": 510,
+    "full_clause_gold": 367,
+    "previously_published": 0.013307804591382153,
+    "results": {
+      "legacy": {
+        "risk": {
+          "records": 510,
+          "accuracy": 0.29411764705882354,
+          "macro_f1": 0.2572628242285061,
+          "weighted_f1": 0.2177989927133466,
+          "precision": 0.5045531645990621,
+          "recall": 0.304622117847057,
+          "per_label": {
+            "Critical": {
+              "precision": 1.0,
+              "recall": 0.3181818181818182,
+              "f1-score": 0.4827586206896552,
+              "support": 22.0
+            },
+            "High": {
+              "precision": 1.0,
+              "recall": 0.04419889502762431,
+              "f1-score": 0.08465608465608465,
+              "support": 181.0
+            },
+            "Medium": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 86.0
+            },
+            "Low": {
+              "precision": 0.34519572953736655,
+              "recall": 0.7028985507246377,
+              "f1-score": 0.4630071599045346,
+              "support": 138.0
+            },
+            "Uncertain": {
+              "precision": 0.17757009345794392,
+              "recall": 0.4578313253012048,
+              "f1-score": 0.2558922558922559,
+              "support": 83.0
+            }
+          },
+          "labels": [
+            "Critical",
+            "High",
+            "Medium",
+            "Low",
+            "Uncertain"
+          ],
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0,
+              9,
+              6
+            ],
+            [
+              0,
+              8,
+              0,
+              81,
+              92
+            ],
+            [
+              0,
+              0,
+              0,
+              49,
+              37
+            ],
+            [
+              0,
+              0,
+              0,
+              97,
+              41
+            ],
+            [
+              0,
+              0,
+              0,
+              45,
+              38
+            ]
+          ],
+          "calibration_bins": [
+            {
+              "from": 0.9,
+              "n": 510,
+              "mean_confidence": 1.0,
+              "observed_accuracy": 0.29411764705882354
+            }
+          ],
+          "expected_calibration_error": 0.7058823529411764,
+          "critical_recall": 0.3181818181818182,
+          "high_risk_false_negative_rate": 0.9261083743842364
+        },
+        "evidence": {
+          "exact": {
+            "gold": 372,
+            "predicted": 15,
+            "true_positive": 2,
+            "precision": 0.13333333333333333,
+            "recall": 0.005376344086021506,
+            "f1": 0.0103359173126615
+          },
+          "token": {
+            "gold": 7771,
+            "predicted": 46,
+            "true_positive": 42,
+            "precision": 0.9130434782608695,
+            "recall": 0.0054047098185561705,
+            "f1": 0.010745810413201995
+          },
+          "character": {
+            "gold": 52373,
+            "predicted": 378,
+            "true_positive": 351,
+            "precision": 0.9285714285714286,
+            "recall": 0.0067019265652149005,
+            "f1": 0.013307804591382155
+          }
+        }
+      },
+      "hybrid": {
+        "risk": {
+          "records": 510,
+          "accuracy": 0.36666666666666664,
+          "macro_f1": 0.39256933542647826,
+          "weighted_f1": 0.3294056838421643,
+          "precision": 0.49158959296754573,
+          "recall": 0.4253654628997944,
+          "per_label": {
+            "Critical": {
+              "precision": 1.0,
+              "recall": 0.7727272727272727,
+              "f1-score": 0.8717948717948718,
+              "support": 22.0
+            },
+            "High": {
+              "precision": 0.875,
+              "recall": 0.19337016574585636,
+              "f1-score": 0.3167420814479638,
+              "support": 181.0
+            },
+            "Medium": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 86.0
+            },
+            "Low": {
+              "precision": 0.38188976377952755,
+              "recall": 0.7028985507246377,
+              "f1-score": 0.49489795918367346,
+              "support": 138.0
+            },
+            "Uncertain": {
+              "precision": 0.20105820105820105,
+              "recall": 0.4578313253012048,
+              "f1-score": 0.27941176470588236,
+              "support": 83.0
+            }
+          },
+          "labels": [
+            "Critical",
+            "High",
+            "Medium",
+            "Low",
+            "Uncertain"
+          ],
+          "confusion_matrix": [
+            [
+              17,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              35,
+              5,
+              63,
+              78
+            ],
+            [
+              0,
+              0,
+              0,
+              49,
+              37
+            ],
+            [
+              0,
+              5,
+              0,
+              97,
+              36
+            ],
+            [
+              0,
+              0,
+              0,
+              45,
+              38
+            ]
+          ],
+          "calibration_bins": [
+            {
+              "from": 0.9,
+              "n": 510,
+              "mean_confidence": 1.0,
+              "observed_accuracy": 0.36666666666666664
+            }
+          ],
+          "expected_calibration_error": 0.6333333333333333,
+          "critical_recall": 0.7727272727272727,
+          "high_risk_false_negative_rate": 0.7438423645320197
+        },
+        "evidence": {
+          "exact": {
+            "gold": 372,
+            "predicted": 84,
+            "true_positive": 2,
+            "precision": 0.023809523809523808,
+            "recall": 0.005376344086021506,
+            "f1": 0.008771929824561403
+          },
+          "token": {
+            "gold": 7771,
+            "predicted": 558,
+            "true_positive": 459,
+            "precision": 0.8225806451612904,
+            "recall": 0.059065757302792433,
+            "f1": 0.11021731300276144
+          },
+          "character": {
+            "gold": 52373,
+            "predicted": 3738,
+            "true_positive": 3083,
+            "precision": 0.824772605671482,
+            "recall": 0.05886620968819812,
+            "f1": 0.10988932651351785
+          }
+        }
+      }
+    }
+  }
+}

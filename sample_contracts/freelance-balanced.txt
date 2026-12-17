@@ -1,0 +1,35 @@
+FREELANCE SERVICES AGREEMENT
+
+1. Parties
+This contract is between Marrowfield Studio (Client) and Sample Contractor (Freelancer). Both parties are fictional.
+
+2. Scope of Work
+Freelancer will build a dashboard and supply a deployment guide. Fees include two rounds of revisions. Additional work requires a signed change order with updated fees and delivery dates.
+
+3. Payment
+The project fee is INR 48,000. Client will report any defects against the written acceptance checklist within ten business days. Client will pay undisputed invoices within 30 calendar days after receipt.
+
+4. Deliverable Ownership
+The Client obtains ownership of listed final deliverables after full payment. The Freelancer retains pre-existing and independent intellectual property.
+
+5. Liability
+Neither party shall be liable for indirect losses. Each party's total liability under this contract is capped at the fees paid or payable.
+
+6. Confidentiality
+Confidential information excludes information that is publicly known or independently developed. Disclosures required by law are permitted.
+
+7. Indemnity
+Each party will indemnify the other for third-party claims caused to the extent of that party's own deliberate misconduct.
+
+8. Termination
+Either party may terminate on 15 days' written notice. Client will pay for documented work already completed up to the date of termination.
+
+9. Changes
+Both parties must agree in writing to changes to the scope, fees or schedule.
+
+10. Dispute Resolution
+The parties will first meet to discuss any dispute. They may agree to mediation and will record the process and forum in writing.
+
+11. Signatures
+Client: _____________  Date: _____________
+Freelancer: _____________  Date: _____________

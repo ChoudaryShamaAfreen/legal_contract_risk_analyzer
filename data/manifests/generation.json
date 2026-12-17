@@ -1,0 +1,7 @@
+{
+  "seed": 27,
+  "count": 90,
+  "recipe_sha256": "f93d72db5d8d48bc2d6b2468a297671e8dbade7b1af83d8907e390289dd62ce4",
+  "method": "deterministic_template_composition",
+  "llm_prompt": null
+}

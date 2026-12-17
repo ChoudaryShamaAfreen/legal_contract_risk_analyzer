@@ -1,0 +1,223 @@
+{
+  "model": "Contextual screening with linked evidence",
+  "task": "risk",
+  "train_records": 0,
+  "results": {
+    "all": {
+      "records": 510,
+      "accuracy": 0.36666666666666664,
+      "macro_f1": 0.39256933542647826,
+      "weighted_f1": 0.3294056838421643,
+      "precision": 0.49158959296754573,
+      "recall": 0.4253654628997944,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 0.7727272727272727,
+          "f1-score": 0.8717948717948718,
+          "support": 22.0
+        },
+        "High": {
+          "precision": 0.875,
+          "recall": 0.19337016574585636,
+          "f1-score": 0.3167420814479638,
+          "support": 181.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 86.0
+        },
+        "Low": {
+          "precision": 0.38188976377952755,
+          "recall": 0.7028985507246377,
+          "f1-score": 0.49489795918367346,
+          "support": 138.0
+        },
+        "Uncertain": {
+          "precision": 0.20105820105820105,
+          "recall": 0.4578313253012048,
+          "f1-score": 0.27941176470588236,
+          "support": 83.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          35,
+          5,
+          63,
+          78
+        ],
+        [
+          0,
+          0,
+          0,
+          49,
+          37
+        ],
+        [
+          0,
+          5,
+          0,
+          97,
+          36
+        ],
+        [
+          0,
+          0,
+          0,
+          45,
+          38
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.9,
+          "n": 510,
+          "mean_confidence": 1.0,
+          "observed_accuracy": 0.36666666666666664
+        }
+      ],
+      "expected_calibration_error": 0.6333333333333333,
+      "critical_recall": 0.7727272727272727,
+      "high_risk_false_negative_rate": 0.7438423645320197
+    },
+    "synthetic": {
+      "records": 510,
+      "accuracy": 0.36666666666666664,
+      "macro_f1": 0.39256933542647826,
+      "weighted_f1": 0.3294056838421643,
+      "precision": 0.49158959296754573,
+      "recall": 0.4253654628997944,
+      "per_label": {
+        "Critical": {
+          "precision": 1.0,
+          "recall": 0.7727272727272727,
+          "f1-score": 0.8717948717948718,
+          "support": 22.0
+        },
+        "High": {
+          "precision": 0.875,
+          "recall": 0.19337016574585636,
+          "f1-score": 0.3167420814479638,
+          "support": 181.0
+        },
+        "Medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 86.0
+        },
+        "Low": {
+          "precision": 0.38188976377952755,
+          "recall": 0.7028985507246377,
+          "f1-score": 0.49489795918367346,
+          "support": 138.0
+        },
+        "Uncertain": {
+          "precision": 0.20105820105820105,
+          "recall": 0.4578313253012048,
+          "f1-score": 0.27941176470588236,
+          "support": 83.0
+        }
+      },
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low",
+        "Uncertain"
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          35,
+          5,
+          63,
+          78
+        ],
+        [
+          0,
+          0,
+          0,
+          49,
+          37
+        ],
+        [
+          0,
+          5,
+          0,
+          97,
+          36
+        ],
+        [
+          0,
+          0,
+          0,
+          45,
+          38
+        ]
+      ],
+      "calibration_bins": [
+        {
+          "from": 0.9,
+          "n": 510,
+          "mean_confidence": 1.0,
+          "observed_accuracy": 0.36666666666666664
+        }
+      ],
+      "expected_calibration_error": 0.6333333333333333,
+      "critical_recall": 0.7727272727272727,
+      "high_risk_false_negative_rate": 0.7438423645320197
+    }
+  },
+  "evidence": {
+    "exact": {
+      "gold": 372,
+      "predicted": 84,
+      "true_positive": 2,
+      "precision": 0.023809523809523808,
+      "recall": 0.005376344086021506,
+      "f1": 0.008771929824561403
+    },
+    "token": {
+      "gold": 7771,
+      "predicted": 558,
+      "true_positive": 459,
+      "precision": 0.8225806451612904,
+      "recall": 0.059065757302792433,
+      "f1": 0.11021731300276144
+    },
+    "character": {
+      "gold": 52373,
+      "predicted": 3738,
+      "true_positive": 3083,
+      "precision": 0.824772605671482,
+      "recall": 0.05886620968819812,
+      "f1": 0.10988932651351785
+    }
+  }
+}

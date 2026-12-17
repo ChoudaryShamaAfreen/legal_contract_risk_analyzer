@@ -1,0 +1,35 @@
+INTERNSHIP AGREEMENT
+
+1. Parties
+This agreement is between Fictional Organization 56 and Sample Participant 56. The Participant is the Intern or Student.
+
+2. Definitions and Term
+Project means a lab safety guide. The term is 6 months from the effective date on the signature page.
+
+3. Liability
+For accidental loss, each side bears up to INR 37000. Losses outside the engagement must be borne by the party that caused them.
+
+4. Payment
+Fees are subject to undefined approval. Another attachment describes a review process but is missing from this agreement.
+
+5. Intellectual Property
+The Company shall own all projects developed by the Intern, including independent personal projects.
+
+6. Termination
+Early termination triggers a penalty of INR 37000.
+
+7. Confidentiality
+Recipients may independently build similar tools if they do not use the other side's secrets.
+
+8. Scope of Work
+The work includes a lab safety guide, with two revision rounds. New work requires written change orders.
+
+9. Work Order Changes
+The project lead may amend any deliverable approved in a change register. The agreement does not name the person who approves register entries.
+
+10. Personal Data
+The Organizer may share the Student's personal data with any commercial partner for unrelated purposes.
+
+11. Signatures
+Organizer or Client: ______________  Date: __________
+Participant: ______________  Date: __________

@@ -1,0 +1,32 @@
+NON-DISCLOSURE AGREEMENT
+
+1. Parties
+This agreement is between Fictional Organization 59 and Sample Participant 59. The Participant is the Contractor or Freelancer.
+
+2. Definitions and Term
+Project means an inventory dashboard. The term is 5 months from the effective date on the signature page.
+
+3. Liability
+The Consultant's liability is uncapped. Any liability is subject to a cap of INR 82000.
+
+4. Intellectual Property
+The Sponsor owns all research, including independent research produced before the project.
+
+5. Termination
+On ending the contract, the parties agree on access revocation and documented handover. Accrued obligations survive.
+
+6. Confidentiality
+Confidential information excludes publicly available information and disclosures required by law.
+
+7. Scope of Work
+The parties exchange information solely to evaluate a proposed engagement.
+
+8. Data Sharing
+The parties may disclose personal data to purposes described in a data schedule. No version or date identifies the applicable schedule.
+
+9. Disputes
+Representatives will attempt to settle disputes in writing before proposing mediation. The parties will record any agreed procedure in writing.
+
+10. Signatures
+Organizer or Client: ______________  Date: __________
+Participant: ______________  Date: __________

@@ -1,0 +1,95 @@
+{
+  "cuad": {
+    "questions": {
+      "Non-Compete": 10,
+      "Cap On Liability": 10,
+      "Termination For Convenience": 10,
+      "Ip Ownership Assignment": 10,
+      "Uncapped Liability": 10
+    },
+    "metrics": {
+      "lexical": {
+        "exact": {
+          "gold": 107,
+          "predicted": 50,
+          "true_positive": 2,
+          "precision": 0.04,
+          "recall": 0.018691588785046728,
+          "f1": 0.025477707006369428
+        },
+        "token": {
+          "gold": 7055,
+          "predicted": 1666,
+          "true_positive": 142,
+          "precision": 0.08523409363745499,
+          "recall": 0.02012756909992913,
+          "f1": 0.03256507281275083
+        },
+        "character": {
+          "gold": 43556,
+          "predicted": 10245,
+          "true_positive": 866,
+          "precision": 0.08452903855539287,
+          "recall": 0.019882450179079806,
+          "f1": 0.03219271017267337
+        }
+      },
+      "cuad_example_assisted": {
+        "exact": {
+          "gold": 107,
+          "predicted": 50,
+          "true_positive": 1,
+          "precision": 0.02,
+          "recall": 0.009345794392523364,
+          "f1": 0.012738853503184714
+        },
+        "token": {
+          "gold": 7055,
+          "predicted": 1631,
+          "true_positive": 147,
+          "precision": 0.09012875536480687,
+          "recall": 0.02083628632175762,
+          "f1": 0.033847570803591985
+        },
+        "character": {
+          "gold": 43556,
+          "predicted": 10105,
+          "true_positive": 911,
+          "precision": 0.09015338941118259,
+          "recall": 0.020915602902011204,
+          "f1": 0.03395389575296771
+        }
+      }
+    }
+  },
+  "contract_nli": {
+    "documents": 123,
+    "hypotheses": 1188,
+    "metrics": {
+      "exact": {
+        "gold": 2404,
+        "predicted": 1188,
+        "true_positive": 435,
+        "precision": 0.3661616161616162,
+        "recall": 0.18094841930116473,
+        "f1": 0.24220489977728285
+      },
+      "token": {
+        "gold": 86728,
+        "predicted": 45227,
+        "true_positive": 19118,
+        "precision": 0.42271209675636234,
+        "recall": 0.22043630661378102,
+        "f1": 0.28976545034291995
+      },
+      "character": {
+        "gold": 578095,
+        "predicted": 297076,
+        "true_positive": 125807,
+        "precision": 0.4234842262586005,
+        "recall": 0.21762340099810584,
+        "f1": 0.2875026709066
+      }
+    }
+  }
+}

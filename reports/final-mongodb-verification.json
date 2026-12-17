@@ -1,0 +1,27 @@
+{
+  "database": "contractguard_ai",
+  "counts": {
+    "annotation_reviews": 0,
+    "chat_messages": 0,
+    "chat_sessions": 0,
+    "contract_analyses": 3,
+    "contract_clauses": 24,
+    "contract_comparisons": 0,
+    "contract_uploads.chunks": 3,
+    "contract_uploads.files": 3,
+    "contracts": 3,
+    "dataset_clauses": 10197,
+    "dataset_contracts": 1112,
+    "dataset_sources": 31,
+    "generated_reports": 0,
+    "legal_knowledge": 70,
+    "model_metrics": 29,
+    "public_datasets": 6,
+    "risk_findings": 0,
+    "users": 1
+  },
+  "sfcrd_clauses": 8794,
+  "held_out_nda_documents": 123,
+  "independent_challenge_records": 29,
+  "faiss_vectors": 70
+}

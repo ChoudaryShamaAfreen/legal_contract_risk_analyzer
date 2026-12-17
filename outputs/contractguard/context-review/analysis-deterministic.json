@@ -1,0 +1,2480 @@
+{
+  "role": "freelancer",
+  "contract_type": "software_agreement",
+  "jurisdiction": "India",
+  "name": "Freelance_Software_Development_Agreement.docx",
+  "parties": [
+    "Example Digital Studio (Client)",
+    "Alex Rao (Freelancer), for a website development project in India"
+  ],
+  "metadata": [
+    {
+      "kind": "title",
+      "text": "Freelance Software Development Agreement",
+      "start": 0,
+      "end": 40,
+      "page": null,
+      "paragraph": 1
+    },
+    {
+      "kind": "subtitle",
+      "text": "Fictional sample agreement | For application testing only",
+      "start": 42,
+      "end": 99,
+      "page": null,
+      "paragraph": 2
+    },
+    {
+      "kind": "effective_date",
+      "text": "Effective date: 1 December 2026.",
+      "start": 101,
+      "end": 133,
+      "page": null,
+      "paragraph": 3
+    },
+    {
+      "kind": "parties",
+      "text": "This agreement is between Example Digital Studio (Client) and Alex Rao (Freelancer), for a website development project in India.",
+      "start": 134,
+      "end": 262,
+      "page": null,
+      "paragraph": 3
+    },
+    {
+      "kind": "signature_label",
+      "text": "Client representative: ____________________    Date: ______________",
+      "start": 2948,
+      "end": 3015,
+      "page": null,
+      "paragraph": 29
+    },
+    {
+      "kind": "signature_label",
+      "text": "Freelancer: _____________________________    Date: ______________",
+      "start": 3017,
+      "end": 3082,
+      "page": null,
+      "paragraph": 30
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C001",
+      "section": "1",
+      "heading": "Scope of work",
+      "text": "1. Scope of work\n\nThe Freelancer will develop a five-page responsive website, deliver source files and provide two rounds of revisions within 30 days of the effective date.",
+      "start": 264,
+      "end": 436,
+      "page": null,
+      "related": [
+        "C003"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 4,
+      "paragraph_end": 5,
+      "locations": [
+        {
+          "start": 264,
+          "end": 280,
+          "page": null,
+          "paragraph": 4
+        },
+        {
+          "start": 282,
+          "end": 436,
+          "page": null,
+          "paragraph": 5
+        }
+      ],
+      "terms": [
+        {
+          "text": "within 30 days",
+          "start": 399,
+          "end": 413,
+          "page": null,
+          "paragraph": 5,
+          "clause_id": "C001",
+          "kind": "deadline",
+          "context": "The Freelancer will develop a five-page responsive website, deliver source files and provide two rounds of revisions within 30 days of the effective date."
+        }
+      ],
+      "categories": [
+        "other"
+      ],
+      "classifier_categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [],
+      "severity": "Low",
+      "explanation": "The provision states “The Freelancer will develop a five-page responsive website, deliver source files and provide two rounds of revisions within 30 days of the effective date.” The screening found no material issue in this wording.",
+      "risk_model": null
+    },
+    {
+      "id": "C002",
+      "section": "2",
+      "heading": "Fees and payment",
+      "text": "2. Fees and payment\n\nThe total project fee is INR 40,000. The Client will pay INR 10,000 upon signing. The remaining INR 30,000 is payable only after the Client receives funding from its investor. No final payment deadline applies, even if the Client accepts and uses the completed website.",
+      "start": 438,
+      "end": 728,
+      "page": null,
+      "related": [
+        "C004",
+        "C008"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 6,
+      "paragraph_end": 7,
+      "locations": [
+        {
+          "start": 438,
+          "end": 457,
+          "page": null,
+          "paragraph": 6
+        },
+        {
+          "start": 459,
+          "end": 728,
+          "page": null,
+          "paragraph": 7
+        }
+      ],
+      "terms": [
+        {
+          "text": "INR 40,000",
+          "start": 484,
+          "end": 494,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002",
+          "kind": "amount",
+          "context": "The total project fee is INR 40,000."
+        },
+        {
+          "text": "INR 10,000",
+          "start": 516,
+          "end": 526,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002",
+          "kind": "amount",
+          "context": "The Client will pay INR 10,000 upon signing."
+        },
+        {
+          "text": "INR 30,000",
+          "start": 555,
+          "end": 565,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002",
+          "kind": "amount",
+          "context": "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+        }
+      ],
+      "categories": [
+        "payment_terms"
+      ],
+      "classifier_categories": [
+        "payment_terms"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C002",
+          "category": "payment_terms",
+          "severity": "High",
+          "rule": "external_funding_payment",
+          "evidence": {
+            "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+            "start": 541,
+            "end": 634,
+            "page": null,
+            "paragraph": 7
+          },
+          "supporting_evidence": [
+            {
+              "text": "The total project fee is INR 40,000.",
+              "start": 459,
+              "end": 495,
+              "page": null,
+              "paragraph": 7,
+              "clause_id": "C002"
+            },
+            {
+              "text": "The Client will pay INR 10,000 upon signing.",
+              "start": 496,
+              "end": 540,
+              "page": null,
+              "paragraph": 7,
+              "clause_id": "C002"
+            }
+          ],
+          "explanation": "The clause makes payment of INR 30,000 conditional on an outside financing event.",
+          "consequence": "The provider may have to carry the unpaid balance of INR 30,000 while the payer waits for financing.",
+          "suggestion": "Make the balance due on a fixed schedule independent of external funding.",
+          "alternative": "The client shall pay the stated advance on signing and the outstanding balance within an agreed number of days after receipt of a valid invoice for the deliverables. Payment is independent of third-party funding.",
+          "reason": "The clause makes payment of INR 30,000 conditional on an outside financing event.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Payment depends on outside funding",
+          "financial_exposure": [
+            "INR 30,000"
+          ],
+          "obligations": [
+            "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+            "The total project fee is INR 40,000.",
+            "The Client will pay INR 10,000 upon signing."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C002",
+          "category": "payment_terms",
+          "severity": "High",
+          "rule": "final_payment_deadline_missing",
+          "evidence": {
+            "text": "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+            "start": 635,
+            "end": 728,
+            "page": null,
+            "paragraph": 7
+          },
+          "supporting_evidence": [
+            {
+              "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+              "start": 541,
+              "end": 634,
+              "page": null,
+              "paragraph": 7,
+              "clause_id": "C002"
+            }
+          ],
+          "explanation": "The clause expressly leaves final payment without a deadline.",
+          "consequence": "The provider cannot schedule collection from this wording if the payment trigger never occurs.",
+          "suggestion": "Add an outside due date measured from invoice or delivery.",
+          "alternative": "The client shall pay the stated advance on signing and the outstanding balance within an agreed number of days after receipt of a valid invoice for the deliverables. Payment is independent of third-party funding.",
+          "reason": "The clause expressly leaves final payment without a deadline.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "No firm final-payment deadline",
+          "financial_exposure": [
+            "INR 30,000"
+          ],
+          "obligations": [
+            "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+            "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C002",
+          "category": "payment_terms",
+          "severity": "High",
+          "rule": "use_before_final_payment",
+          "evidence": {
+            "text": "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+            "start": 635,
+            "end": 728,
+            "page": null,
+            "paragraph": 7
+          },
+          "supporting_evidence": [
+            {
+              "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+              "start": 541,
+              "end": 634,
+              "page": null,
+              "paragraph": 7,
+              "clause_id": "C002"
+            }
+          ],
+          "explanation": "The wording leaves the payment condition in place even when the payer accepts or uses the work.",
+          "consequence": "The payer can receive the benefit of the deliverable while the provider still waits for payment.",
+          "suggestion": "Make acceptance or commercial use start the final payment clock.",
+          "alternative": "The client shall pay the stated advance on signing and the outstanding balance within an agreed number of days after receipt of a valid invoice for the deliverables. Payment is independent of third-party funding.",
+          "reason": "The wording leaves the payment condition in place even when the payer accepts or uses the work.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Use or acceptance does not trigger final payment",
+          "financial_exposure": [
+            "INR 30,000"
+          ],
+          "obligations": [
+            "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+            "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "High",
+      "explanation": "The clause makes payment of INR 30,000 conditional on an outside financing event.",
+      "risk_model": null
+    },
+    {
+      "id": "C003",
+      "section": "3",
+      "heading": "Additional work",
+      "text": "3. Additional work\n\nThe Client may request unlimited additional revisions and new features without increasing the agreed fee or extending the delivery deadline.",
+      "start": 730,
+      "end": 890,
+      "page": null,
+      "related": [
+        "C001"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 8,
+      "paragraph_end": 9,
+      "locations": [
+        {
+          "start": 730,
+          "end": 748,
+          "page": null,
+          "paragraph": 8
+        },
+        {
+          "start": 750,
+          "end": 890,
+          "page": null,
+          "paragraph": 9
+        }
+      ],
+      "terms": [],
+      "categories": [
+        "scope_of_work"
+      ],
+      "classifier_categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C003",
+          "category": "scope_of_work",
+          "severity": "High",
+          "rule": "unlimited_revisions",
+          "evidence": {
+            "text": "unlimited",
+            "start": 773,
+            "end": 782,
+            "page": null,
+            "paragraph": 9
+          },
+          "supporting_evidence": [
+            {
+              "text": "two rounds of revisions",
+              "start": 375,
+              "end": 398,
+              "page": null,
+              "paragraph": 5,
+              "clause_id": "C001"
+            }
+          ],
+          "explanation": "The party ordering the work can request revisions without a stated numerical limit. Clause 1 specifies a limited number of revisions.",
+          "consequence": "The provider could be asked to repeat work beyond the rounds priced into the engagement. The two provisions leave room for disagreement over which limit applies.",
+          "suggestion": "Set one binding revision limit and state which clause controls additional rounds.",
+          "alternative": "The included revision rounds are those specified in the scope. Additional revisions or features require a written change order agreed by both parties that sets the added fees and revised delivery date.",
+          "reason": "The party ordering the work can request revisions without a stated numerical limit. Clause 1 specifies a limited number of revisions.",
+          "affected_party": "freelancer",
+          "related": [
+            "C001"
+          ],
+          "confidence": null,
+          "title": "Unlimited revisions",
+          "financial_exposure": [],
+          "obligations": [
+            "unlimited",
+            "two rounds of revisions"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C003",
+          "category": "scope_of_work",
+          "severity": "High",
+          "rule": "unpaid_scope_expansion",
+          "evidence": {
+            "text": "without increasing the agreed fee",
+            "start": 821,
+            "end": 854,
+            "page": null,
+            "paragraph": 9
+          },
+          "supporting_evidence": [
+            {
+              "text": "new features",
+              "start": 808,
+              "end": 820,
+              "page": null,
+              "paragraph": 9,
+              "clause_id": "C003"
+            }
+          ],
+          "explanation": "The ordering party can request additional features or work while keeping the original fee.",
+          "consequence": "The provider could absorb the labor cost of work outside the agreed scope.",
+          "suggestion": "Require written approval of the scope and fee before starting extra work.",
+          "alternative": "The included revision rounds are those specified in the scope. Additional revisions or features require a written change order agreed by both parties that sets the added fees and revised delivery date.",
+          "reason": "The ordering party can request additional features or work while keeping the original fee.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Extra features at the original price",
+          "financial_exposure": [],
+          "obligations": [
+            "without increasing the agreed fee",
+            "new features"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C003",
+          "category": "scope_of_work",
+          "severity": "High",
+          "rule": "scope_expansion_fixed_deadline",
+          "evidence": {
+            "text": "or extending the delivery deadline",
+            "start": 855,
+            "end": 889,
+            "page": null,
+            "paragraph": 9
+          },
+          "supporting_evidence": [
+            {
+              "text": "new features",
+              "start": 808,
+              "end": 820,
+              "page": null,
+              "paragraph": 9,
+              "clause_id": "C003"
+            },
+            {
+              "text": "revisions",
+              "start": 389,
+              "end": 398,
+              "page": null,
+              "paragraph": 5,
+              "clause_id": "C001"
+            }
+          ],
+          "explanation": "The clause permits more work while leaving the original delivery deadline in place.",
+          "consequence": "The provider may have to absorb the extra workload on the original schedule and risk missing the deadline.",
+          "suggestion": "Agree the delivery impact alongside each scope change.",
+          "alternative": "The included revision rounds are those specified in the scope. Additional revisions or features require a written change order agreed by both parties that sets the added fees and revised delivery date.",
+          "reason": "The clause permits more work while leaving the original delivery deadline in place.",
+          "affected_party": "freelancer",
+          "related": [
+            "C001"
+          ],
+          "confidence": null,
+          "title": "Extra work without more delivery time",
+          "financial_exposure": [],
+          "obligations": [
+            "or extending the delivery deadline",
+            "new features",
+            "revisions"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "High",
+      "explanation": "The party ordering the work can request revisions without a stated numerical limit. Clause 1 specifies a limited number of revisions.",
+      "risk_model": null
+    },
+    {
+      "id": "C004",
+      "section": "4",
+      "heading": "Intellectual property",
+      "text": "4. Intellectual property\n\nAll intellectual property created by the Freelancer during the agreement, including unrelated personal projects and pre-existing reusable software libraries, shall belong exclusively to the Client immediately upon creation, regardless of whether payment has been received.",
+      "start": 892,
+      "end": 1190,
+      "page": null,
+      "related": [
+        "C002"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 10,
+      "paragraph_end": 11,
+      "locations": [
+        {
+          "start": 892,
+          "end": 916,
+          "page": null,
+          "paragraph": 10
+        },
+        {
+          "start": 918,
+          "end": 1190,
+          "page": null,
+          "paragraph": 11
+        }
+      ],
+      "terms": [],
+      "categories": [
+        "intellectual_property"
+      ],
+      "classifier_categories": [
+        "intellectual_property"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C004",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "unrelated_project_ownership",
+          "evidence": {
+            "text": "unrelated personal projects",
+            "start": 1002,
+            "end": 1029,
+            "page": null,
+            "paragraph": 11
+          },
+          "supporting_evidence": [
+            {
+              "text": "shall belong",
+              "start": 1076,
+              "end": 1088,
+              "page": null,
+              "paragraph": 11,
+              "clause_id": "C004"
+            }
+          ],
+          "explanation": "The ownership claim extends to independent work outside the commissioned project.",
+          "consequence": "The provider could face a claim over unrelated projects created during the engagement.",
+          "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+          "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+          "reason": "The ownership claim extends to independent work outside the commissioned project.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Ownership of unrelated projects",
+          "financial_exposure": [],
+          "obligations": [
+            "unrelated personal projects",
+            "shall belong"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C004",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "background_software_ownership",
+          "evidence": {
+            "text": "pre-existing reusable software libraries",
+            "start": 1034,
+            "end": 1074,
+            "page": null,
+            "paragraph": 11
+          },
+          "supporting_evidence": [
+            {
+              "text": "shall belong",
+              "start": 1076,
+              "end": 1088,
+              "page": null,
+              "paragraph": 11,
+              "clause_id": "C004"
+            }
+          ],
+          "explanation": "The assignment includes software or materials developed before the engagement.",
+          "consequence": "The provider could lose the ability to license tools it brought to the project.",
+          "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+          "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+          "reason": "The assignment includes software or materials developed before the engagement.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Ownership of pre-existing software",
+          "financial_exposure": [],
+          "obligations": [
+            "pre-existing reusable software libraries",
+            "shall belong"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C004",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "reusable_library_ownership",
+          "evidence": {
+            "text": "reusable software libraries",
+            "start": 1047,
+            "end": 1074,
+            "page": null,
+            "paragraph": 11
+          },
+          "supporting_evidence": [
+            {
+              "text": "shall belong",
+              "start": 1076,
+              "end": 1088,
+              "page": null,
+              "paragraph": 11,
+              "clause_id": "C004"
+            }
+          ],
+          "explanation": "The assignment reaches reusable components rather than only client-specific work.",
+          "consequence": "The client could claim control over components the provider relies on for other engagements.",
+          "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+          "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+          "reason": "The assignment reaches reusable components rather than only client-specific work.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Ownership of reusable libraries",
+          "financial_exposure": [],
+          "obligations": [
+            "reusable software libraries",
+            "shall belong"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C004",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "excessive_ip_scope",
+          "evidence": {
+            "text": "All intellectual property created by the Freelancer during the agreement",
+            "start": 918,
+            "end": 990,
+            "page": null,
+            "paragraph": 11
+          },
+          "supporting_evidence": [
+            {
+              "text": "shall belong",
+              "start": 1076,
+              "end": 1088,
+              "page": null,
+              "paragraph": 11,
+              "clause_id": "C004"
+            }
+          ],
+          "explanation": "The ownership test is when the work is created, which can extend beyond the deliverables the client commissioned.",
+          "consequence": "Work produced during the engagement can become disputed even if it was outside the agreed scope.",
+          "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+          "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+          "reason": "The ownership test is when the work is created, which can extend beyond the deliverables the client commissioned.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Ownership beyond commissioned deliverables",
+          "financial_exposure": [],
+          "obligations": [
+            "All intellectual property created by the Freelancer during the agreement",
+            "shall belong"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C004",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "immediate_ip_transfer",
+          "evidence": {
+            "text": "immediately upon creation",
+            "start": 1115,
+            "end": 1140,
+            "page": null,
+            "paragraph": 11
+          },
+          "supporting_evidence": [
+            {
+              "text": "shall belong",
+              "start": 1076,
+              "end": 1088,
+              "page": null,
+              "paragraph": 11,
+              "clause_id": "C004"
+            }
+          ],
+          "explanation": "The assignment takes effect on the stated creation, signing or delivery trigger.",
+          "consequence": "The provider gives up ownership when the trigger occurs, reducing leverage to resolve outstanding obligations.",
+          "suggestion": "Make transfer take effect after full payment for the identified deliverables.",
+          "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+          "reason": "The assignment takes effect on the stated creation, signing or delivery trigger.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Ownership transfers immediately",
+          "financial_exposure": [],
+          "obligations": [
+            "immediately upon creation",
+            "shall belong"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C004",
+          "category": "intellectual_property",
+          "severity": "High",
+          "rule": "ip_payment_disconnect",
+          "evidence": {
+            "text": "regardless of whether payment has been received",
+            "start": 1142,
+            "end": 1189,
+            "page": null,
+            "paragraph": 11
+          },
+          "supporting_evidence": [
+            {
+              "text": "shall belong",
+              "start": 1076,
+              "end": 1088,
+              "page": null,
+              "paragraph": 11,
+              "clause_id": "C004"
+            },
+            {
+              "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+              "start": 541,
+              "end": 634,
+              "page": null,
+              "paragraph": 7,
+              "clause_id": "C002"
+            }
+          ],
+          "explanation": "The assignment can take effect before the provider collects the full fee. Clause 2 makes payment of INR 30,000 dependent on external funding.",
+          "consequence": "The payer can obtain ownership while the provider remains unpaid. The balance of INR 30,000 may remain outstanding while financing is unresolved.",
+          "suggestion": "Tie the assignment to receipt of full payment and preserve ownership until then.",
+          "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+          "reason": "The assignment can take effect before the provider collects the full fee. Clause 2 makes payment of INR 30,000 dependent on external funding.",
+          "affected_party": "freelancer",
+          "related": [
+            "C002"
+          ],
+          "confidence": null,
+          "title": "Ownership can transfer before full payment",
+          "financial_exposure": [
+            "INR 30,000"
+          ],
+          "obligations": [
+            "regardless of whether payment has been received",
+            "shall belong",
+            "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "High",
+      "explanation": "The ownership claim extends to independent work outside the commissioned project.",
+      "risk_model": null
+    },
+    {
+      "id": "C005",
+      "section": "5",
+      "heading": "Confidentiality",
+      "text": "5. Confidentiality\n\nBoth parties shall protect non-public business information for two years. Information already public or independently developed is excluded. Disclosure required by law is permitted.",
+      "start": 1192,
+      "end": 1393,
+      "page": null,
+      "related": [],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 12,
+      "paragraph_end": 13,
+      "locations": [
+        {
+          "start": 1192,
+          "end": 1210,
+          "page": null,
+          "paragraph": 12
+        },
+        {
+          "start": 1212,
+          "end": 1393,
+          "page": null,
+          "paragraph": 13
+        }
+      ],
+      "terms": [
+        {
+          "text": "two years",
+          "start": 1275,
+          "end": 1284,
+          "page": null,
+          "paragraph": 13,
+          "clause_id": "C005",
+          "kind": "duration",
+          "context": "Both parties shall protect non-public business information for two years."
+        }
+      ],
+      "categories": [
+        "confidentiality"
+      ],
+      "classifier_categories": [
+        "confidentiality"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [],
+      "severity": "Low",
+      "explanation": "The provision states “Both parties shall protect non-public business information for two years.” The screening found no material issue in this wording.",
+      "risk_model": null
+    },
+    {
+      "id": "C006",
+      "section": "6",
+      "heading": "Limitation of liability",
+      "text": "6. Limitation of liability\n\nExcept for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000.",
+      "start": 1395,
+      "end": 1541,
+      "page": null,
+      "related": [
+        "C007"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 14,
+      "paragraph_end": 15,
+      "locations": [
+        {
+          "start": 1395,
+          "end": 1421,
+          "page": null,
+          "paragraph": 14
+        },
+        {
+          "start": 1423,
+          "end": 1541,
+          "page": null,
+          "paragraph": 15
+        }
+      ],
+      "terms": [
+        {
+          "text": "INR 40,000",
+          "start": 1530,
+          "end": 1540,
+          "page": null,
+          "paragraph": 15,
+          "clause_id": "C006",
+          "kind": "amount",
+          "context": "Except for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000."
+        }
+      ],
+      "categories": [
+        "liability"
+      ],
+      "classifier_categories": [
+        "liability"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C006",
+          "category": "liability",
+          "severity": "High",
+          "rule": "indemnity_cap_exception",
+          "evidence": {
+            "text": "Except for obligations under Clause 7",
+            "start": 1423,
+            "end": 1460,
+            "page": null,
+            "paragraph": 15
+          },
+          "supporting_evidence": [
+            {
+              "text": "aggregate liability under this agreement is limited to",
+              "start": 1475,
+              "end": 1529,
+              "page": null,
+              "paragraph": 15,
+              "clause_id": "C006"
+            },
+            {
+              "text": "INR 40,000",
+              "start": 1530,
+              "end": 1540,
+              "page": null,
+              "paragraph": 15,
+              "clause_id": "C006"
+            },
+            {
+              "text": "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+              "start": 1563,
+              "end": 1748,
+              "page": null,
+              "paragraph": 17,
+              "clause_id": "C007"
+            },
+            {
+              "text": "No monetary limit applies to these reimbursement obligations.",
+              "start": 1749,
+              "end": 1810,
+              "page": null,
+              "paragraph": 17,
+              "clause_id": "C007"
+            }
+          ],
+          "explanation": "The general liability limit of INR 40,000 has an exception. Clause 7 imposes reimbursement obligations. The linked reimbursement has no monetary limit.",
+          "consequence": "The general cap of INR 40,000 cannot be read as a ceiling on all exposure.",
+          "suggestion": "Bring indemnification within the stated aggregate cap or agree a specific sublimit.",
+          "alternative": "Each party is responsible for losses to the extent caused by its own acts or omissions. Any indemnity is limited to defined third-party claims, is subject to the agreed aggregate liability cap, and excludes losses caused solely by the party seeking reimbursement.",
+          "reason": "The general liability limit of INR 40,000 has an exception. Clause 7 imposes reimbursement obligations. The linked reimbursement has no monetary limit.",
+          "affected_party": "freelancer",
+          "related": [
+            "C007"
+          ],
+          "confidence": null,
+          "title": "General liability cap excludes another obligation",
+          "financial_exposure": [
+            "INR 40,000"
+          ],
+          "obligations": [
+            "Except for obligations under Clause 7",
+            "aggregate liability under this agreement is limited to",
+            "INR 40,000",
+            "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+            "No monetary limit applies to these reimbursement obligations."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "High",
+      "explanation": "The general liability limit of INR 40,000 has an exception. Clause 7 imposes reimbursement obligations. The linked reimbursement has no monetary limit.",
+      "risk_model": null
+    },
+    {
+      "id": "C007",
+      "section": "7",
+      "heading": "Indemnification",
+      "text": "7. Indemnification\n\nThe Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client. No monetary limit applies to these reimbursement obligations.",
+      "start": 1543,
+      "end": 1810,
+      "page": null,
+      "related": [
+        "C006"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 16,
+      "paragraph_end": 17,
+      "locations": [
+        {
+          "start": 1543,
+          "end": 1561,
+          "page": null,
+          "paragraph": 16
+        },
+        {
+          "start": 1563,
+          "end": 1810,
+          "page": null,
+          "paragraph": 17
+        }
+      ],
+      "terms": [],
+      "categories": [
+        "liability",
+        "indemnification"
+      ],
+      "classifier_categories": [
+        "liability",
+        "indemnification"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C007",
+          "category": "indemnification",
+          "severity": "Critical",
+          "rule": "client_fault_indemnity",
+          "evidence": {
+            "text": "including losses caused solely by the Client",
+            "start": 1703,
+            "end": 1747,
+            "page": null,
+            "paragraph": 17
+          },
+          "supporting_evidence": [
+            {
+              "text": "reimburse",
+              "start": 1584,
+              "end": 1593,
+              "page": null,
+              "paragraph": 17,
+              "clause_id": "C007"
+            },
+            {
+              "text": "No monetary limit applies to these reimbursement obligations.",
+              "start": 1749,
+              "end": 1810,
+              "page": null,
+              "paragraph": 17,
+              "clause_id": "C007"
+            }
+          ],
+          "explanation": "The reimbursement obligation expressly includes losses caused solely by the party seeking repayment.",
+          "consequence": "The provider could have to fund losses even when it did not contribute to them.",
+          "suggestion": "Allocate losses according to fault and exclude the client's own losses where the provider has no responsibility.",
+          "alternative": "Each party is responsible for losses to the extent caused by its own acts or omissions. Any indemnity is limited to defined third-party claims, is subject to the agreed aggregate liability cap, and excludes losses caused solely by the party seeking reimbursement.",
+          "reason": "The reimbursement obligation expressly includes losses caused solely by the party seeking repayment.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Reimbursement for losses caused solely by the client",
+          "financial_exposure": [],
+          "obligations": [
+            "including losses caused solely by the Client",
+            "reimburse",
+            "No monetary limit applies to these reimbursement obligations."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C007",
+          "category": "indemnification",
+          "severity": "Critical",
+          "rule": "uncapped_financial_exposure",
+          "evidence": {
+            "text": "No monetary limit applies to these reimbursement obligations.",
+            "start": 1749,
+            "end": 1810,
+            "page": null,
+            "paragraph": 17
+          },
+          "supporting_evidence": [
+            {
+              "text": "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+              "start": 1563,
+              "end": 1748,
+              "page": null,
+              "paragraph": 17,
+              "clause_id": "C007"
+            },
+            {
+              "text": "Except for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000.",
+              "start": 1423,
+              "end": 1541,
+              "page": null,
+              "paragraph": 15,
+              "clause_id": "C006"
+            }
+          ],
+          "explanation": "The provider must reimburse the stated types of loss and the clause sets no monetary limit. Clause 6 excludes the reimbursement obligation from the general cap.",
+          "consequence": "The reimbursement exposure can exceed the contract fee and has no stated contractual maximum.",
+          "suggestion": "Apply a defined aggregate cap and cover only specified losses caused by the provider.",
+          "alternative": "Each party is responsible for losses to the extent caused by its own acts or omissions. Any indemnity is limited to defined third-party claims, is subject to the agreed aggregate liability cap, and excludes losses caused solely by the party seeking reimbursement.",
+          "reason": "The provider must reimburse the stated types of loss and the clause sets no monetary limit. Clause 6 excludes the reimbursement obligation from the general cap.",
+          "affected_party": "freelancer",
+          "related": [
+            "C006"
+          ],
+          "confidence": null,
+          "title": "Indemnification without a monetary limit",
+          "financial_exposure": [],
+          "obligations": [
+            "No monetary limit applies to these reimbursement obligations.",
+            "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+            "Except for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "Critical",
+      "explanation": "The reimbursement obligation expressly includes losses caused solely by the party seeking repayment.",
+      "risk_model": null
+    },
+    {
+      "id": "C008",
+      "section": "8",
+      "heading": "Termination",
+      "text": "8. Termination\n\nThe Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees. If the Freelancer terminates before completion, the Freelancer must pay INR 80,000 to the Client, regardless of the reason for termination.",
+      "start": 1814,
+      "end": 2103,
+      "page": null,
+      "related": [
+        "C002"
+      ],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 19,
+      "paragraph_end": 20,
+      "locations": [
+        {
+          "start": 1814,
+          "end": 1828,
+          "page": null,
+          "paragraph": 19
+        },
+        {
+          "start": 1830,
+          "end": 2103,
+          "page": null,
+          "paragraph": 20
+        }
+      ],
+      "terms": [
+        {
+          "text": "INR 80,000",
+          "start": 2036,
+          "end": 2046,
+          "page": null,
+          "paragraph": 20,
+          "clause_id": "C008",
+          "kind": "amount",
+          "context": "If the Freelancer terminates before completion, the Freelancer must pay INR 80,000 to the Client, regardless of the reason for termination."
+        }
+      ],
+      "categories": [
+        "termination"
+      ],
+      "classifier_categories": [
+        "termination"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C008",
+          "category": "termination",
+          "severity": "Critical",
+          "rule": "termination_unpaid_work",
+          "evidence": {
+            "text": "The Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees.",
+            "start": 1830,
+            "end": 1963,
+            "page": null,
+            "paragraph": 20
+          },
+          "supporting_evidence": [],
+          "explanation": "The termination language permits withholding payment for work that has already been performed.",
+          "consequence": "The provider could lose the outstanding fees earned before termination.",
+          "suggestion": "Preserve amounts earned through termination and condition retention of deliverables on payment.",
+          "alternative": "Either party may terminate on written notice. The client shall pay for work completed through termination and reimburse pre-approved non-cancellable costs. No fixed early-exit charge applies.",
+          "reason": "The termination language permits withholding payment for work that has already been performed.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Termination can leave completed work unpaid",
+          "financial_exposure": [],
+          "obligations": [
+            "The Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        },
+        {
+          "clause_id": "C008",
+          "category": "termination",
+          "severity": "Critical",
+          "rule": "early_exit_fixed_charge",
+          "evidence": {
+            "text": "must pay INR 80,000 to the Client, regardless of the reason for termination.",
+            "start": 2027,
+            "end": 2103,
+            "page": null,
+            "paragraph": 20
+          },
+          "supporting_evidence": [
+            {
+              "text": "terminates",
+              "start": 1982,
+              "end": 1992,
+              "page": null,
+              "paragraph": 20,
+              "clause_id": "C008"
+            },
+            {
+              "text": "INR 40,000",
+              "start": 484,
+              "end": 494,
+              "page": null,
+              "paragraph": 7,
+              "clause_id": "C002"
+            }
+          ],
+          "explanation": "The early exit clause charges INR 80,000. The stated project fee is INR 40,000.",
+          "consequence": "The charge can make leaving financially costly. The stated charge exceeds the INR 40,000 project fee.",
+          "suggestion": "Remove the fixed charge or limit recovery to documented, proportionate costs with defined exceptions.",
+          "alternative": "Either party may terminate on written notice. The client shall pay for work completed through termination and reimburse pre-approved non-cancellable costs. No fixed early-exit charge applies.",
+          "reason": "The early exit clause charges INR 80,000. The stated project fee is INR 40,000.",
+          "affected_party": "freelancer",
+          "related": [
+            "C002"
+          ],
+          "confidence": null,
+          "title": "Fixed charge for early termination",
+          "financial_exposure": [
+            "INR 80,000",
+            "INR 40,000"
+          ],
+          "obligations": [
+            "must pay INR 80,000 to the Client, regardless of the reason for termination.",
+            "terminates",
+            "INR 40,000"
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "Critical",
+      "explanation": "The termination language permits withholding payment for work that has already been performed.",
+      "risk_model": null
+    },
+    {
+      "id": "C009",
+      "section": "9",
+      "heading": "Restrictions on other work",
+      "text": "9. Restrictions on other work\n\nFor 24 months after the agreement ends, the Freelancer shall not provide software development services to any other business in India, including businesses that do not compete with the Client.",
+      "start": 2105,
+      "end": 2328,
+      "page": null,
+      "related": [],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 21,
+      "paragraph_end": 22,
+      "locations": [
+        {
+          "start": 2105,
+          "end": 2134,
+          "page": null,
+          "paragraph": 21
+        },
+        {
+          "start": 2136,
+          "end": 2328,
+          "page": null,
+          "paragraph": 22
+        }
+      ],
+      "terms": [
+        {
+          "text": "24 months",
+          "start": 2140,
+          "end": 2149,
+          "page": null,
+          "paragraph": 22,
+          "clause_id": "C009",
+          "kind": "duration",
+          "context": "For 24 months after the agreement ends, the Freelancer shall not provide software development services to any other business in India, including businesses that do not compete with the Client."
+        }
+      ],
+      "categories": [
+        "non_compete",
+        "confidentiality",
+        "liability"
+      ],
+      "classifier_categories": [
+        "non_compete",
+        "confidentiality",
+        "liability"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C009",
+          "category": "non_compete",
+          "severity": "High",
+          "rule": "broad_post_contract_restriction",
+          "evidence": {
+            "text": "shall not provide software development services to any other business",
+            "start": 2191,
+            "end": 2260,
+            "page": null,
+            "paragraph": 22
+          },
+          "supporting_evidence": [
+            {
+              "text": "24 months",
+              "start": 2140,
+              "end": 2149,
+              "page": null,
+              "paragraph": 22,
+              "clause_id": "C009"
+            },
+            {
+              "text": "after the agreement ends",
+              "start": 2150,
+              "end": 2174,
+              "page": null,
+              "paragraph": 22,
+              "clause_id": "C009"
+            }
+          ],
+          "explanation": "The agreement bars the provider from working across the stated market for 24 months after it ends.",
+          "consequence": "The restriction could reduce the provider's ability to earn income from other clients for 24 months.",
+          "suggestion": "Remove the post-contract restriction or define a narrow, time-limited conflict protection.",
+          "alternative": "After this agreement ends, the provider may work for other clients, subject to the confidentiality duties in this agreement.",
+          "reason": "The agreement bars the provider from working across the stated market for 24 months after it ends.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "Broad restriction on work after the agreement",
+          "financial_exposure": [],
+          "obligations": [
+            "shall not provide software development services to any other business",
+            "24 months",
+            "after the agreement ends"
+          ],
+          "uncertainty": "Obtain jurisdiction-specific advice on enforceability and scope.",
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "High",
+      "explanation": "The agreement bars the provider from working across the stated market for 24 months after it ends.",
+      "risk_model": null
+    },
+    {
+      "id": "C010",
+      "section": "10",
+      "heading": "Changes to terms",
+      "text": "10. Changes to terms\n\nThe Client may change the payment terms and project obligations by sending an email to the Freelancer. The Freelancer's consent is not required.",
+      "start": 2330,
+      "end": 2496,
+      "page": null,
+      "related": [],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 23,
+      "paragraph_end": 24,
+      "locations": [
+        {
+          "start": 2330,
+          "end": 2350,
+          "page": null,
+          "paragraph": 23
+        },
+        {
+          "start": 2352,
+          "end": 2496,
+          "page": null,
+          "paragraph": 24
+        }
+      ],
+      "terms": [],
+      "categories": [
+        "contract_modification"
+      ],
+      "classifier_categories": [
+        "contract_modification"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [
+        {
+          "clause_id": "C010",
+          "category": "contract_modification",
+          "severity": "High",
+          "rule": "change_without_agreement",
+          "evidence": {
+            "text": "consent is not required",
+            "start": 2472,
+            "end": 2495,
+            "page": null,
+            "paragraph": 24
+          },
+          "supporting_evidence": [
+            {
+              "text": "The Client may change the payment terms and project obligations by sending an email to the Freelancer.",
+              "start": 2352,
+              "end": 2454,
+              "page": null,
+              "paragraph": 24,
+              "clause_id": "C010"
+            }
+          ],
+          "explanation": "The clause grants one side power to change commercial or performance terms without the other side's agreement.",
+          "consequence": "The provider may face changed payment terms or obligations after committing to the engagement.",
+          "suggestion": "Make each change effective only after both parties agree in writing.",
+          "alternative": "A change to scope, payment, schedule or other terms is effective only in a written amendment approved by both parties.",
+          "reason": "The clause grants one side power to change commercial or performance terms without the other side's agreement.",
+          "affected_party": "freelancer",
+          "related": [],
+          "confidence": null,
+          "title": "One party can change terms without consent",
+          "financial_exposure": [],
+          "obligations": [
+            "consent is not required",
+            "The Client may change the payment terms and project obligations by sending an email to the Freelancer."
+          ],
+          "uncertainty": null,
+          "provenance": "deterministic",
+          "explanation_model": null,
+          "legal_sources": []
+        }
+      ],
+      "severity": "High",
+      "explanation": "The clause grants one side power to change commercial or performance terms without the other side's agreement.",
+      "risk_model": null
+    },
+    {
+      "id": "C011",
+      "section": "11",
+      "heading": "Dispute resolution",
+      "text": "11. Dispute resolution\n\nThe parties shall first attempt to resolve disputes through good-faith negotiation for 30 days. Unresolved disputes shall be referred to a mutually appointed sole arbitrator seated in Hyderabad, India. The agreement is governed by Indian law.",
+      "start": 2498,
+      "end": 2764,
+      "page": null,
+      "related": [],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 25,
+      "paragraph_end": 26,
+      "locations": [
+        {
+          "start": 2498,
+          "end": 2520,
+          "page": null,
+          "paragraph": 25
+        },
+        {
+          "start": 2522,
+          "end": 2764,
+          "page": null,
+          "paragraph": 26
+        }
+      ],
+      "terms": [
+        {
+          "text": "30 days",
+          "start": 2609,
+          "end": 2616,
+          "page": null,
+          "paragraph": 26,
+          "clause_id": "C011",
+          "kind": "duration",
+          "context": "The parties shall first attempt to resolve disputes through good-faith negotiation for 30 days."
+        }
+      ],
+      "categories": [
+        "dispute_resolution"
+      ],
+      "classifier_categories": [
+        "dispute_resolution"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [],
+      "severity": "Low",
+      "explanation": "The provision states “The parties shall first attempt to resolve disputes through good-faith negotiation for 30 days.” The screening found no material issue in this wording.",
+      "risk_model": null
+    },
+    {
+      "id": "C012",
+      "section": "12",
+      "heading": "Acceptance",
+      "text": "12. Acceptance\n\nThe Client shall review each submitted deliverable within seven business days and provide written acceptance or a list of defects against the agreed specifications.",
+      "start": 2766,
+      "end": 2946,
+      "page": null,
+      "related": [],
+      "parent_section": null,
+      "page_end": null,
+      "paragraph": 27,
+      "paragraph_end": 28,
+      "locations": [
+        {
+          "start": 2766,
+          "end": 2780,
+          "page": null,
+          "paragraph": 27
+        },
+        {
+          "start": 2782,
+          "end": 2946,
+          "page": null,
+          "paragraph": 28
+        }
+      ],
+      "terms": [
+        {
+          "text": "within seven business days",
+          "start": 2833,
+          "end": 2859,
+          "page": null,
+          "paragraph": 28,
+          "clause_id": "C012",
+          "kind": "deadline",
+          "context": "The Client shall review each submitted deliverable within seven business days and provide written acceptance or a list of defects against the agreed specifications."
+        }
+      ],
+      "categories": [
+        "other"
+      ],
+      "classifier_categories": [
+        "other"
+      ],
+      "confidence": null,
+      "classifier": "LegalBERT · legalbert-clause-v3",
+      "findings": [],
+      "severity": "Low",
+      "explanation": "The provision states “The Client shall review each submitted deliverable within seven business days and provide written acceptance or a list of defects against the agreed specifications.” The screening found no material issue in this wording.",
+      "risk_model": null
+    }
+  ],
+  "counts": {
+    "Critical": 2,
+    "High": 6,
+    "Medium": 0,
+    "Low": 4,
+    "Uncertain": 0
+  },
+  "overall": "Critical",
+  "findings": [
+    {
+      "clause_id": "C007",
+      "category": "indemnification",
+      "severity": "Critical",
+      "rule": "client_fault_indemnity",
+      "evidence": {
+        "text": "including losses caused solely by the Client",
+        "start": 1703,
+        "end": 1747,
+        "page": null,
+        "paragraph": 17
+      },
+      "supporting_evidence": [
+        {
+          "text": "reimburse",
+          "start": 1584,
+          "end": 1593,
+          "page": null,
+          "paragraph": 17,
+          "clause_id": "C007"
+        },
+        {
+          "text": "No monetary limit applies to these reimbursement obligations.",
+          "start": 1749,
+          "end": 1810,
+          "page": null,
+          "paragraph": 17,
+          "clause_id": "C007"
+        }
+      ],
+      "explanation": "The reimbursement obligation expressly includes losses caused solely by the party seeking repayment.",
+      "consequence": "The provider could have to fund losses even when it did not contribute to them.",
+      "suggestion": "Allocate losses according to fault and exclude the client's own losses where the provider has no responsibility.",
+      "alternative": "Each party is responsible for losses to the extent caused by its own acts or omissions. Any indemnity is limited to defined third-party claims, is subject to the agreed aggregate liability cap, and excludes losses caused solely by the party seeking reimbursement.",
+      "reason": "The reimbursement obligation expressly includes losses caused solely by the party seeking repayment.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Reimbursement for losses caused solely by the client",
+      "financial_exposure": [],
+      "obligations": [
+        "including losses caused solely by the Client",
+        "reimburse",
+        "No monetary limit applies to these reimbursement obligations."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C007",
+      "category": "indemnification",
+      "severity": "Critical",
+      "rule": "uncapped_financial_exposure",
+      "evidence": {
+        "text": "No monetary limit applies to these reimbursement obligations.",
+        "start": 1749,
+        "end": 1810,
+        "page": null,
+        "paragraph": 17
+      },
+      "supporting_evidence": [
+        {
+          "text": "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+          "start": 1563,
+          "end": 1748,
+          "page": null,
+          "paragraph": 17,
+          "clause_id": "C007"
+        },
+        {
+          "text": "Except for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000.",
+          "start": 1423,
+          "end": 1541,
+          "page": null,
+          "paragraph": 15,
+          "clause_id": "C006"
+        }
+      ],
+      "explanation": "The provider must reimburse the stated types of loss and the clause sets no monetary limit. Clause 6 excludes the reimbursement obligation from the general cap.",
+      "consequence": "The reimbursement exposure can exceed the contract fee and has no stated contractual maximum.",
+      "suggestion": "Apply a defined aggregate cap and cover only specified losses caused by the provider.",
+      "alternative": "Each party is responsible for losses to the extent caused by its own acts or omissions. Any indemnity is limited to defined third-party claims, is subject to the agreed aggregate liability cap, and excludes losses caused solely by the party seeking reimbursement.",
+      "reason": "The provider must reimburse the stated types of loss and the clause sets no monetary limit. Clause 6 excludes the reimbursement obligation from the general cap.",
+      "affected_party": "freelancer",
+      "related": [
+        "C006"
+      ],
+      "confidence": null,
+      "title": "Indemnification without a monetary limit",
+      "financial_exposure": [],
+      "obligations": [
+        "No monetary limit applies to these reimbursement obligations.",
+        "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+        "Except for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C008",
+      "category": "termination",
+      "severity": "Critical",
+      "rule": "termination_unpaid_work",
+      "evidence": {
+        "text": "The Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees.",
+        "start": 1830,
+        "end": 1963,
+        "page": null,
+        "paragraph": 20
+      },
+      "supporting_evidence": [],
+      "explanation": "The termination language permits withholding payment for work that has already been performed.",
+      "consequence": "The provider could lose the outstanding fees earned before termination.",
+      "suggestion": "Preserve amounts earned through termination and condition retention of deliverables on payment.",
+      "alternative": "Either party may terminate on written notice. The client shall pay for work completed through termination and reimburse pre-approved non-cancellable costs. No fixed early-exit charge applies.",
+      "reason": "The termination language permits withholding payment for work that has already been performed.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Termination can leave completed work unpaid",
+      "financial_exposure": [],
+      "obligations": [
+        "The Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C008",
+      "category": "termination",
+      "severity": "Critical",
+      "rule": "early_exit_fixed_charge",
+      "evidence": {
+        "text": "must pay INR 80,000 to the Client, regardless of the reason for termination.",
+        "start": 2027,
+        "end": 2103,
+        "page": null,
+        "paragraph": 20
+      },
+      "supporting_evidence": [
+        {
+          "text": "terminates",
+          "start": 1982,
+          "end": 1992,
+          "page": null,
+          "paragraph": 20,
+          "clause_id": "C008"
+        },
+        {
+          "text": "INR 40,000",
+          "start": 484,
+          "end": 494,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        }
+      ],
+      "explanation": "The early exit clause charges INR 80,000. The stated project fee is INR 40,000.",
+      "consequence": "The charge can make leaving financially costly. The stated charge exceeds the INR 40,000 project fee.",
+      "suggestion": "Remove the fixed charge or limit recovery to documented, proportionate costs with defined exceptions.",
+      "alternative": "Either party may terminate on written notice. The client shall pay for work completed through termination and reimburse pre-approved non-cancellable costs. No fixed early-exit charge applies.",
+      "reason": "The early exit clause charges INR 80,000. The stated project fee is INR 40,000.",
+      "affected_party": "freelancer",
+      "related": [
+        "C002"
+      ],
+      "confidence": null,
+      "title": "Fixed charge for early termination",
+      "financial_exposure": [
+        "INR 80,000",
+        "INR 40,000"
+      ],
+      "obligations": [
+        "must pay INR 80,000 to the Client, regardless of the reason for termination.",
+        "terminates",
+        "INR 40,000"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C002",
+      "category": "payment_terms",
+      "severity": "High",
+      "rule": "external_funding_payment",
+      "evidence": {
+        "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+        "start": 541,
+        "end": 634,
+        "page": null,
+        "paragraph": 7
+      },
+      "supporting_evidence": [
+        {
+          "text": "The total project fee is INR 40,000.",
+          "start": 459,
+          "end": 495,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        },
+        {
+          "text": "The Client will pay INR 10,000 upon signing.",
+          "start": 496,
+          "end": 540,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        }
+      ],
+      "explanation": "The clause makes payment of INR 30,000 conditional on an outside financing event.",
+      "consequence": "The provider may have to carry the unpaid balance of INR 30,000 while the payer waits for financing.",
+      "suggestion": "Make the balance due on a fixed schedule independent of external funding.",
+      "alternative": "The client shall pay the stated advance on signing and the outstanding balance within an agreed number of days after receipt of a valid invoice for the deliverables. Payment is independent of third-party funding.",
+      "reason": "The clause makes payment of INR 30,000 conditional on an outside financing event.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Payment depends on outside funding",
+      "financial_exposure": [
+        "INR 30,000"
+      ],
+      "obligations": [
+        "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+        "The total project fee is INR 40,000.",
+        "The Client will pay INR 10,000 upon signing."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C002",
+      "category": "payment_terms",
+      "severity": "High",
+      "rule": "final_payment_deadline_missing",
+      "evidence": {
+        "text": "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+        "start": 635,
+        "end": 728,
+        "page": null,
+        "paragraph": 7
+      },
+      "supporting_evidence": [
+        {
+          "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+          "start": 541,
+          "end": 634,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        }
+      ],
+      "explanation": "The clause expressly leaves final payment without a deadline.",
+      "consequence": "The provider cannot schedule collection from this wording if the payment trigger never occurs.",
+      "suggestion": "Add an outside due date measured from invoice or delivery.",
+      "alternative": "The client shall pay the stated advance on signing and the outstanding balance within an agreed number of days after receipt of a valid invoice for the deliverables. Payment is independent of third-party funding.",
+      "reason": "The clause expressly leaves final payment without a deadline.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "No firm final-payment deadline",
+      "financial_exposure": [
+        "INR 30,000"
+      ],
+      "obligations": [
+        "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+        "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C002",
+      "category": "payment_terms",
+      "severity": "High",
+      "rule": "use_before_final_payment",
+      "evidence": {
+        "text": "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+        "start": 635,
+        "end": 728,
+        "page": null,
+        "paragraph": 7
+      },
+      "supporting_evidence": [
+        {
+          "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+          "start": 541,
+          "end": 634,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        }
+      ],
+      "explanation": "The wording leaves the payment condition in place even when the payer accepts or uses the work.",
+      "consequence": "The payer can receive the benefit of the deliverable while the provider still waits for payment.",
+      "suggestion": "Make acceptance or commercial use start the final payment clock.",
+      "alternative": "The client shall pay the stated advance on signing and the outstanding balance within an agreed number of days after receipt of a valid invoice for the deliverables. Payment is independent of third-party funding.",
+      "reason": "The wording leaves the payment condition in place even when the payer accepts or uses the work.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Use or acceptance does not trigger final payment",
+      "financial_exposure": [
+        "INR 30,000"
+      ],
+      "obligations": [
+        "No final payment deadline applies, even if the Client accepts and uses the completed website.",
+        "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C003",
+      "category": "scope_of_work",
+      "severity": "High",
+      "rule": "unlimited_revisions",
+      "evidence": {
+        "text": "unlimited",
+        "start": 773,
+        "end": 782,
+        "page": null,
+        "paragraph": 9
+      },
+      "supporting_evidence": [
+        {
+          "text": "two rounds of revisions",
+          "start": 375,
+          "end": 398,
+          "page": null,
+          "paragraph": 5,
+          "clause_id": "C001"
+        }
+      ],
+      "explanation": "The party ordering the work can request revisions without a stated numerical limit. Clause 1 specifies a limited number of revisions.",
+      "consequence": "The provider could be asked to repeat work beyond the rounds priced into the engagement. The two provisions leave room for disagreement over which limit applies.",
+      "suggestion": "Set one binding revision limit and state which clause controls additional rounds.",
+      "alternative": "The included revision rounds are those specified in the scope. Additional revisions or features require a written change order agreed by both parties that sets the added fees and revised delivery date.",
+      "reason": "The party ordering the work can request revisions without a stated numerical limit. Clause 1 specifies a limited number of revisions.",
+      "affected_party": "freelancer",
+      "related": [
+        "C001"
+      ],
+      "confidence": null,
+      "title": "Unlimited revisions",
+      "financial_exposure": [],
+      "obligations": [
+        "unlimited",
+        "two rounds of revisions"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C003",
+      "category": "scope_of_work",
+      "severity": "High",
+      "rule": "unpaid_scope_expansion",
+      "evidence": {
+        "text": "without increasing the agreed fee",
+        "start": 821,
+        "end": 854,
+        "page": null,
+        "paragraph": 9
+      },
+      "supporting_evidence": [
+        {
+          "text": "new features",
+          "start": 808,
+          "end": 820,
+          "page": null,
+          "paragraph": 9,
+          "clause_id": "C003"
+        }
+      ],
+      "explanation": "The ordering party can request additional features or work while keeping the original fee.",
+      "consequence": "The provider could absorb the labor cost of work outside the agreed scope.",
+      "suggestion": "Require written approval of the scope and fee before starting extra work.",
+      "alternative": "The included revision rounds are those specified in the scope. Additional revisions or features require a written change order agreed by both parties that sets the added fees and revised delivery date.",
+      "reason": "The ordering party can request additional features or work while keeping the original fee.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Extra features at the original price",
+      "financial_exposure": [],
+      "obligations": [
+        "without increasing the agreed fee",
+        "new features"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C003",
+      "category": "scope_of_work",
+      "severity": "High",
+      "rule": "scope_expansion_fixed_deadline",
+      "evidence": {
+        "text": "or extending the delivery deadline",
+        "start": 855,
+        "end": 889,
+        "page": null,
+        "paragraph": 9
+      },
+      "supporting_evidence": [
+        {
+          "text": "new features",
+          "start": 808,
+          "end": 820,
+          "page": null,
+          "paragraph": 9,
+          "clause_id": "C003"
+        },
+        {
+          "text": "revisions",
+          "start": 389,
+          "end": 398,
+          "page": null,
+          "paragraph": 5,
+          "clause_id": "C001"
+        }
+      ],
+      "explanation": "The clause permits more work while leaving the original delivery deadline in place.",
+      "consequence": "The provider may have to absorb the extra workload on the original schedule and risk missing the deadline.",
+      "suggestion": "Agree the delivery impact alongside each scope change.",
+      "alternative": "The included revision rounds are those specified in the scope. Additional revisions or features require a written change order agreed by both parties that sets the added fees and revised delivery date.",
+      "reason": "The clause permits more work while leaving the original delivery deadline in place.",
+      "affected_party": "freelancer",
+      "related": [
+        "C001"
+      ],
+      "confidence": null,
+      "title": "Extra work without more delivery time",
+      "financial_exposure": [],
+      "obligations": [
+        "or extending the delivery deadline",
+        "new features",
+        "revisions"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "unrelated_project_ownership",
+      "evidence": {
+        "text": "unrelated personal projects",
+        "start": 1002,
+        "end": 1029,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The ownership claim extends to independent work outside the commissioned project.",
+      "consequence": "The provider could face a claim over unrelated projects created during the engagement.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The ownership claim extends to independent work outside the commissioned project.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership of unrelated projects",
+      "financial_exposure": [],
+      "obligations": [
+        "unrelated personal projects",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "background_software_ownership",
+      "evidence": {
+        "text": "pre-existing reusable software libraries",
+        "start": 1034,
+        "end": 1074,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The assignment includes software or materials developed before the engagement.",
+      "consequence": "The provider could lose the ability to license tools it brought to the project.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment includes software or materials developed before the engagement.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership of pre-existing software",
+      "financial_exposure": [],
+      "obligations": [
+        "pre-existing reusable software libraries",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "reusable_library_ownership",
+      "evidence": {
+        "text": "reusable software libraries",
+        "start": 1047,
+        "end": 1074,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The assignment reaches reusable components rather than only client-specific work.",
+      "consequence": "The client could claim control over components the provider relies on for other engagements.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment reaches reusable components rather than only client-specific work.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership of reusable libraries",
+      "financial_exposure": [],
+      "obligations": [
+        "reusable software libraries",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "excessive_ip_scope",
+      "evidence": {
+        "text": "All intellectual property created by the Freelancer during the agreement",
+        "start": 918,
+        "end": 990,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The ownership test is when the work is created, which can extend beyond the deliverables the client commissioned.",
+      "consequence": "Work produced during the engagement can become disputed even if it was outside the agreed scope.",
+      "suggestion": "Limit assignment to commissioned deliverables and reserve background and independent IP.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The ownership test is when the work is created, which can extend beyond the deliverables the client commissioned.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership beyond commissioned deliverables",
+      "financial_exposure": [],
+      "obligations": [
+        "All intellectual property created by the Freelancer during the agreement",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "immediate_ip_transfer",
+      "evidence": {
+        "text": "immediately upon creation",
+        "start": 1115,
+        "end": 1140,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        }
+      ],
+      "explanation": "The assignment takes effect on the stated creation, signing or delivery trigger.",
+      "consequence": "The provider gives up ownership when the trigger occurs, reducing leverage to resolve outstanding obligations.",
+      "suggestion": "Make transfer take effect after full payment for the identified deliverables.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment takes effect on the stated creation, signing or delivery trigger.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Ownership transfers immediately",
+      "financial_exposure": [],
+      "obligations": [
+        "immediately upon creation",
+        "shall belong"
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C004",
+      "category": "intellectual_property",
+      "severity": "High",
+      "rule": "ip_payment_disconnect",
+      "evidence": {
+        "text": "regardless of whether payment has been received",
+        "start": 1142,
+        "end": 1189,
+        "page": null,
+        "paragraph": 11
+      },
+      "supporting_evidence": [
+        {
+          "text": "shall belong",
+          "start": 1076,
+          "end": 1088,
+          "page": null,
+          "paragraph": 11,
+          "clause_id": "C004"
+        },
+        {
+          "text": "The remaining INR 30,000 is payable only after the Client receives funding from its investor.",
+          "start": 541,
+          "end": 634,
+          "page": null,
+          "paragraph": 7,
+          "clause_id": "C002"
+        }
+      ],
+      "explanation": "The assignment can take effect before the provider collects the full fee. Clause 2 makes payment of INR 30,000 dependent on external funding.",
+      "consequence": "The payer can obtain ownership while the provider remains unpaid. The balance of INR 30,000 may remain outstanding while financing is unresolved.",
+      "suggestion": "Tie the assignment to receipt of full payment and preserve ownership until then.",
+      "alternative": "Ownership of commissioned deliverables identified in the agreed scope transfers upon receipt of full payment. The provider retains all pre-existing technology, reusable libraries and independent projects. The client receives a license to embedded background material solely as needed to use those deliverables.",
+      "reason": "The assignment can take effect before the provider collects the full fee. Clause 2 makes payment of INR 30,000 dependent on external funding.",
+      "affected_party": "freelancer",
+      "related": [
+        "C002"
+      ],
+      "confidence": null,
+      "title": "Ownership can transfer before full payment",
+      "financial_exposure": [
+        "INR 30,000"
+      ],
+      "obligations": [
+        "regardless of whether payment has been received",
+        "shall belong",
+        "The remaining INR 30,000 is payable only after the Client receives funding from its investor."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C006",
+      "category": "liability",
+      "severity": "High",
+      "rule": "indemnity_cap_exception",
+      "evidence": {
+        "text": "Except for obligations under Clause 7",
+        "start": 1423,
+        "end": 1460,
+        "page": null,
+        "paragraph": 15
+      },
+      "supporting_evidence": [
+        {
+          "text": "aggregate liability under this agreement is limited to",
+          "start": 1475,
+          "end": 1529,
+          "page": null,
+          "paragraph": 15,
+          "clause_id": "C006"
+        },
+        {
+          "text": "INR 40,000",
+          "start": 1530,
+          "end": 1540,
+          "page": null,
+          "paragraph": 15,
+          "clause_id": "C006"
+        },
+        {
+          "text": "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+          "start": 1563,
+          "end": 1748,
+          "page": null,
+          "paragraph": 17,
+          "clause_id": "C007"
+        },
+        {
+          "text": "No monetary limit applies to these reimbursement obligations.",
+          "start": 1749,
+          "end": 1810,
+          "page": null,
+          "paragraph": 17,
+          "clause_id": "C007"
+        }
+      ],
+      "explanation": "The general liability limit of INR 40,000 has an exception. Clause 7 imposes reimbursement obligations. The linked reimbursement has no monetary limit.",
+      "consequence": "The general cap of INR 40,000 cannot be read as a ceiling on all exposure.",
+      "suggestion": "Bring indemnification within the stated aggregate cap or agree a specific sublimit.",
+      "alternative": "Each party is responsible for losses to the extent caused by its own acts or omissions. Any indemnity is limited to defined third-party claims, is subject to the agreed aggregate liability cap, and excludes losses caused solely by the party seeking reimbursement.",
+      "reason": "The general liability limit of INR 40,000 has an exception. Clause 7 imposes reimbursement obligations. The linked reimbursement has no monetary limit.",
+      "affected_party": "freelancer",
+      "related": [
+        "C007"
+      ],
+      "confidence": null,
+      "title": "General liability cap excludes another obligation",
+      "financial_exposure": [
+        "INR 40,000"
+      ],
+      "obligations": [
+        "Except for obligations under Clause 7",
+        "aggregate liability under this agreement is limited to",
+        "INR 40,000",
+        "The Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client.",
+        "No monetary limit applies to these reimbursement obligations."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C009",
+      "category": "non_compete",
+      "severity": "High",
+      "rule": "broad_post_contract_restriction",
+      "evidence": {
+        "text": "shall not provide software development services to any other business",
+        "start": 2191,
+        "end": 2260,
+        "page": null,
+        "paragraph": 22
+      },
+      "supporting_evidence": [
+        {
+          "text": "24 months",
+          "start": 2140,
+          "end": 2149,
+          "page": null,
+          "paragraph": 22,
+          "clause_id": "C009"
+        },
+        {
+          "text": "after the agreement ends",
+          "start": 2150,
+          "end": 2174,
+          "page": null,
+          "paragraph": 22,
+          "clause_id": "C009"
+        }
+      ],
+      "explanation": "The agreement bars the provider from working across the stated market for 24 months after it ends.",
+      "consequence": "The restriction could reduce the provider's ability to earn income from other clients for 24 months.",
+      "suggestion": "Remove the post-contract restriction or define a narrow, time-limited conflict protection.",
+      "alternative": "After this agreement ends, the provider may work for other clients, subject to the confidentiality duties in this agreement.",
+      "reason": "The agreement bars the provider from working across the stated market for 24 months after it ends.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "Broad restriction on work after the agreement",
+      "financial_exposure": [],
+      "obligations": [
+        "shall not provide software development services to any other business",
+        "24 months",
+        "after the agreement ends"
+      ],
+      "uncertainty": "Obtain jurisdiction-specific advice on enforceability and scope.",
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    },
+    {
+      "clause_id": "C010",
+      "category": "contract_modification",
+      "severity": "High",
+      "rule": "change_without_agreement",
+      "evidence": {
+        "text": "consent is not required",
+        "start": 2472,
+        "end": 2495,
+        "page": null,
+        "paragraph": 24
+      },
+      "supporting_evidence": [
+        {
+          "text": "The Client may change the payment terms and project obligations by sending an email to the Freelancer.",
+          "start": 2352,
+          "end": 2454,
+          "page": null,
+          "paragraph": 24,
+          "clause_id": "C010"
+        }
+      ],
+      "explanation": "The clause grants one side power to change commercial or performance terms without the other side's agreement.",
+      "consequence": "The provider may face changed payment terms or obligations after committing to the engagement.",
+      "suggestion": "Make each change effective only after both parties agree in writing.",
+      "alternative": "A change to scope, payment, schedule or other terms is effective only in a written amendment approved by both parties.",
+      "reason": "The clause grants one side power to change commercial or performance terms without the other side's agreement.",
+      "affected_party": "freelancer",
+      "related": [],
+      "confidence": null,
+      "title": "One party can change terms without consent",
+      "financial_exposure": [],
+      "obligations": [
+        "consent is not required",
+        "The Client may change the payment terms and project obligations by sending an email to the Freelancer."
+      ],
+      "uncertainty": null,
+      "provenance": "deterministic",
+      "explanation_model": null,
+      "legal_sources": []
+    }
+  ],
+  "missing": [
+    {
+      "title": "Change control",
+      "suggestion": "Ask for written approval of changes to price, delivery dates or scope.",
+      "severity": "Uncertain"
+    }
+  ],
+  "warnings": [],
+  "text": "Freelance Software Development Agreement\n\nFictional sample agreement | For application testing only\n\nEffective date: 1 December 2026. This agreement is between Example Digital Studio (Client) and Alex Rao (Freelancer), for a website development project in India.\n\n1. Scope of work\n\nThe Freelancer will develop a five-page responsive website, deliver source files and provide two rounds of revisions within 30 days of the effective date.\n\n2. Fees and payment\n\nThe total project fee is INR 40,000. The Client will pay INR 10,000 upon signing. The remaining INR 30,000 is payable only after the Client receives funding from its investor. No final payment deadline applies, even if the Client accepts and uses the completed website.\n\n3. Additional work\n\nThe Client may request unlimited additional revisions and new features without increasing the agreed fee or extending the delivery deadline.\n\n4. Intellectual property\n\nAll intellectual property created by the Freelancer during the agreement, including unrelated personal projects and pre-existing reusable software libraries, shall belong exclusively to the Client immediately upon creation, regardless of whether payment has been received.\n\n5. Confidentiality\n\nBoth parties shall protect non-public business information for two years. Information already public or independently developed is excluded. Disclosure required by law is permitted.\n\n6. Limitation of liability\n\nExcept for obligations under Clause 7, each party's aggregate liability under this agreement is limited to INR 40,000.\n\n7. Indemnification\n\nThe Freelancer shall reimburse the Client for all direct and indirect losses, lost profits and third-party claims arising from the project, including losses caused solely by the Client. No monetary limit applies to these reimbursement obligations.\n\n\n\n8. Termination\n\nThe Client may terminate this agreement at any time without notice and retain all completed work without paying any outstanding fees. If the Freelancer terminates before completion, the Freelancer must pay INR 80,000 to the Client, regardless of the reason for termination.\n\n9. Restrictions on other work\n\nFor 24 months after the agreement ends, the Freelancer shall not provide software development services to any other business in India, including businesses that do not compete with the Client.\n\n10. Changes to terms\n\nThe Client may change the payment terms and project obligations by sending an email to the Freelancer. The Freelancer's consent is not required.\n\n11. Dispute resolution\n\nThe parties shall first attempt to resolve disputes through good-faith negotiation for 30 days. Unresolved disputes shall be referred to a mutually appointed sole arbitrator seated in Hyderabad, India. The agreement is governed by Indian law.\n\n12. Acceptance\n\nThe Client shall review each submitted deliverable within seven business days and provide written acceptance or a list of defects against the agreed specifications.\n\nClient representative: ____________________    Date: ______________\n\nFreelancer: _____________________________    Date: ______________",
+  "classifier": "LegalBERT · legalbert-clause-v3",
+  "summary": "Software development agreement screened from the freelancer perspective. 12 clauses, 19 evidence-backed findings, and 1 protections to verify."
+}

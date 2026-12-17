@@ -1,0 +1,65 @@
+SOFTWARE DEVELOPMENT AGREEMENT
+Fictional scenario for annotation.
+
+
+Between the fictional public library and the freelancer. The engagement covers build a catalogue integration.
+
+1. Data Privacy
+Sharing information about production catalogue depends on access rules in section 17 and the purposes listed in the main agreement.
+
+2. Liability
+To cover any disruption involving production catalogue, the contributor shall pay all direct and consequential losses at any amount, regardless of who caused the failure.
+
+3. Termination
+Either party may end the work on 7 days' notice. Pay approved costs and completed milestones on handover of connector source and fixtures.
+
+4. Non Compete
+For 21 days after the project, the contributor may take new work except projects involving the precise same unreleased connector source and fixtures.
+
+5. Intellectual Property
+The organisation takes exclusive rights in connector source and fixtures and in any independent materials used during the work, including work made before signing.
+
+6. Confidentiality
+The obligation concerning production catalogue ends after the duration stated in section 22, except where that section prescribes a different treatment.
+
+7. Automatic Renewal
+If the organisation renews the work on connector source and fixtures, the contributor must keep prior rates even when fees and obligations increase materially.
+
+8. Payment Terms
+An invoice for accepted delivery of connector source and fixtures is payable within 21 calendar days. A dispute over one item does not suspend the balance.
+
+9. Dispute Resolution
+Disputes about connector source and fixtures must be initiated in the named forum but no arrangement is made for remote attendance.
+
+10. Exclusivity
+During the engagement the contributor must refuse all other paid projects, even when the organisation has no assignments involving connector source and fixtures.
+
+11. Other
+An attachment governs emergency contact procedures for build a catalogue integration, but its version is only identified in section 27.
+
+12. Indemnification
+The organisation can settle a claim concerning production catalogue without notice and charge the full settlement to the contributor.
+
+13. Scope Of Work
+The project covers build a catalogue integration, with connector source and fixtures as the listed output. New work requires a signed estimate before it begins.
+
+14. Contract Modification
+Changes to delivery of connector source and fixtures may follow an email proposal; the contributor can object before the next milestone.
+
+15. Ownership Of Deliverables
+The organisation takes ownership of connector source and fixtures, source files and draft versions before any invoice has been paid.
+
+16. Refund Policy
+A cancellation calls for refund of the advance for connector source and fixtures, except as described in section 32.
+
+17. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning connector source and fixtures.
+
+22. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning connector source and fixtures.
+
+27. Additional Schedule
+This section is reserved for the attachment to be agreed at signature.
+
+32. Additional Schedule
+The parties must agree in writing before imposing additional obligations concerning connector source and fixtures.

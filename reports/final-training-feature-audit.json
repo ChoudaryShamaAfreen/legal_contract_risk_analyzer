@@ -1,0 +1,107 @@
+{
+  "clause": {
+    "train": 1400,
+    "test": 1006,
+    "per_split_text_markers": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "related_context_by_train_severity": null,
+    "results": {
+      "format_only": {
+        "all": {
+          "accuracy": 0.042743538767395624,
+          "macro_f1": 0.045299408253037285
+        },
+        "synthetic": {
+          "accuracy": 0.0,
+          "macro_f1": 0.0
+        }
+      },
+      "format_and_context_presence": {
+        "all": {
+          "accuracy": 0.04671968190854871,
+          "macro_f1": 0.04994778107985655
+        },
+        "synthetic": {
+          "accuracy": 0.0058823529411764705,
+          "macro_f1": 0.012749615975422426
+        }
+      },
+      "majority": {
+        "all": {
+          "accuracy": 0.0,
+          "macro_f1": 0.0
+        },
+        "synthetic": {
+          "accuracy": 0.0,
+          "macro_f1": 0.0
+        }
+      }
+    }
+  },
+  "risk": {
+    "train": 1400,
+    "test": 510,
+    "per_split_text_markers": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "related_context_by_train_severity": {
+      "Critical": {
+        "present": 0,
+        "total": 100
+      },
+      "High": {
+        "present": 0,
+        "total": 325
+      },
+      "Medium": {
+        "present": 0,
+        "total": 325
+      },
+      "Low": {
+        "present": 0,
+        "total": 325
+      },
+      "Uncertain": {
+        "present": 311,
+        "total": 325
+      }
+    },
+    "results": {
+      "format_only": {
+        "all": {
+          "accuracy": 0.8098039215686275,
+          "macro_f1": 0.8225923008285683
+        },
+        "synthetic": {
+          "accuracy": 0.8098039215686275,
+          "macro_f1": 0.8225923008285683
+        }
+      },
+      "format_and_context_presence": {
+        "all": {
+          "accuracy": 0.803921568627451,
+          "macro_f1": 0.8173525103480312
+        },
+        "synthetic": {
+          "accuracy": 0.803921568627451,
+          "macro_f1": 0.8173525103480312
+        }
+      },
+      "majority": {
+        "all": {
+          "accuracy": 0.35490196078431374,
+          "macro_f1": 0.10477568740955137
+        },
+        "synthetic": {
+          "accuracy": 0.35490196078431374,
+          "macro_f1": 0.10477568740955137
+        }
+      }
+    }
+  }
+}

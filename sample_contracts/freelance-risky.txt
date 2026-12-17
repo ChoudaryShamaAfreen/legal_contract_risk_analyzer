@@ -1,0 +1,32 @@
+FREELANCE SERVICES AGREEMENT
+
+1. Parties
+This contract is between Marrowfield Studio (Client) and Sample Contractor (Freelancer). Both parties are fictional.
+
+2. Scope of Work
+Freelancer will build a dashboard and supply a deployment guide. The Freelancer shall provide unlimited revisions at the same fee until the Client is satisfied.
+
+3. Payment
+The project fee is INR 48,000. Payment is conditional on the Client's sole approval. There is no payment for work completed if the Client cancels before approval.
+
+4. Deliverable Ownership
+The Client receives ownership of all final deliverables before full payment. The assignment covers work produced during this engagement, including independent personal projects.
+
+5. Liability
+The Freelancer assumes unlimited liability for all direct and indirect losses, regardless of fault.
+
+6. Confidentiality
+Confidential information excludes information that is publicly known or independently developed. Disclosures required by law are permitted.
+
+7. Indemnity
+The Freelancer shall indemnify the Client against all claims arising in relation to the project.
+
+8. Termination
+The Client may terminate at any time without notice. Freelancer must return access credentials and may retain the final invoice for records.
+
+9. Changes
+The Client may modify project requirements at any time without consent.
+
+10. Signatures
+Client: _____________  Date: _____________
+Freelancer: _____________  Date: _____________
