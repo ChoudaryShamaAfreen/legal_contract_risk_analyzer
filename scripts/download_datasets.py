@@ -39,7 +39,7 @@ def fetch(url, target):
     target.parent.mkdir(parents=True, exist_ok=True)
     sidecar = target.with_suffix(target.suffix + ".metadata.json")
     if target.exists() and sidecar.exists():
-        metadata = json.loads(sidecar.read_text())
+        metadata = json.loads(sidecar.read_text(encoding="utf-8"))
         if metadata["source_url"] == url and metadata["sha256"] == file_hash(target):
             return metadata
     temp = target.with_suffix(target.suffix + ".part")
@@ -89,7 +89,7 @@ def inspect(key, path):
                 raise ValueError("No official split files were found in the archive.")
             return {"unit":"NDA documents","records":sum(splits.values()),"splits":splits,
                     "schema":["labels","documents","spans","annotation_sets"]}
-    data = json.loads(path.read_text())["data"]
+    data = json.loads(path.read_text(encoding="utf-8"))["data"]
     questions = [q for doc in data for paragraph in doc["paragraphs"] for q in paragraph["qas"]]
     return {"unit":"question records","records":len(questions),"documents":len(data),
             "positive_spans":sum(len(q["answers"]) for q in questions),
@@ -125,7 +125,7 @@ def main():
     parser.add_argument("--only", action="append", choices=BENCHMARKS)
     args = parser.parse_args()
     path = DATA / "manifests/benchmarks.json"
-    previous = {r["id"]:r for r in json.loads(path.read_text())} if path.exists() else {}
+    previous = {r["id"]:r for r in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
     keys = [k for k in (args.only or BENCHMARKS)
             if not (k == "contract_nli" and previous.get(k, {}).get("records") and not args.accept_contract_nli_terms)]
     with ThreadPoolExecutor(max_workers=4) as pool:

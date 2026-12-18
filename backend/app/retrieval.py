@@ -40,7 +40,7 @@ def terms(text):
 
 @lru_cache(maxsize=1)
 def sources():
-    return json.loads((ROOT / "knowledge_base/sources.json").read_text())
+    return json.loads((ROOT / "knowledge_base/sources.json").read_text(encoding="utf-8"))
 
 
 @lru_cache(maxsize=2)

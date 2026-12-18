@@ -21,7 +21,6 @@ COPY sample_contracts sample_contracts
 COPY data/manifests data/manifests
 COPY data/processed/sfcrd.jsonl data/processed/sfcrd.jsonl
 COPY data/processed/nda-category-test.jsonl data/processed/nda-category-test.jsonl
-COPY data/public_datasets/contract_nli/release.zip data/public_datasets/contract_nli/release.zip
 COPY data/synthetic data/synthetic
 COPY data/evaluation data/evaluation
 COPY data/templates data/templates

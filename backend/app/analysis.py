@@ -41,7 +41,7 @@ def rules():
     path = Path(os.getenv("RISK_RULES_PATH") or Path(__file__).with_name("rules.json"))
     return [(key, category, severity, re.compile(pattern, re.I | re.S), explanation, consequence, suggestion, alternative)
             for key, category, severity, pattern, explanation, consequence, suggestion, alternative
-            in json.loads(path.read_text())]
+            in json.loads(path.read_text(encoding="utf-8"))]
 
 
 def normalize(text):

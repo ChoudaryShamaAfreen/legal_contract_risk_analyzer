@@ -4,44 +4,84 @@ An explainable English-language contract screening workspace for students and fr
 
 ## Run locally
 
-Requires Python 3.12, MongoDB Community Server, and Node.js 22+ with pnpm 11. If MongoDB is already listening on port 27017, reuse it. Otherwise, install and start the Community Server for your platform. The scripts target the dedicated project database. [MongoDB Community installation](https://www.mongodb.com/docs/manual/installation/)
+A fresh clone can run with Python 3.12, MongoDB Community Server, Node.js 22+, and pnpm 11. The base app uses deterministic screening and lexical retrieval. MongoDB stores analyses and supplies the bundled research data and legal sources.
 
-Run these commands from the project directory. If the local ContractNLI cache is missing, read its download terms before running the command that retrieves it. [ContractNLI terms](https://stanfordnlp.github.io/contract-nli/)
+### Windows PowerShell
+
+Install MongoDB Community Server and choose **Install MongoD as a Service** in the installer. If the service is stopped, run `Start-Service MongoDB` in an Administrator PowerShell. [MongoDB Windows installation](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/)
+
+From the cloned repository root, run:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+.\.venv\Scripts\python.exe -m scripts.import_datasets_to_mongodb
+.\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+If the import cannot reach MongoDB, check that the local service is running and that `MONGODB_URI` in `.env` points to it. For the default local URI, check with `Test-NetConnection localhost -Port 27017`. The importer initializes the database itself.
+
+### macOS and Linux
+
+Start [MongoDB Community Server](https://www.mongodb.com/docs/manual/installation/) and run these commands from the repository root:
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt pytest
+python -m pip install -r requirements.txt
 test -f .env || cp .env.example .env
-# If the archive is missing, read the ContractNLI terms below and fetch the archive.
-test -f data/public_datasets/contract_nli/release.zip || \
-  python -m scripts.download_datasets --only contract_nli --accept-contract-nli-terms
-python -m scripts.init_mongodb
 python -m scripts.import_datasets_to_mongodb
-uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --no-access-log
+python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --no-access-log
 ```
 
-In a second terminal:
+### Frontend
 
-```bash
+In a second terminal on either platform, run:
+
+```text
 cd frontend
 pnpm install --frozen-lockfile
 pnpm dev --host 127.0.0.1
 ```
 
-Open [the workspace](http://localhost:5173) and choose **Try a sample** for a fictional freelance agreement. The [Swagger API reference](http://127.0.0.1:8000/docs) runs on port 8000. The deterministic classifier and lexical assistant work with the base requirements. MongoDB supplies contracts, research dashboards and review records. The frontend proxies API traffic to the local backend. Restart the backend after changing `.env`.
+Open [the workspace](http://localhost:5173) and choose **Try a sample**. Use the [health endpoint](http://127.0.0.1:8000/api/health) to check the database and active classifier. Restart the backend after changing `.env`.
 
-For a single-process production build, run `pnpm --dir frontend build` and then start Uvicorn as shown above. Open [port 8000](http://localhost:8000). The compiled interface is served on the API origin.
+For a production build served by Uvicorn, run `pnpm --dir frontend build` from the root and open [port 8000](http://localhost:8000).
+
+### Optional full research dataset
+
+The first import seeds the bundled synthetic and public template records, frozen challenge and legal source library. If the ContractNLI archive is available, it also imports those records. The full research counts and manifest verification require that archive. Review the [ContractNLI terms](https://stanfordnlp.github.io/contract-nli/) before downloading it:
+
+```bash
+python -m scripts.download_datasets --only contract_nli --accept-contract-nli-terms
+python -m scripts.import_datasets_to_mongodb --require-contract-nli
+python -m scripts.verify_mongodb_data
+```
+
+On Windows, use `.\.venv\Scripts\python.exe` for each `python` command if your virtual environment is inactive.
 
 ### Local LegalBERT and semantic retrieval
 
-```bash
-python -m pip install -r requirements-ml.txt
-python -m scripts.download_models base embeddings
-python -m scripts.build_knowledge_index
+The repository ignores `models/`, `runtime/`, and `vector_store/` because they hold model artifacts, machine-local runtime files and generated indexes. For the fine-tuned classifier, copy `models/legalbert-clause-v3/` from the training machine or obtain the inference ZIP from the project owner. For distribution through GitHub, the owner can attach the ZIP to a release. Regular GitHub Git pushes block individual files larger than 100 MiB. [GitHub large-file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) · [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+
+From a Windows clone root, extract the inference ZIP after placing it beside the README:
+
+```powershell
+Expand-Archive .\legalbert-clause-v3-inference.zip -DestinationPath .\models
 ```
 
-Enable semantic retrieval with the local embedding checkpoint. The trained v3 checkpoint is available in this workspace. It activates when the path is set and its tokenizer and label mappings load successfully.
+The ZIP must contain `legalbert-clause-v3/config.json`, model weights, and tokenizer files. The download script's `base` target is the public pretrained model used for training. The fine-tuned v3 checkpoint comes from the project owner.
+
+To enable embeddings, run the following after seeding MongoDB. The index builder creates `vector_store/` from the local database's legal sources:
+
+```bash
+python -m pip install -r requirements-ml.txt
+python -m scripts.download_models embeddings
+python -m scripts.build_knowledge_index --model models/embeddings
+```
+
+Install `requirements-ml.txt` for trained classification as well. Set the corresponding path in `.env` once the model files are present:
 
 ```dotenv
 EMBEDDING_MODEL_PATH=models/embeddings
@@ -54,7 +94,7 @@ The default engine checks role, obligation, scope, monetary limits, exceptions a
 ### Optional providers and OCR
 
 - Set `LLM_PROVIDER=openai` with `OPENAI_API_KEY`, or `LLM_PROVIDER=gemini` with `GEMINI_API_KEY`. Set the corresponding model identifier for your account. For each answer, the user can consent to sending the question and retrieved excerpts for evidence ranking.
-- Set `LLM_PROVIDER=ollama` and `OLLAMA_MODEL=qwen2.5:1.5b` to use the verified local model. Set `OLLAMA_URL=http://127.0.0.1:11434`. Ollama generates plain-language answers and negotiation drafts from retrieved contract passages. The app validates structured output and displays exact citations, uncertainty and fallback usage. [Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- Install and start Ollama for your operating system, then run `ollama pull qwen2.5:1.5b`. The Mac binary in `runtime/` is machine-specific. On Windows install [Ollama for Windows](https://docs.ollama.com/windows). Set `LLM_PROVIDER=ollama` and `OLLAMA_MODEL=qwen2.5:1.5b`. Set `OLLAMA_URL=http://127.0.0.1:11434`. Ollama generates plain-language answers and negotiation drafts from retrieved contract passages. The app validates structured output and displays exact citations, uncertainty and fallback usage. [Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs)
 - Set `OCR_ENABLED=1` after installing Tesseract and its English language data. Set `TESSDATA_PREFIX` if PyMuPDF cannot locate the data. OCR processes PDF pages with no extracted text.
 
 ### MongoDB, Compass and Docker
@@ -74,7 +114,7 @@ docker compose up --build
 
 Open [the Docker workspace](http://localhost:8000). Compose starts its own MongoDB Community instance and seeds research records. The default Compass port for that instance is 27018. It binds to loopback and stores data in a named volume. Set `COMPOSE_MONGODB_URI` to use an external MongoDB deployment from the app container. The default image uses deterministic classification and lexical retrieval. To use local mounted models in the container, build with `INSTALL_ML=1` and set `CLAUSE_MODEL_PATH` and `EMBEDDING_MODEL_PATH` to paths relative to the project root. Use one application worker per database.
 
-The Docker build uses the local ContractNLI archive for its research seed. Follow the publisher link and download step before building if the archive is absent.
+Compose seeds the bundled records on a fresh clone. Its data mount also exposes the optional ContractNLI archive once you download it into `data/public_datasets/contract_nli/`; restart the app service to import those records.
 
 ### MongoDB Atlas
 

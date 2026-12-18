@@ -3,8 +3,9 @@ import argparse
 import asyncio
 import hashlib
 import json
+import sys
 import zipfile
-from pathlib import Path
+from pymongo.errors import ServerSelectionTimeoutError
 
 from backend.app.config import ROOT
 from backend.app.db import bulk_replace, connect
@@ -13,33 +14,36 @@ from scripts.schema import ClauseRecord
 
 DATA = ROOT / "data"
 CHALLENGE = DATA / "evaluation/independent-risk-v3.jsonl"
+CONTRACT_NLI_ARCHIVE = DATA / "public_datasets/contract_nli/release.zip"
 
 
 def read(path, default):
-    return json.loads(path.read_text()) if path.exists() else default
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
 def challenge_rows():
     if not CHALLENGE.exists():
         return
-    data = CHALLENGE.read_bytes()
-    if hashlib.sha256(data).hexdigest() != CHALLENGE.with_suffix(".sha256").read_text().strip():
+    # Git can give an older Windows checkout CRLF line endings. The frozen digest uses LF.
+    data = CHALLENGE.read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(data).hexdigest() != CHALLENGE.with_suffix(".sha256").read_text(encoding="ascii").strip():
         raise ValueError("Frozen independent challenge does not match its checksum.")
     for line in data.splitlines():
         yield json.loads(line)
 
 
-def clauses():
+def clauses(include_contract_nli=True):
     source = DATA/"processed/sfcrd.jsonl"
     if not source.exists():
         raise FileNotFoundError("Prepare data/processed/sfcrd.jsonl first.")
-    with source.open() as stream:
+    with source.open(encoding="utf-8") as stream:
         for line in stream:
             row = ClauseRecord.model_validate_json(line).model_dump()
-            yield {"_id":row["record_id"],"dataset_partition":"sfcrd",**row}
+            if include_contract_nli or row["source_dataset"] != "contract_nli":
+                yield {"_id":row["record_id"],"dataset_partition":"sfcrd",**row}
     evaluation = DATA/"processed/nda-category-test.jsonl"
-    if evaluation.exists() and (DATA/"public_datasets/contract_nli/release.zip").exists():
-        with evaluation.open() as stream:
+    if evaluation.exists() and include_contract_nli:
+        with evaluation.open(encoding="utf-8") as stream:
             for line in stream:
                 row = ClauseRecord.model_validate_json(line).model_dump()
                 yield {"_id":row["record_id"],"dataset_partition":"contract_nli_test",**row}
@@ -63,18 +67,17 @@ def clauses():
         yield {"_id":identifier,"dataset_partition":"independent_challenge","evidence_anchors":item["evidence"],**row}
 
 
-def contracts(templates):
+def contracts(templates, include_contract_nli=True):
     for row in read(DATA/"manifests/synthetic.json",[]) + read(DATA/"manifests/expanded-synthetic.json",[]):
         yield {"_id":row["contract_id"],"dataset_partition":"sfcrd",
-               "text":(DATA/row["file"]).read_text(),**row}
+               "text":(DATA/row["file"]).read_text(encoding="utf-8"),**row}
     for row in templates:
         if row["status"] == "downloaded":
             yield {"_id":row["id"],"contract_id":row["id"],"dataset_partition":"sfcrd",
-                   "text":(DATA/row["text_file"]).read_text(),**row}
-    archive_path = DATA/"public_datasets/contract_nli/release.zip"
-    if archive_path.exists():
+                   "text":(DATA/row["text_file"]).read_text(encoding="utf-8"),**row}
+    if include_contract_nli:
         rows = [*read(DATA/"manifests/real-nda-evaluation.json",[]),*read(DATA/"manifests/real-nda-training.json",[])]
-        with zipfile.ZipFile(archive_path) as archive:
+        with zipfile.ZipFile(CONTRACT_NLI_ARCHIVE) as archive:
             for member in sorted({r["archive_member"] for r in rows}):
                 texts = {str(doc["id"]):doc["text"] for doc in json.loads(archive.read(member))["documents"]}
                 for row in (r for r in rows if r["archive_member"] == member):
@@ -111,13 +114,17 @@ def sources(benchmarks, templates):
                    "license":row["license"],**file}
 
 
-async def import_research(db):
+async def import_research(db, *, require_contract_nli=False):
     # Validate the complete unified input and its references before writing any batches.
-    records = list(clauses())
+    include_contract_nli = CONTRACT_NLI_ARCHIVE.is_file()
+    if require_contract_nli and not include_contract_nli:
+        raise FileNotFoundError("ContractNLI archive is missing. Read its terms and run "
+                                "python -m scripts.download_datasets --only contract_nli --accept-contract-nli-terms.")
+    records = list(clauses(include_contract_nli))
     benchmarks = read(DATA/"manifests/benchmarks.json",[])
     templates = read(DATA/"manifests/templates.json",[])
     coverage = read(DATA/"manifests/coverage.json",{})
-    documents = list(contracts(templates))
+    documents = list(contracts(templates,include_contract_nli))
     ids = {row["_id"] for row in documents}
     if len(ids) != len(documents) or len({row["_id"] for row in records}) != len(records):
         raise ValueError("Duplicate source record identifiers.")
@@ -147,14 +154,25 @@ async def import_research(db):
     return counts
 
 
-async def run(database=None):
+async def run(database=None, *, require_contract_nli=False):
     async with connect(database=database,initialize=True) as service:
-        result = await import_research(service.db)
-        print(json.dumps({"database":service.db.name,"upserted_or_matched":result},indent=2))
+        result = await import_research(service.db,require_contract_nli=require_contract_nli)
+        archive_available = CONTRACT_NLI_ARCHIVE.is_file()
+        if not archive_available:
+            print("ContractNLI archive absent. Seeded bundled records and legal knowledge. "
+                  "Run the import again after downloading the optional archive to add ContractNLI.",file=sys.stderr)
+        print(json.dumps({"database":service.db.name,"upserted_or_matched":result,
+                          "contract_nli_archive_available":archive_available},indent=2))
 
 
 if __name__ == "__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--database",help="Override the configured database name.")
+    parser.add_argument("--require-contract-nli",action="store_true",help="Require the ContractNLI archive for a full research import.")
     args=parser.parse_args()
-    asyncio.run(run(args.database))
+    try:
+        asyncio.run(run(args.database,require_contract_nli=args.require_contract_nli))
+    except ServerSelectionTimeoutError:
+        parser.exit(1,"Could not reach MongoDB. Start MongoDB Community Server and check MONGODB_URI in .env.\n")
+    except (FileNotFoundError, UnicodeError, ValueError, zipfile.BadZipFile) as error:
+        parser.exit(1,f"Research import failed: {error}\n")
